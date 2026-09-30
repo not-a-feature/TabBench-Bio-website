@@ -40,10 +40,10 @@
     },
     "CAUSILO": {
       "id": "CAUSILO",
-      "display": "CAUSILO",
+      "display": "Causilo",
       "tuned_from": null,
-      "category": "Custom",
-      "color": "#64748b",
+      "category": "Tabular Foundation",
+      "color": "#7c3aed",
       "regular_max_features": null,
       "training_data_overlap": false
     },
