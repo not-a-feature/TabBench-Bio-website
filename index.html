@@ -6,64 +6,82 @@
   <meta name="description" content="TabBench-Bio is a living benchmark for tabular learning in high-dimensional biomedical regimes.">
   <meta name="theme-color" content="#f4f5f1">
   <link rel="canonical" href="https://tabbench-bio.eu/">
-  <link rel="alternate" type="application/vnd.sqlite3" href="https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.1.0/results.sqlite" title="TabBench-Bio v0.1.0 results">
+  <link rel="alternate" type="application/vnd.sqlite3" href="https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.2.0/results.sqlite" title="TabBench-Bio results">
   <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt" title="TabBench-Bio guide for AI agents">
   <link rel="alternate" type="text/x-citation-cff" href="https://tabbench-bio.eu/CITATION.cff" title="TabBench-Bio citation metadata">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tabbench-bio.eu/">
   <meta property="og:title" content="TabBench-Bio">
   <meta property="og:description" content="A living benchmark for tabular learning in biomedical HDLSS regimes.">
-  <meta property="og:image" content="https://tabbench-bio.eu/assets/og.png?v=20260923T072211.629261Z">
+  <meta property="og:image" content="https://tabbench-bio.eu/assets/og.png?v=7a3ed035241dc002">
   <meta property="og:image:width" content="1732">
   <meta property="og:image:height" content="908">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="TabBench-Bio">
   <meta name="twitter:description" content="A living benchmark for tabular learning in biomedical HDLSS regimes.">
-  <meta name="twitter:image" content="https://tabbench-bio.eu/assets/og.png?v=20260923T072211.629261Z">
+  <meta name="twitter:image" content="https://tabbench-bio.eu/assets/og.png?v=7a3ed035241dc002">
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "TabBench-Bio",
+  "description": "A living benchmark for tabular learning in high-dimensional biomedical regimes.",
+  "url": "https://tabbench-bio.eu/",
+  "isAccessibleForFree": true,
+  "citation": "Kreuer, J.; Ouaari, S.; Hellmig, J.; Braitinger, J.; Pfeifer, N. (2026). TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables. arXiv:2609.07441. https://doi.org/10.48550/arXiv.2609.07441",
+  "creator": [
     {
-      "@context": "https://schema.org",
-      "@type": "Dataset",
-      "name": "TabBench-Bio",
-      "description": "A living benchmark for tabular learning in high-dimensional biomedical regimes.",
-      "url": "https://tabbench-bio.eu/",
-      "isAccessibleForFree": true,
-      "citation": "Kreuer, J.; Ouaari, S.; Hellmig, J.; Braitinger, J.; Pfeifer, N. (2026). TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables. arXiv:2609.07441. https://doi.org/10.48550/arXiv.2609.07441",
-      "creator": [
-        {"@type": "Person", "name": "Jules Kreuer", "sameAs": "https://orcid.org/0000-0002-7305-833X"},
-        {"@type": "Person", "name": "Julia Hellmig"},
-        {"@type": "Person", "name": "Julius Braitinger"},
-        {"@type": "Person", "name": "Sofiane Ouaari", "sameAs": "https://orcid.org/0009-0000-0942-3796"},
-        {"@type": "Person", "name": "Nico Pfeifer", "sameAs": "https://orcid.org/0000-0002-4647-8566"}
-      ],
-      "distribution": [
-        {
-          "@type": "DataDownload",
-          "name": "Results SQLite v0.1.0",
-          "encodingFormat": "application/vnd.sqlite3",
-          "contentUrl": "https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.1.0/results.sqlite",
-          "sha256": "98878cbc989c45a563f8b56ec3d3708eadf134fa7952fccddd04ecf6523d5b27"
-        },
-        {
-          "@type": "DataDownload",
-          "name": "Dataset metadata",
-          "encodingFormat": "application/json",
-          "contentUrl": "https://tabbench-bio.eu/data/raw/dataset_metadata.json"
-        },
-        {
-          "@type": "DataDownload",
-          "name": "Reference Elo leaderboard",
-          "encodingFormat": "application/json",
-          "contentUrl": "https://tabbench-bio.eu/data/raw/reference_elo.json"
-        },
-        {
-          "@type": "DataDownload",
-          "name": "Citation metadata",
-          "encodingFormat": "text/x-citation-cff",
-          "contentUrl": "https://tabbench-bio.eu/CITATION.cff"
-        }
-      ]
+      "@type": "Person",
+      "name": "Jules Kreuer",
+      "sameAs": "https://orcid.org/0000-0002-7305-833X"
+    },
+    {
+      "@type": "Person",
+      "name": "Julia Hellmig"
+    },
+    {
+      "@type": "Person",
+      "name": "Julius Braitinger"
+    },
+    {
+      "@type": "Person",
+      "name": "Sofiane Ouaari",
+      "sameAs": "https://orcid.org/0009-0000-0942-3796"
+    },
+    {
+      "@type": "Person",
+      "name": "Nico Pfeifer",
+      "sameAs": "https://orcid.org/0000-0002-4647-8566"
     }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Results SQLite",
+      "encodingFormat": "application/vnd.sqlite3",
+      "contentUrl": "https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.2.0/results.sqlite",
+      "sha256": "b6affd8a9a38a9b7ad06f774bb041d4301e0bf9057d69270c7cd1c61f418625e"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Dataset metadata",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://tabbench-bio.eu/data/raw/dataset_metadata.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Reference Elo leaderboard",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://tabbench-bio.eu/data/raw/reference_elo.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Citation metadata",
+      "encodingFormat": "text/x-citation-cff",
+      "contentUrl": "https://tabbench-bio.eu/CITATION.cff"
+    }
+  ]
+}
   </script>
   <title>TabBench-Bio</title>
   <link rel="icon" href="assets/favicon.svg?v=20260821-4" type="image/svg+xml">
