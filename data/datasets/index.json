@@ -2,7 +2,7 @@
   "meta": {
     "title": "TabBench Bio",
     "tagline": "A living benchmark for tabular learning in biomedical HDLSS regimes.",
-    "snapshot_utc": "2026-09-30T06:57:34.107402+00:00",
+    "snapshot_utc": "2026-10-01T12:49:15.376518+00:00",
     "reference_cell": "cap_10000_n100",
     "paper_url": "https://arxiv.org/abs/2609.07441",
     "github_url": "https://github.com/not-a-feature/TabBench-Bio",
@@ -15,7 +15,7 @@
     "primary_analysis_view": "strict_nominal_cell",
     "adaptive_analysis_role": "sensitivity_only",
     "paper_analysis_view": "strict",
-    "configured_model_count": 25,
+    "configured_model_count": 26,
     "evaluation_points_per_model": 6020,
     "bootstrap_rounds": 2000
   },
@@ -24,6 +24,7 @@
       "id": "AUTOGLUON",
       "display": "AutoGluon",
       "tuned_from": null,
+      "tuning": null,
       "category": "AutoML",
       "color": "#111827",
       "regular_max_features": null,
@@ -33,6 +34,7 @@
       "id": "CAT",
       "display": "CatBoost",
       "tuned_from": null,
+      "tuning": null,
       "category": "Gradient Boosting",
       "color": "#d97706",
       "regular_max_features": null,
@@ -40,10 +42,11 @@
     },
     "CAUSILO": {
       "id": "CAUSILO",
-      "display": "CAUSILO",
+      "display": "Causilo",
       "tuned_from": null,
-      "category": "Custom",
-      "color": "#64748b",
+      "tuning": null,
+      "category": "Tabular Foundation",
+      "color": "#7c3aed",
       "regular_max_features": null,
       "training_data_overlap": false
     },
@@ -51,6 +54,7 @@
       "id": "DUMMY",
       "display": "Constant",
       "tuned_from": null,
+      "tuning": null,
       "category": "Baseline",
       "color": "#9ca3af",
       "regular_max_features": null,
@@ -60,6 +64,7 @@
       "id": "GBM",
       "display": "LightGBM",
       "tuned_from": null,
+      "tuning": null,
       "category": "Gradient Boosting",
       "color": "#d97706",
       "regular_max_features": null,
@@ -69,8 +74,19 @@
       "id": "KNN",
       "display": "KNN",
       "tuned_from": null,
+      "tuning": null,
       "category": "Traditional ML",
       "color": "#2563eb",
+      "regular_max_features": null,
+      "training_data_overlap": false
+    },
+    "KUMO-TABULAR-MEDIUM": {
+      "id": "KUMO-TABULAR-MEDIUM",
+      "display": "Kumo Tabular (M)",
+      "tuned_from": null,
+      "tuning": null,
+      "category": "Tabular Foundation",
+      "color": "#7c3aed",
       "regular_max_features": null,
       "training_data_overlap": false
     },
@@ -78,6 +94,7 @@
       "id": "LR",
       "display": "Logistic Regression",
       "tuned_from": null,
+      "tuning": null,
       "category": "Traditional ML",
       "color": "#2563eb",
       "regular_max_features": null,
@@ -87,6 +104,34 @@
       "id": "LR-TUNED-V2",
       "display": "Logistic Regression (tuned)",
       "tuned_from": "LR",
+      "tuning": {
+        "grid": [
+          {},
+          {
+            "C": [
+              0.01,
+              0.1,
+              10,
+              100
+            ]
+          },
+          {
+            "C": [
+              0.001,
+              0.0001
+            ]
+          }
+        ],
+        "protocol": "lr-holdout-grid-v2",
+        "search_fraction": 0.8,
+        "seed": 42,
+        "selection": "inner_holdout",
+        "validation_fraction": 0.2,
+        "budget_seconds": 3600,
+        "excluded_candidates": [
+          {}
+        ]
+      },
       "category": "Traditional ML",
       "color": "#2563eb",
       "regular_max_features": null,
@@ -96,6 +141,7 @@
       "id": "MITRA",
       "display": "MITRA",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 500,
@@ -105,6 +151,7 @@
       "id": "NN_TORCH",
       "display": "MLP",
       "tuned_from": null,
+      "tuning": null,
       "category": "Deep Learning",
       "color": "#dc2626",
       "regular_max_features": null,
@@ -114,6 +161,7 @@
       "id": "REALMLP",
       "display": "RealMLP",
       "tuned_from": null,
+      "tuning": null,
       "category": "Deep Learning",
       "color": "#dc2626",
       "regular_max_features": null,
@@ -123,6 +171,7 @@
       "id": "REALTABPFN-V2",
       "display": "RealTabPFN v2",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 500,
@@ -132,6 +181,7 @@
       "id": "REALTABPFN-V2.5",
       "display": "RealTabPFN 2.5",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 2000,
@@ -141,6 +191,7 @@
       "id": "RF",
       "display": "Random Forest",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tree-based",
       "color": "#059669",
       "regular_max_features": null,
@@ -150,6 +201,40 @@
       "id": "RF-TUNED-V2",
       "display": "Random Forest (tuned)",
       "tuned_from": "RF",
+      "tuning": {
+        "grid": [
+          {},
+          {
+            "max_features": [
+              "log2",
+              0.1
+            ],
+            "min_samples_leaf": [
+              1,
+              5
+            ]
+          },
+          {
+            "max_features": [
+              "sqrt",
+              0.5
+            ],
+            "min_samples_leaf": [
+              1,
+              5
+            ]
+          }
+        ],
+        "protocol": "rf-holdout-grid-v2",
+        "search_fraction": 0.8,
+        "seed": 42,
+        "selection": "inner_holdout",
+        "validation_fraction": 0.2,
+        "budget_seconds": 3600,
+        "excluded_candidates": [
+          {}
+        ]
+      },
       "category": "Tree-based",
       "color": "#059669",
       "regular_max_features": null,
@@ -159,6 +244,7 @@
       "id": "TABDPT",
       "display": "TabDPT",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 2500,
@@ -168,6 +254,7 @@
       "id": "TABFM",
       "display": "TabFM",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 2000,
@@ -177,6 +264,7 @@
       "id": "TABICL",
       "display": "TabICL",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 2000,
@@ -186,6 +274,7 @@
       "id": "TABM",
       "display": "TabM",
       "tuned_from": null,
+      "tuning": null,
       "category": "Deep Learning",
       "color": "#dc2626",
       "regular_max_features": null,
@@ -195,6 +284,7 @@
       "id": "TABPFN-V3",
       "display": "TabPFN 3",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 10000,
@@ -204,6 +294,7 @@
       "id": "TABPFN-V3.5",
       "display": "TabPFN 3.5",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": 20000,
@@ -213,6 +304,7 @@
       "id": "TABPFN-WIDE",
       "display": "TabPFN Wide (8k)",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": null,
@@ -222,6 +314,7 @@
       "id": "TABPFN-WIDE-5K-NE3",
       "display": "TabPFN Wide 5k (ne3)",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tabular Foundation",
       "color": "#7c3aed",
       "regular_max_features": null,
@@ -231,6 +324,7 @@
       "id": "XGB",
       "display": "XGBoost",
       "tuned_from": null,
+      "tuning": null,
       "category": "Gradient Boosting",
       "color": "#d97706",
       "regular_max_features": null,
@@ -240,6 +334,94 @@
       "id": "XGB-TUNED-V3",
       "display": "XGBoost (tuned)",
       "tuned_from": "XGB",
+      "tuning": {
+        "grid": [
+          {},
+          {
+            "learning_rate": [
+              0.03,
+              0.1
+            ],
+            "max_depth": [
+              3,
+              6
+            ],
+            "n_estimators": [
+              500
+            ]
+          },
+          {
+            "colsample_bytree": [
+              0.1,
+              0.5
+            ],
+            "learning_rate": [
+              0.1
+            ],
+            "max_depth": [
+              3,
+              6
+            ],
+            "n_estimators": [
+              500
+            ]
+          },
+          {
+            "learning_rate": [
+              0.03,
+              0.1
+            ],
+            "max_depth": [
+              1,
+              2
+            ],
+            "n_estimators": [
+              500
+            ]
+          },
+          {
+            "learning_rate": [
+              0.1
+            ],
+            "max_depth": [
+              3,
+              6
+            ],
+            "min_child_weight": [
+              5,
+              20
+            ],
+            "n_estimators": [
+              500
+            ]
+          },
+          {
+            "learning_rate": [
+              0.1
+            ],
+            "max_depth": [
+              3,
+              6
+            ],
+            "n_estimators": [
+              500
+            ],
+            "reg_lambda": [
+              10,
+              100
+            ]
+          }
+        ],
+        "protocol": "xgb-holdout-grid-v3",
+        "search_fraction": 0.8,
+        "seed": 42,
+        "selection": "inner_holdout",
+        "validation_fraction": 0.2,
+        "budget_seconds": 3600,
+        "excluded_candidates": [
+          {}
+        ]
+      },
       "category": "Gradient Boosting",
       "color": "#d97706",
       "regular_max_features": null,
@@ -249,6 +431,7 @@
       "id": "XT",
       "display": "Extra Trees",
       "tuned_from": null,
+      "tuning": null,
       "category": "Tree-based",
       "color": "#059669",
       "regular_max_features": null,
@@ -258,6 +441,50 @@
       "id": "XT-TUNED-V2",
       "display": "Extra Trees (tuned)",
       "tuned_from": "XT",
+      "tuning": {
+        "grid": [
+          {},
+          {
+            "max_features": [
+              "log2",
+              0.1
+            ],
+            "min_samples_leaf": [
+              1,
+              5
+            ]
+          },
+          {
+            "bootstrap": [
+              false
+            ]
+          },
+          {
+            "bootstrap": [
+              false
+            ],
+            "max_features": [
+              "log2",
+              0.1,
+              "sqrt",
+              0.5
+            ],
+            "min_samples_leaf": [
+              1,
+              5
+            ]
+          }
+        ],
+        "protocol": "xt-holdout-grid-v2",
+        "search_fraction": 0.8,
+        "seed": 42,
+        "selection": "inner_holdout",
+        "validation_fraction": 0.2,
+        "budget_seconds": 3600,
+        "excluded_candidates": [
+          {}
+        ]
+      },
       "category": "Tree-based",
       "color": "#059669",
       "regular_max_features": null,
@@ -439,13 +666,14 @@
       "dataset_id": "CHEMBL2034",
       "display_name": "Glucocorticoid Receptor Bioactivity",
       "source": "chembl",
+      "source_url": "https://www.ebi.ac.uk/chembl/explore/target/CHEMBL2034",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "pchembl_value",
       "problem_type": "regression",
       "license": "CC BY-SA 3.0",
       "modality": "Molecular properties",
       "task": "Regression",
-      "source_url": "https://www.ebi.ac.uk/chembl/explore/target/CHEMBL2034",
       "metrics": [
         {
           "key": "rmse",
@@ -470,13 +698,14 @@
       "dataset_id": "CHEMBL206",
       "display_name": "Estrogen Receptor Bioactivity",
       "source": "chembl",
+      "source_url": "https://www.ebi.ac.uk/chembl/explore/target/CHEMBL206",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "pchembl_value",
       "problem_type": "regression",
       "license": "CC BY-SA 3.0",
       "modality": "Molecular properties",
       "task": "Regression",
-      "source_url": "https://www.ebi.ac.uk/chembl/explore/target/CHEMBL206",
       "metrics": [
         {
           "key": "rmse",
@@ -501,13 +730,14 @@
       "dataset_id": "FusionAI-NTv2-GeneFusion",
       "display_name": "Gene Fusion Breakpoints (NT-v2)",
       "source": "fusionai",
+      "source_url": null,
+      "citation": null,
       "data_type": "DNA Embedding",
       "target": "fusion",
       "problem_type": "binary",
       "license": "CC BY 4.0",
       "modality": "GLM/PLM Embeddings",
       "task": "Classification",
-      "source_url": null,
       "metrics": [
         {
           "key": "f1_macro",
@@ -537,13 +767,14 @@
       "dataset_id": "GEO-GSE10893",
       "display_name": "Breast Cancer Subtypes (GSE10893)",
       "source": "geo",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10893",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "subtype",
       "problem_type": "multiclass",
       "license": "Not specified",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10893",
       "metrics": [
         {
           "key": "f1_macro",
@@ -573,13 +804,14 @@
       "dataset_id": "GEO-GSE147221-Methylation-Schizophrenia",
       "display_name": "Schizophrenia DNA Methylation (GSE147221)",
       "source": "geo_matrix",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147221",
+      "citation": null,
       "data_type": "DNA Methylation",
       "target": "status",
       "problem_type": "binary",
       "license": "NCBI GEO public data; study-specific terms require verification before re-hosting",
       "modality": "DNA methylation",
       "task": "Classification",
-      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147221",
       "metrics": [
         {
           "key": "f1_macro",
@@ -609,13 +841,14 @@
       "dataset_id": "GEO-GSE40279-Methylation-Age",
       "display_name": "Blood DNA Methylation Age (GSE40279)",
       "source": "geo_matrix",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279",
+      "citation": null,
       "data_type": "DNA Methylation",
       "target": "age (y)",
       "problem_type": "regression",
       "license": "NCBI GEO public data; study-specific terms require verification before re-hosting",
       "modality": "DNA methylation",
       "task": "Regression",
-      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279",
       "metrics": [
         {
           "key": "rmse",
@@ -640,13 +873,14 @@
       "dataset_id": "GEO-GSE42861-Methylation-RA",
       "display_name": "Rheumatoid Arthritis DNA Methylation (GSE42861)",
       "source": "geo_matrix",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42861",
+      "citation": null,
       "data_type": "DNA Methylation",
       "target": "disease state",
       "problem_type": "binary",
       "license": "NCBI GEO public data; study-specific terms require verification before re-hosting",
       "modality": "DNA methylation",
       "task": "Classification",
-      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42861",
       "metrics": [
         {
           "key": "f1_macro",
@@ -676,13 +910,14 @@
       "dataset_id": "GEO-GSE50660-Methylation-Smoking",
       "display_name": "Smoking Status DNA Methylation (GSE50660)",
       "source": "geo_matrix",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50660",
+      "citation": null,
       "data_type": "DNA Methylation",
       "target": "smoking (0, 1 and 2, which represent never, former and current smokers)",
       "problem_type": "multiclass",
       "license": "NCBI GEO public data; study-specific terms require verification before re-hosting",
       "modality": "DNA methylation",
       "task": "Classification",
-      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50660",
       "metrics": [
         {
           "key": "f1_macro",
@@ -712,13 +947,14 @@
       "dataset_id": "MGYS00001056",
       "display_name": "Human Microbiome Environment Metagenome",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00001056",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "isolation source",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00001056",
       "metrics": [
         {
           "key": "f1_macro",
@@ -748,13 +984,14 @@
       "dataset_id": "MGYS00001255",
       "display_name": "Human feces metagenome 16s rDNA sequencing",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00001255",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "host sex",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00001255",
       "metrics": [
         {
           "key": "f1_macro",
@@ -784,13 +1021,14 @@
       "dataset_id": "MGYS00002425",
       "display_name": "EMG produced TPA metagenomics assembly of the Metagenomic sequencing of preterm infant gut microbiota raw sequence reads () data set.",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00002425",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "host sex",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00002425",
       "metrics": [
         {
           "key": "f1_macro",
@@ -820,13 +1058,14 @@
       "dataset_id": "MGYS00005285",
       "display_name": "EMG produced TPA metagenomics assembly of the A metagenome-wide association study of gut microbiota in type 2 diabetes. (gut metagenome) data set.",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005285",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "host sex",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005285",
       "metrics": [
         {
           "key": "f1_macro",
@@ -856,13 +1095,14 @@
       "dataset_id": "MGYS00005379",
       "display_name": "EMG produced TPA metagenomics assembly of the PRJNA46333 data set (Gene-Environment Interactions at the Skin Surface).",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005379",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "environment (material)",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005379",
       "metrics": [
         {
           "key": "f1_macro",
@@ -892,13 +1132,14 @@
       "dataset_id": "MGYS00005380",
       "display_name": "EMG produced TPA metagenomics assembly of the PRJNA275349 data set (Human Microbiome Environment Metagenome).",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005380",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "isolation source",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005380",
       "metrics": [
         {
           "key": "f1_macro",
@@ -928,13 +1169,14 @@
       "dataset_id": "MGYS00005381",
       "display_name": "EMG produced TPA metagenomics assembly of the PRJNA300541 data set (Antibiotic resistance exchange between microbiota in resource-poor settings in Latin America).",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005381",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "environment (biome)",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005381",
       "metrics": [
         {
           "key": "f1_macro",
@@ -964,13 +1206,14 @@
       "dataset_id": "MGYS00005384",
       "display_name": "Human skin bacterial metagenome and Virome Metagenome",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005384",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "host sex",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00005384",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1000,13 +1243,14 @@
       "dataset_id": "MGYS00006282",
       "display_name": "EMG produced TPA metagenomics assembly of PRJNA728374 data set (Gut microbiome responses to dietary intervention with hypocholesterolemic vegetable oils.).",
       "source": "mgnify",
+      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00006282",
+      "citation": null,
       "data_type": "Metagenomic Functional Profile",
       "target": "host sex",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://www.ebi.ac.uk/metagenomics/studies/MGYS00006282",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1036,13 +1280,14 @@
       "dataset_id": "OpenML-1083",
       "display_name": "mouseType",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1083&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "Decision",
       "problem_type": "multiclass",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1083&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1072,13 +1317,14 @@
       "dataset_id": "OpenML-1084",
       "display_name": "BurkittLymphoma",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1084&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "Decision",
       "problem_type": "multiclass",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1084&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1108,13 +1354,14 @@
       "dataset_id": "OpenML-1088",
       "display_name": "variousCancers_final",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1088&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "Decision",
       "problem_type": "multiclass",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1088&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1144,13 +1391,14 @@
       "dataset_id": "OpenML-1106",
       "display_name": "GCM",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1106&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "class",
       "problem_type": "multiclass",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1106&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1180,13 +1428,14 @@
       "dataset_id": "OpenML-1137",
       "display_name": "AP_Colon_Kidney",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1137&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "Tissue",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1137&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1216,13 +1465,14 @@
       "dataset_id": "OpenML-1138",
       "display_name": "Uterus vs. Other Tissue",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1138&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "Tissue",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1138&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1252,13 +1502,14 @@
       "dataset_id": "OpenML-1140",
       "display_name": "AP_Ovary_Lung",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1140&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "Tissue",
       "problem_type": "binary",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1140&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1288,13 +1539,14 @@
       "dataset_id": "OpenML-1458",
       "display_name": "ARCENE Serum Cancer",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1458&status=active",
+      "citation": null,
       "data_type": "Mass Spectrometry",
       "target": "Class",
       "problem_type": "binary",
       "license": "CC BY 4.0",
       "modality": "Other",
       "task": "Classification",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=1458&status=active",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1324,13 +1576,14 @@
       "dataset_id": "OpenML-430",
       "display_name": "mtp2",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=430&status=active",
+      "citation": null,
       "data_type": "Misc",
       "target": "oz1143",
       "problem_type": "regression",
       "license": "Public",
       "modality": "Other",
       "task": "Regression",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=430&status=active",
       "metrics": [
         {
           "key": "rmse",
@@ -1355,13 +1608,14 @@
       "dataset_id": "OpenML-46983",
       "display_name": "Riboflavin Production",
       "source": "openml",
+      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=46983&status=active",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "x",
       "problem_type": "regression",
       "license": "Public",
       "modality": "Gene expression",
       "task": "Regression",
-      "source_url": "https://www.openml.org/search?type=data&sort=runs&id=46983&status=active",
       "metrics": [
         {
           "key": "rmse",
@@ -1386,13 +1640,14 @@
       "dataset_id": "TCGA-TCGA-BRCA_Gene-Expression-Quantification",
       "display_name": "TCGA Breast (BRCA, RNA-seq)",
       "source": "tcga",
+      "source_url": "https://portal.gdc.cancer.gov/projects/TCGA-BRCA",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "sample_type",
       "problem_type": "binary",
       "license": "NIH Genomic Data Sharing Policy (GDC open-access)",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://portal.gdc.cancer.gov/projects/TCGA-BRCA",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1422,13 +1677,14 @@
       "dataset_id": "TCGA-TCGA-HNSC_Gene-Expression-Quantification",
       "display_name": "TCGA Head & Neck (HNSC, RNA-seq)",
       "source": "tcga",
+      "source_url": "https://portal.gdc.cancer.gov/projects/TCGA-HNSC",
+      "citation": null,
       "data_type": "Gene Expression",
       "target": "sample_type",
       "problem_type": "binary",
       "license": "Not specified",
       "modality": "Gene expression",
       "task": "Classification",
-      "source_url": "https://portal.gdc.cancer.gov/projects/TCGA-HNSC",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1458,13 +1714,14 @@
       "dataset_id": "TDC-AMES",
       "display_name": "Ames Mutagenicity",
       "source": "tdc",
+      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259564",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "Y",
       "problem_type": "binary",
       "license": "CC BY 4.0 via TDC; underlying source terms require verification before re-hosting",
       "modality": "Molecular properties",
       "task": "Classification",
-      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259564",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1494,13 +1751,14 @@
       "dataset_id": "TDC-AqSolDB",
       "display_name": "Aqueous Solubility (AqSolDB)",
       "source": "tdc",
+      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259610",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "Y",
       "problem_type": "regression",
       "license": "CC BY 4.0 via TDC; underlying source terms require verification before re-hosting",
       "modality": "Molecular properties",
       "task": "Regression",
-      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259610",
       "metrics": [
         {
           "key": "rmse",
@@ -1525,13 +1783,14 @@
       "dataset_id": "TDC-BBB-Martins",
       "display_name": "Blood-Brain Barrier Penetration (Martins)",
       "source": "tdc",
+      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259566",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "Y",
       "problem_type": "binary",
       "license": "CC BY 4.0 via TDC; underlying source terms require verification before re-hosting",
       "modality": "Molecular properties",
       "task": "Classification",
-      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259566",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1561,13 +1820,14 @@
       "dataset_id": "TDC-CYP3A4-Veith",
       "display_name": "CYP3A4 Inhibition (Veith)",
       "source": "tdc",
+      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259582",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "Y",
       "problem_type": "binary",
       "license": "CC BY 4.0 via TDC; underlying source terms require verification before re-hosting",
       "modality": "Molecular properties",
       "task": "Classification",
-      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259582",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1597,13 +1857,14 @@
       "dataset_id": "TDC-LD50-Zhu",
       "display_name": "Acute Toxicity LD50 (Zhu)",
       "source": "tdc",
+      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4267146",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "Y",
       "problem_type": "regression",
       "license": "CC BY 4.0 via TDC; underlying source terms require verification before re-hosting",
       "modality": "Molecular properties",
       "task": "Regression",
-      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4267146",
       "metrics": [
         {
           "key": "rmse",
@@ -1628,13 +1889,14 @@
       "dataset_id": "TDC-Lipophilicity-AstraZeneca",
       "display_name": "Lipophilicity (AstraZeneca)",
       "source": "tdc",
+      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259595",
+      "citation": null,
       "data_type": "Molecular Fingerprint",
       "target": "Y",
       "problem_type": "regression",
       "license": "CC BY 4.0 via TDC; underlying source terms require verification before re-hosting",
       "modality": "Molecular properties",
       "task": "Regression",
-      "source_url": "https://dataverse.harvard.edu/api/access/datafile/4259595",
       "metrics": [
         {
           "key": "rmse",
@@ -1659,13 +1921,14 @@
       "dataset_id": "gp-maize-FT",
       "display_name": "Maize Flowering Time Genomic Prediction",
       "source": "gp",
+      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
+      "citation": null,
       "data_type": "SNP Genotype",
       "target": "FT",
       "problem_type": "regression",
       "license": "CC0-1.0",
       "modality": "Genomic prediction",
       "task": "Regression",
-      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
       "metrics": [
         {
           "key": "rmse",
@@ -1690,13 +1953,14 @@
       "dataset_id": "gp-rice-FT",
       "display_name": "Rice Flowering Time Genomic Prediction",
       "source": "gp",
+      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
+      "citation": null,
       "data_type": "SNP Genotype",
       "target": "FT",
       "problem_type": "regression",
       "license": "CC0-1.0",
       "modality": "Genomic prediction",
       "task": "Regression",
-      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
       "metrics": [
         {
           "key": "rmse",
@@ -1721,13 +1985,14 @@
       "dataset_id": "gp-soy-YLD",
       "display_name": "Soybean Yield Genomic Prediction",
       "source": "gp",
+      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
+      "citation": null,
       "data_type": "SNP Genotype",
       "target": "YLD",
       "problem_type": "regression",
       "license": "CC0-1.0",
       "modality": "Genomic prediction",
       "task": "Regression",
-      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
       "metrics": [
         {
           "key": "rmse",
@@ -1752,13 +2017,14 @@
       "dataset_id": "gp-switchgrass-HT",
       "display_name": "Switchgrass Height Genomic Prediction",
       "source": "gp",
+      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
+      "citation": null,
       "data_type": "SNP Genotype",
       "target": "HT",
       "problem_type": "regression",
       "license": "CC0-1.0",
       "modality": "Genomic prediction",
       "task": "Regression",
-      "source_url": "https://doi.org/10.5061/dryad.xksn02vb9",
       "metrics": [
         {
           "key": "rmse",
@@ -1783,13 +2049,14 @@
       "dataset_id": "gut-cirrhosis",
       "display_name": "Gut microbiome markers (healthy vs cirrhosis)",
       "source": "metagenomics",
+      "source_url": "https://github.com/segatalab/metaml",
+      "citation": null,
       "data_type": "Metagenomic Marker Presence",
       "target": "disease",
       "problem_type": "binary",
       "license": "CC-BY-4.0",
       "modality": "Metagenomics",
       "task": "Classification",
-      "source_url": "https://github.com/segatalab/metaml",
       "metrics": [
         {
           "key": "f1_macro",
@@ -1819,13 +2086,14 @@
       "dataset_id": "local-BRCA_Evo2-VEP",
       "display_name": "BRCA VEP (Evo2)",
       "source": "local",
+      "source_url": null,
+      "citation": null,
       "data_type": "DNA Embedding",
       "target": "y",
       "problem_type": "multiclass",
-      "license": "Private",
+      "license": "Source terms apply; redistribution authorized by dataset curator",
       "modality": "GLM/PLM Embeddings",
       "task": "Classification",
-      "source_url": null,
       "metrics": [
         {
           "key": "f1_macro",
@@ -1855,13 +2123,14 @@
       "dataset_id": "local-DeepLoc2-Fungi-ESM2",
       "display_name": "DeepLoc2 Fungi (ESM-2)",
       "source": "local",
+      "source_url": null,
+      "citation": null,
       "data_type": "Protein Embedding",
       "target": "membrane",
       "problem_type": "binary",
-      "license": "DeepLoc 2.0 source terms; ESM-2 model MIT (derived table not re-hosted)",
+      "license": "DeepLoc 2.0 source terms; ESM-2 model MIT; redistribution authorized by dataset curator",
       "modality": "GLM/PLM Embeddings",
       "task": "Classification",
-      "source_url": null,
       "metrics": [
         {
           "key": "f1_macro",
@@ -1891,13 +2160,14 @@
       "dataset_id": "local-PEER-BetaLactamase-ESM2",
       "display_name": "TEM-1 Activity (ESM-2)",
       "source": "local",
+      "source_url": null,
+      "citation": null,
       "data_type": "Protein Embedding",
       "target": "activity",
       "problem_type": "regression",
-      "license": "PEER/TorchDrug source terms; ESM-2 model MIT (derived table not re-hosted)",
+      "license": "PEER/TorchDrug source terms; ESM-2 model MIT; redistribution authorized by dataset curator",
       "modality": "GLM/PLM Embeddings",
       "task": "Regression",
-      "source_url": null,
       "metrics": [
         {
           "key": "rmse",

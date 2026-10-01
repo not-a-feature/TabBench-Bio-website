@@ -1,7 +1,7 @@
 ---
 name: biomedical-tabular-model-selection
 description: Shortlist machine learning methods for high-dimensional biomedical tabular data using TabBench-Bio. Match modality, sample/feature budgets, metrics and compute constraints; account for uncertainty, failed fits and training-data overlap.
-license: Apache-2.0
+license: EUPL-1.2
 ---
 
 # Biomedical Tabular Model Selection — TabBench-Bio

@@ -53,22 +53,22 @@
     },
     {
       "cell": "cap_10000",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.46839874,
+        "matthews_corrcoef": 0.42335162,
+        "balanced_accuracy": 0.46954545,
+        "roc_auc": 0.81355817
+      }
+    },
+    {
+      "cell": "cap_10000",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.47349997,
         "matthews_corrcoef": 0.43001957,
         "balanced_accuracy": 0.47727273,
         "roc_auc": 0.79348569
-      }
-    },
-    {
-      "cell": "cap_10000",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.48119695,
-        "matthews_corrcoef": 0.41660091,
-        "balanced_accuracy": 0.48136364,
-        "roc_auc": 0.7839467
       }
     },
     {
@@ -108,7 +108,7 @@
         "f1_macro": 0.30927854,
         "matthews_corrcoef": 0.33637714,
         "balanced_accuracy": 0.35018182,
-        "roc_auc": 0.73479996
+        "roc_auc": 0.73492118
       }
     },
     {
@@ -128,17 +128,7 @@
         "f1_macro": 0.29355738,
         "matthews_corrcoef": 0.28369133,
         "balanced_accuracy": 0.33645455,
-        "roc_auc": 0.69929583
-      }
-    },
-    {
-      "cell": "cap_10000",
-      "model_id": "RF-TUNED-V2",
-      "values": {
-        "f1_macro": 0.31030931,
-        "matthews_corrcoef": 0.2937408,
-        "balanced_accuracy": 0.34745455,
-        "roc_auc": 0.7153343
+        "roc_auc": 0.69834449
       }
     },
     {
@@ -233,22 +223,12 @@
     },
     {
       "cell": "cap_10000",
-      "model_id": "XGB-TUNED-V3",
-      "values": {
-        "f1_macro": 0.33356502,
-        "matthews_corrcoef": 0.28199006,
-        "balanced_accuracy": 0.35145455,
-        "roc_auc": 0.71572008
-      }
-    },
-    {
-      "cell": "cap_10000",
       "model_id": "XT",
       "values": {
         "f1_macro": 0.26965492,
         "matthews_corrcoef": 0.23027318,
         "balanced_accuracy": 0.30545455,
-        "roc_auc": 0.70154097
+        "roc_auc": 0.70015487
       }
     },
     {
@@ -258,7 +238,7 @@
         "f1_macro": 0.31357616,
         "matthews_corrcoef": 0.27873974,
         "balanced_accuracy": 0.34818182,
-        "roc_auc": 0.72205868
+        "roc_auc": 0.72188513
       }
     },
     {
@@ -323,22 +303,22 @@
     },
     {
       "cell": "cap_10000_n100",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.45404641,
+        "matthews_corrcoef": 0.40445337,
+        "balanced_accuracy": 0.45627273,
+        "roc_auc": 0.80024837
+      }
+    },
+    {
+      "cell": "cap_10000_n100",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.45971314,
         "matthews_corrcoef": 0.4094034,
         "balanced_accuracy": 0.46127273,
         "roc_auc": 0.789657
-      }
-    },
-    {
-      "cell": "cap_10000_n100",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.43520464,
-        "matthews_corrcoef": 0.38491785,
-        "balanced_accuracy": 0.44727273,
-        "roc_auc": 0.78581084
       }
     },
     {
@@ -398,7 +378,7 @@
         "f1_macro": 0.26587631,
         "matthews_corrcoef": 0.18868695,
         "balanced_accuracy": 0.29627273,
-        "roc_auc": 0.6985167
+        "roc_auc": 0.69790785
       }
     },
     {
@@ -408,7 +388,7 @@
         "f1_macro": 0.32626182,
         "matthews_corrcoef": 0.28958795,
         "balanced_accuracy": 0.35490909,
-        "roc_auc": 0.70893529
+        "roc_auc": 0.70904361
       }
     },
     {
@@ -478,7 +458,7 @@
         "f1_macro": 0.24564017,
         "matthews_corrcoef": 0.20844878,
         "balanced_accuracy": 0.28209091,
-        "roc_auc": 0.68164
+        "roc_auc": 0.68173776
       }
     },
     {
@@ -518,7 +498,7 @@
         "f1_macro": 0.29610653,
         "matthews_corrcoef": 0.25826453,
         "balanced_accuracy": 0.32418182,
-        "roc_auc": 0.70042419
+        "roc_auc": 0.70166465
       }
     },
     {
@@ -528,7 +508,7 @@
         "f1_macro": 0.27909765,
         "matthews_corrcoef": 0.24078081,
         "balanced_accuracy": 0.31418182,
-        "roc_auc": 0.70464876
+        "roc_auc": 0.70520347
       }
     },
     {
@@ -579,6 +559,16 @@
         "matthews_corrcoef": 0.1214219,
         "balanced_accuracy": 0.25,
         "roc_auc": 0.54685182
+      }
+    },
+    {
+      "cell": "cap_10000_n20",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.25946446,
+        "matthews_corrcoef": 0.1180218,
+        "balanced_accuracy": 0.28481818,
+        "roc_auc": 0.59443672
       }
     },
     {
@@ -638,7 +628,7 @@
         "f1_macro": 0.11863546,
         "matthews_corrcoef": 0.02606767,
         "balanced_accuracy": 0.211,
-        "roc_auc": 0.56668963
+        "roc_auc": 0.56659916
       }
     },
     {
@@ -658,7 +648,7 @@
         "f1_macro": 0.17320127,
         "matthews_corrcoef": 0.00763103,
         "balanced_accuracy": 0.20190909,
-        "roc_auc": 0.5417707
+        "roc_auc": 0.54229912
       }
     },
     {
@@ -758,7 +748,7 @@
         "f1_macro": 0.18892705,
         "matthews_corrcoef": 0.05752243,
         "balanced_accuracy": 0.22127273,
-        "roc_auc": 0.51411245
+        "roc_auc": 0.51425019
       }
     },
     {
@@ -778,7 +768,7 @@
         "f1_macro": 0.18146446,
         "matthews_corrcoef": 0.04311086,
         "balanced_accuracy": 0.21718182,
-        "roc_auc": 0.54800417
+        "roc_auc": 0.54715287
       }
     },
     {
@@ -843,22 +833,22 @@
     },
     {
       "cell": "cap_10000_n50",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.35011997,
+        "matthews_corrcoef": 0.23509143,
+        "balanced_accuracy": 0.35036364,
+        "roc_auc": 0.73561102
+      }
+    },
+    {
+      "cell": "cap_10000_n50",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.36298853,
         "matthews_corrcoef": 0.24567777,
         "balanced_accuracy": 0.36563636,
         "roc_auc": 0.71313475
-      }
-    },
-    {
-      "cell": "cap_10000_n50",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.32322502,
-        "matthews_corrcoef": 0.22063134,
-        "balanced_accuracy": 0.33363636,
-        "roc_auc": 0.68869779
       }
     },
     {
@@ -898,7 +888,7 @@
         "f1_macro": 0.10468015,
         "matthews_corrcoef": 0.01907201,
         "balanced_accuracy": 0.20136364,
-        "roc_auc": 0.65213371
+        "roc_auc": 0.65201249
       }
     },
     {
@@ -908,7 +898,7 @@
         "f1_macro": 0.28369056,
         "matthews_corrcoef": 0.24127365,
         "balanced_accuracy": 0.31590909,
-        "roc_auc": 0.68872347
+        "roc_auc": 0.68861898
       }
     },
     {
@@ -918,17 +908,7 @@
         "f1_macro": 0.22657259,
         "matthews_corrcoef": 0.11157237,
         "balanced_accuracy": 0.25454545,
-        "roc_auc": 0.63852201
-      }
-    },
-    {
-      "cell": "cap_10000_n50",
-      "model_id": "RF-TUNED-V2",
-      "values": {
-        "f1_macro": 0.25795154,
-        "matthews_corrcoef": 0.19554992,
-        "balanced_accuracy": 0.29190909,
-        "roc_auc": 0.65034879
+        "roc_auc": 0.63872622
       }
     },
     {
@@ -998,7 +978,7 @@
         "f1_macro": 0.21340923,
         "matthews_corrcoef": 0.07693257,
         "balanced_accuracy": 0.241,
-        "roc_auc": 0.58173745
+        "roc_auc": 0.58161624
       }
     },
     {
@@ -1008,7 +988,7 @@
         "f1_macro": 0.25521573,
         "matthews_corrcoef": 0.18781914,
         "balanced_accuracy": 0.28863636,
-        "roc_auc": 0.66911911
+        "roc_auc": 0.6689979
       }
     },
     {
@@ -1038,17 +1018,7 @@
         "f1_macro": 0.20254091,
         "matthews_corrcoef": 0.06590036,
         "balanced_accuracy": 0.23254545,
-        "roc_auc": 0.63857712
-      }
-    },
-    {
-      "cell": "cap_10000_n50",
-      "model_id": "XT-TUNED-V2",
-      "values": {
-        "f1_macro": 0.19180054,
-        "matthews_corrcoef": 0.04056453,
-        "balanced_accuracy": 0.23090909,
-        "roc_auc": 0.62336779
+        "roc_auc": 0.63739788
       }
     },
     {
@@ -1103,22 +1073,22 @@
     },
     {
       "cell": "cap_2000",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.43549127,
+        "matthews_corrcoef": 0.39597604,
+        "balanced_accuracy": 0.44527273,
+        "roc_auc": 0.79498185
+      }
+    },
+    {
+      "cell": "cap_2000",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.43236248,
         "matthews_corrcoef": 0.36434407,
         "balanced_accuracy": 0.43527273,
         "roc_auc": 0.7692826
-      }
-    },
-    {
-      "cell": "cap_2000",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.42925574,
-        "matthews_corrcoef": 0.36790021,
-        "balanced_accuracy": 0.44390909,
-        "roc_auc": 0.76849309
       }
     },
     {
@@ -1178,17 +1148,7 @@
         "f1_macro": 0.30395298,
         "matthews_corrcoef": 0.27948424,
         "balanced_accuracy": 0.34254545,
-        "roc_auc": 0.70189364
-      }
-    },
-    {
-      "cell": "cap_2000",
-      "model_id": "RF-TUNED-V2",
-      "values": {
-        "f1_macro": 0.29575302,
-        "matthews_corrcoef": 0.23307972,
-        "balanced_accuracy": 0.32318182,
-        "roc_auc": 0.71851431
+        "roc_auc": 0.70133565
       }
     },
     {
@@ -1298,7 +1258,7 @@
         "f1_macro": 0.27528081,
         "matthews_corrcoef": 0.23806133,
         "balanced_accuracy": 0.31118182,
-        "roc_auc": 0.66382068
+        "roc_auc": 0.66428455
       }
     },
     {
@@ -1308,7 +1268,7 @@
         "f1_macro": 0.28924051,
         "matthews_corrcoef": 0.27040393,
         "balanced_accuracy": 0.33318182,
-        "roc_auc": 0.73498907
+        "roc_auc": 0.73421776
       }
     },
     {
@@ -1363,22 +1323,22 @@
     },
     {
       "cell": "cap_2000_n100",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.41596106,
+        "matthews_corrcoef": 0.36915514,
+        "balanced_accuracy": 0.42227273,
+        "roc_auc": 0.78850137
+      }
+    },
+    {
+      "cell": "cap_2000_n100",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.44975882,
         "matthews_corrcoef": 0.39943316,
         "balanced_accuracy": 0.45427273,
         "roc_auc": 0.77202049
-      }
-    },
-    {
-      "cell": "cap_2000_n100",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.40541737,
-        "matthews_corrcoef": 0.37274385,
-        "balanced_accuracy": 0.42027273,
-        "roc_auc": 0.75822995
       }
     },
     {
@@ -1438,17 +1398,7 @@
         "f1_macro": 0.27313095,
         "matthews_corrcoef": 0.21622422,
         "balanced_accuracy": 0.30618182,
-        "roc_auc": 0.7046268
-      }
-    },
-    {
-      "cell": "cap_2000_n100",
-      "model_id": "RF-TUNED-V2",
-      "values": {
-        "f1_macro": 0.29747894,
-        "matthews_corrcoef": 0.24104049,
-        "balanced_accuracy": 0.32490909,
-        "roc_auc": 0.72162526
+        "roc_auc": 0.70414048
       }
     },
     {
@@ -1558,7 +1508,7 @@
         "f1_macro": 0.25483708,
         "matthews_corrcoef": 0.17918511,
         "balanced_accuracy": 0.28790909,
-        "roc_auc": 0.66834013
+        "roc_auc": 0.66805953
       }
     },
     {
@@ -1568,7 +1518,7 @@
         "f1_macro": 0.2963675,
         "matthews_corrcoef": 0.24246384,
         "balanced_accuracy": 0.32527273,
-        "roc_auc": 0.73136066
+        "roc_auc": 0.73092804
       }
     },
     {
@@ -1619,6 +1569,16 @@
         "matthews_corrcoef": 0.07079873,
         "balanced_accuracy": 0.227,
         "roc_auc": 0.54765264
+      }
+    },
+    {
+      "cell": "cap_2000_n20",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.22749335,
+        "matthews_corrcoef": 0.09037803,
+        "balanced_accuracy": 0.25472727,
+        "roc_auc": 0.6007784
       }
     },
     {
@@ -1698,7 +1658,7 @@
         "f1_macro": 0.18451924,
         "matthews_corrcoef": 0.05412406,
         "balanced_accuracy": 0.22545455,
-        "roc_auc": 0.55490853
+        "roc_auc": 0.5551722
       }
     },
     {
@@ -1778,7 +1738,7 @@
         "f1_macro": 0.18558761,
         "matthews_corrcoef": 0.06939219,
         "balanced_accuracy": 0.23227273,
-        "roc_auc": 0.54345425
+        "roc_auc": 0.54343773
       }
     },
     {
@@ -1798,7 +1758,7 @@
         "f1_macro": 0.18834158,
         "matthews_corrcoef": 0.05691677,
         "balanced_accuracy": 0.22418182,
-        "roc_auc": 0.50382113
+        "roc_auc": 0.50422693
       }
     },
     {
@@ -1818,7 +1778,7 @@
         "f1_macro": 0.17339952,
         "matthews_corrcoef": 0.02449249,
         "balanced_accuracy": 0.20854545,
-        "roc_auc": 0.54920373
+        "roc_auc": 0.54842405
       }
     },
     {
@@ -1883,22 +1843,22 @@
     },
     {
       "cell": "cap_2000_n50",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.37463336,
+        "matthews_corrcoef": 0.28164829,
+        "balanced_accuracy": 0.38990909,
+        "roc_auc": 0.7122873
+      }
+    },
+    {
+      "cell": "cap_2000_n50",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.36384121,
         "matthews_corrcoef": 0.2464351,
         "balanced_accuracy": 0.36754545,
         "roc_auc": 0.69597156
-      }
-    },
-    {
-      "cell": "cap_2000_n50",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.35714981,
-        "matthews_corrcoef": 0.22613892,
-        "balanced_accuracy": 0.357,
-        "roc_auc": 0.68623449
       }
     },
     {
@@ -1928,7 +1888,7 @@
         "f1_macro": 0.25513649,
         "matthews_corrcoef": 0.14705097,
         "balanced_accuracy": 0.27163636,
-        "roc_auc": 0.64503136
+        "roc_auc": 0.64491014
       }
     },
     {
@@ -1938,7 +1898,7 @@
         "f1_macro": 0.26582958,
         "matthews_corrcoef": 0.1670611,
         "balanced_accuracy": 0.28863636,
-        "roc_auc": 0.64219796
+        "roc_auc": 0.64207675
       }
     },
     {
@@ -1958,17 +1918,7 @@
         "f1_macro": 0.21398972,
         "matthews_corrcoef": 0.07789062,
         "balanced_accuracy": 0.23990909,
-        "roc_auc": 0.6179058
-      }
-    },
-    {
-      "cell": "cap_2000_n50",
-      "model_id": "RF-TUNED-V2",
-      "values": {
-        "f1_macro": 0.21286024,
-        "matthews_corrcoef": 0.08410522,
-        "balanced_accuracy": 0.24118182,
-        "roc_auc": 0.60124382
+        "roc_auc": 0.61751054
       }
     },
     {
@@ -2078,7 +2028,7 @@
         "f1_macro": 0.22092457,
         "matthews_corrcoef": 0.10302831,
         "balanced_accuracy": 0.24954545,
-        "roc_auc": 0.61930002
+        "roc_auc": 0.61883465
       }
     },
     {
@@ -2088,7 +2038,7 @@
         "f1_macro": 0.21069426,
         "matthews_corrcoef": 0.09964105,
         "balanced_accuracy": 0.24390909,
-        "roc_auc": 0.62575846
+        "roc_auc": 0.62472802
       }
     },
     {
@@ -2143,6 +2093,16 @@
     },
     {
       "cell": "cap_25000",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.4390396,
+        "matthews_corrcoef": 0.44320645,
+        "balanced_accuracy": 0.46354545,
+        "roc_auc": 0.81111936
+      }
+    },
+    {
+      "cell": "cap_25000",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.41698529,
@@ -2158,7 +2118,7 @@
         "f1_macro": 0.44363168,
         "matthews_corrcoef": 0.38026152,
         "balanced_accuracy": 0.45727273,
-        "roc_auc": 0.77504588
+        "roc_auc": 0.7752883
       }
     },
     {
@@ -2218,7 +2178,7 @@
         "f1_macro": 0.26798496,
         "matthews_corrcoef": 0.219787,
         "balanced_accuracy": 0.30381818,
-        "roc_auc": 0.70853103
+        "roc_auc": 0.70851836
       }
     },
     {
@@ -2228,7 +2188,7 @@
         "f1_macro": 0.2884199,
         "matthews_corrcoef": 0.2279098,
         "balanced_accuracy": 0.31727273,
-        "roc_auc": 0.71067237
+        "roc_auc": 0.71133375
       }
     },
     {
@@ -2338,7 +2298,7 @@
         "f1_macro": 0.25014943,
         "matthews_corrcoef": 0.18265564,
         "balanced_accuracy": 0.28181818,
-        "roc_auc": 0.69551576
+        "roc_auc": 0.69428905
       }
     },
     {
@@ -2348,7 +2308,7 @@
         "f1_macro": 0.27434871,
         "matthews_corrcoef": 0.25599665,
         "balanced_accuracy": 0.32181818,
-        "roc_auc": 0.71567562
+        "roc_auc": 0.71563332
       }
     },
     {
@@ -2403,22 +2363,22 @@
     },
     {
       "cell": "cap_25000_n100",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.43294543,
+        "matthews_corrcoef": 0.40957044,
+        "balanced_accuracy": 0.44154545,
+        "roc_auc": 0.81714372
+      }
+    },
+    {
+      "cell": "cap_25000_n100",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.46581247,
         "matthews_corrcoef": 0.41208918,
         "balanced_accuracy": 0.46663636,
         "roc_auc": 0.79006621
-      }
-    },
-    {
-      "cell": "cap_25000_n100",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.376012,
-        "matthews_corrcoef": 0.34067622,
-        "balanced_accuracy": 0.39663636,
-        "roc_auc": 0.76705177
       }
     },
     {
@@ -2468,7 +2428,7 @@
         "f1_macro": 0.36440455,
         "matthews_corrcoef": 0.37784982,
         "balanced_accuracy": 0.40090909,
-        "roc_auc": 0.80534891
+        "roc_auc": 0.8052479
       }
     },
     {
@@ -2478,7 +2438,7 @@
         "f1_macro": 0.31122369,
         "matthews_corrcoef": 0.29915792,
         "balanced_accuracy": 0.34818182,
-        "roc_auc": 0.71173661
+        "roc_auc": 0.71138147
       }
     },
     {
@@ -2488,7 +2448,7 @@
         "f1_macro": 0.31519127,
         "matthews_corrcoef": 0.29382576,
         "balanced_accuracy": 0.35054545,
-        "roc_auc": 0.71897483
+        "roc_auc": 0.7192961
       }
     },
     {
@@ -2598,17 +2558,7 @@
         "f1_macro": 0.30140285,
         "matthews_corrcoef": 0.26467602,
         "balanced_accuracy": 0.33018182,
-        "roc_auc": 0.65033044
-      }
-    },
-    {
-      "cell": "cap_25000_n100",
-      "model_id": "XT-TUNED-V2",
-      "values": {
-        "f1_macro": 0.26461592,
-        "matthews_corrcoef": 0.19461675,
-        "balanced_accuracy": 0.29754545,
-        "roc_auc": 0.70182234
+        "roc_auc": 0.65103489
       }
     },
     {
@@ -2663,6 +2613,16 @@
     },
     {
       "cell": "cap_25000_n20",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.22571402,
+        "matthews_corrcoef": 0.08841314,
+        "balanced_accuracy": 0.26209091,
+        "roc_auc": 0.5866534
+      }
+    },
+    {
+      "cell": "cap_25000_n20",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.20232028,
@@ -2708,7 +2668,7 @@
         "f1_macro": 0.21300649,
         "matthews_corrcoef": 0.11998926,
         "balanced_accuracy": 0.24909091,
-        "roc_auc": 0.60261777
+        "roc_auc": 0.60249656
       }
     },
     {
@@ -2718,7 +2678,7 @@
         "f1_macro": 0.09581395,
         "matthews_corrcoef": 0.0,
         "balanced_accuracy": 0.2,
-        "roc_auc": 0.52675596
+        "roc_auc": 0.5267665
       }
     },
     {
@@ -2728,7 +2688,7 @@
         "f1_macro": 0.22161973,
         "matthews_corrcoef": 0.14188028,
         "balanced_accuracy": 0.26554545,
-        "roc_auc": 0.58115477
+        "roc_auc": 0.58103356
       }
     },
     {
@@ -2738,7 +2698,7 @@
         "f1_macro": 0.17963068,
         "matthews_corrcoef": 0.03477811,
         "balanced_accuracy": 0.21281818,
-        "roc_auc": 0.5542082
+        "roc_auc": 0.55459527
       }
     },
     {
@@ -2818,7 +2778,7 @@
         "f1_macro": 0.15795553,
         "matthews_corrcoef": 0.04773032,
         "balanced_accuracy": 0.21409091,
-        "roc_auc": 0.51867244
+        "roc_auc": 0.51893595
       }
     },
     {
@@ -2838,7 +2798,7 @@
         "f1_macro": 0.14949058,
         "matthews_corrcoef": 0.0048042,
         "balanced_accuracy": 0.18681818,
-        "roc_auc": 0.51726274
+        "roc_auc": 0.51699923
       }
     },
     {
@@ -2858,7 +2818,7 @@
         "f1_macro": 0.20503237,
         "matthews_corrcoef": 0.08065348,
         "balanced_accuracy": 0.23781818,
-        "roc_auc": 0.56716386
+        "roc_auc": 0.56708386
       }
     },
     {
@@ -2923,22 +2883,22 @@
     },
     {
       "cell": "cap_25000_n50",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.34747011,
+        "matthews_corrcoef": 0.26534451,
+        "balanced_accuracy": 0.35,
+        "roc_auc": 0.74017943
+      }
+    },
+    {
+      "cell": "cap_25000_n50",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.30982224,
         "matthews_corrcoef": 0.19930163,
         "balanced_accuracy": 0.31363636,
         "roc_auc": 0.7046058
-      }
-    },
-    {
-      "cell": "cap_25000_n50",
-      "model_id": "LR-TUNED-V2",
-      "values": {
-        "f1_macro": 0.33509545,
-        "matthews_corrcoef": 0.2145689,
-        "balanced_accuracy": 0.34127273,
-        "roc_auc": 0.70743518
       }
     },
     {
@@ -2968,7 +2928,7 @@
         "f1_macro": 0.29008104,
         "matthews_corrcoef": 0.17971668,
         "balanced_accuracy": 0.30945455,
-        "roc_auc": 0.64557828
+        "roc_auc": 0.64587029
       }
     },
     {
@@ -2978,7 +2938,7 @@
         "f1_macro": 0.09581395,
         "matthews_corrcoef": 0.0,
         "balanced_accuracy": 0.2,
-        "roc_auc": 0.64497897
+        "roc_auc": 0.64504402
       }
     },
     {
@@ -2998,17 +2958,7 @@
         "f1_macro": 0.21490811,
         "matthews_corrcoef": 0.0812826,
         "balanced_accuracy": 0.24090909,
-        "roc_auc": 0.62667547
-      }
-    },
-    {
-      "cell": "cap_25000_n50",
-      "model_id": "RF-TUNED-V2",
-      "values": {
-        "f1_macro": 0.24172647,
-        "matthews_corrcoef": 0.13346671,
-        "balanced_accuracy": 0.26727273,
-        "roc_auc": 0.65448438
+        "roc_auc": 0.626874
       }
     },
     {
@@ -3078,7 +3028,7 @@
         "f1_macro": 0.16838399,
         "matthews_corrcoef": 0.07150535,
         "balanced_accuracy": 0.22590909,
-        "roc_auc": 0.58730019
+        "roc_auc": 0.58719569
       }
     },
     {
@@ -3088,7 +3038,7 @@
         "f1_macro": 0.18694733,
         "matthews_corrcoef": 0.12823212,
         "balanced_accuracy": 0.24727273,
-        "roc_auc": 0.66149108
+        "roc_auc": 0.66161229
       }
     },
     {
@@ -3118,7 +3068,7 @@
         "f1_macro": 0.21654844,
         "matthews_corrcoef": 0.10074756,
         "balanced_accuracy": 0.25154545,
-        "roc_auc": 0.63030816
+        "roc_auc": 0.630952
       }
     },
     {
@@ -3128,7 +3078,7 @@
         "f1_macro": 0.2799039,
         "matthews_corrcoef": 0.17861788,
         "balanced_accuracy": 0.29854545,
-        "roc_auc": 0.62684931
+        "roc_auc": 0.62585671
       }
     },
     {
@@ -3193,6 +3143,16 @@
     },
     {
       "cell": "cap_full",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.50982935,
+        "matthews_corrcoef": 0.46029829,
+        "balanced_accuracy": 0.50054545,
+        "roc_auc": 0.81227433
+      }
+    },
+    {
+      "cell": "cap_full",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.41536569,
@@ -3248,7 +3208,7 @@
         "f1_macro": 0.09581395,
         "matthews_corrcoef": 0.0,
         "balanced_accuracy": 0.2,
-        "roc_auc": 0.60339931
+        "roc_auc": 0.60326157
       }
     },
     {
@@ -3268,7 +3228,7 @@
         "f1_macro": 0.32523577,
         "matthews_corrcoef": 0.30858718,
         "balanced_accuracy": 0.35845455,
-        "roc_auc": 0.7218018
+        "roc_auc": 0.72246208
       }
     },
     {
@@ -3348,7 +3308,7 @@
         "f1_macro": 0.19795238,
         "matthews_corrcoef": 0.17681123,
         "balanced_accuracy": 0.26372727,
-        "roc_auc": 0.58288536
+        "roc_auc": 0.58310432
       }
     },
     {
@@ -3358,7 +3318,7 @@
         "f1_macro": 0.23620616,
         "matthews_corrcoef": 0.28321849,
         "balanced_accuracy": 0.30872727,
-        "roc_auc": 0.73824695
+        "roc_auc": 0.73810921
       }
     },
     {
@@ -3388,7 +3348,7 @@
         "f1_macro": 0.28200975,
         "matthews_corrcoef": 0.24064025,
         "balanced_accuracy": 0.31245455,
-        "roc_auc": 0.70324622
+        "roc_auc": 0.70567873
       }
     },
     {
@@ -3453,6 +3413,16 @@
     },
     {
       "cell": "cap_full_n100",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.09581395,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.2,
+        "roc_auc": 0.5
+      }
+    },
+    {
+      "cell": "cap_full_n100",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.43245478,
@@ -3508,7 +3478,7 @@
         "f1_macro": 0.09581395,
         "matthews_corrcoef": 0.0,
         "balanced_accuracy": 0.2,
-        "roc_auc": 0.57388553
+        "roc_auc": 0.57400023
       }
     },
     {
@@ -3528,7 +3498,7 @@
         "f1_macro": 0.31470766,
         "matthews_corrcoef": 0.28207714,
         "balanced_accuracy": 0.34345455,
-        "roc_auc": 0.71134129
+        "roc_auc": 0.71074032
       }
     },
     {
@@ -3608,7 +3578,7 @@
         "f1_macro": 0.18467768,
         "matthews_corrcoef": 0.19288483,
         "balanced_accuracy": 0.257,
-        "roc_auc": 0.63059323
+        "roc_auc": 0.63079548
       }
     },
     {
@@ -3618,7 +3588,7 @@
         "f1_macro": 0.20846647,
         "matthews_corrcoef": 0.25235005,
         "balanced_accuracy": 0.28136364,
-        "roc_auc": 0.73748708
+        "roc_auc": 0.73738607
       }
     },
     {
@@ -3648,7 +3618,7 @@
         "f1_macro": 0.27347212,
         "matthews_corrcoef": 0.21502239,
         "balanced_accuracy": 0.30618182,
-        "roc_auc": 0.68746493
+        "roc_auc": 0.68784966
       }
     },
     {
@@ -3713,6 +3683,16 @@
     },
     {
       "cell": "cap_full_n20",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.20879333,
+        "matthews_corrcoef": 0.04945714,
+        "balanced_accuracy": 0.22181818,
+        "roc_auc": 0.57431371
+      }
+    },
+    {
+      "cell": "cap_full_n20",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.20892512,
@@ -3758,7 +3738,7 @@
         "f1_macro": 0.17448256,
         "matthews_corrcoef": 0.0348947,
         "balanced_accuracy": 0.22663636,
-        "roc_auc": 0.55025239
+        "roc_auc": 0.54754281
       }
     },
     {
@@ -3768,7 +3748,7 @@
         "f1_macro": 0.09581395,
         "matthews_corrcoef": 0.0,
         "balanced_accuracy": 0.2,
-        "roc_auc": 0.50096423
+        "roc_auc": 0.50239891
       }
     },
     {
@@ -3788,7 +3768,7 @@
         "f1_macro": 0.18216053,
         "matthews_corrcoef": 0.05583607,
         "balanced_accuracy": 0.22154545,
-        "roc_auc": 0.55693102
+        "roc_auc": 0.55756713
       }
     },
     {
@@ -3868,7 +3848,7 @@
         "f1_macro": 0.10185365,
         "matthews_corrcoef": -0.05682513,
         "balanced_accuracy": 0.18709091,
-        "roc_auc": 0.49300464
+        "roc_auc": 0.49284563
       }
     },
     {
@@ -3878,7 +3858,7 @@
         "f1_macro": 0.11683959,
         "matthews_corrcoef": 0.04758268,
         "balanced_accuracy": 0.215,
-        "roc_auc": 0.55205734
+        "roc_auc": 0.55230594
       }
     },
     {
@@ -3888,7 +3868,7 @@
         "f1_macro": 0.2236452,
         "matthews_corrcoef": 0.07908283,
         "balanced_accuracy": 0.25390909,
-        "roc_auc": 0.59082428
+        "roc_auc": 0.59071273
       }
     },
     {
@@ -3908,7 +3888,7 @@
         "f1_macro": 0.16644531,
         "matthews_corrcoef": 0.08554705,
         "balanced_accuracy": 0.24018182,
-        "roc_auc": 0.54881556
+        "roc_auc": 0.54851484
       }
     },
     {
@@ -3973,6 +3953,16 @@
     },
     {
       "cell": "cap_full_n50",
+      "model_id": "KUMO-TABULAR-MEDIUM",
+      "values": {
+        "f1_macro": 0.37207903,
+        "matthews_corrcoef": 0.28486096,
+        "balanced_accuracy": 0.38236364,
+        "roc_auc": 0.72043498
+      }
+    },
+    {
+      "cell": "cap_full_n50",
       "model_id": "LR",
       "values": {
         "f1_macro": 0.09581395,
@@ -4018,7 +4008,7 @@
         "f1_macro": 0.31183786,
         "matthews_corrcoef": 0.19871695,
         "balanced_accuracy": 0.33790909,
-        "roc_auc": 0.66981044
+        "roc_auc": 0.66954694
       }
     },
     {
@@ -4028,7 +4018,7 @@
         "f1_macro": 0.09581395,
         "matthews_corrcoef": 0.0,
         "balanced_accuracy": 0.2,
-        "roc_auc": 0.58017615
+        "roc_auc": 0.58011183
       }
     },
     {
@@ -4128,7 +4118,7 @@
         "f1_macro": 0.12641299,
         "matthews_corrcoef": 0.01561362,
         "balanced_accuracy": 0.19918182,
-        "roc_auc": 0.58697753
+        "roc_auc": 0.58672212
       }
     },
     {
@@ -4138,7 +4128,7 @@
         "f1_macro": 0.11276633,
         "matthews_corrcoef": 0.04515904,
         "balanced_accuracy": 0.21,
-        "roc_auc": 0.63334251
+        "roc_auc": 0.63304576
       }
     },
     {
