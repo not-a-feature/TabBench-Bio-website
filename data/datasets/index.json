@@ -9,9 +9,7 @@
     "domain": "tabbench-bio.eu",
     "contact_url": "https://github.com/not-a-feature/TabBench-Bio/issues",
     "affiliation": "Methods in Medical Informatics, University of T\u00fcbingen",
-    "plot_excluded_models": [
-      "DUMMY"
-    ],
+    "plot_excluded_models": ["DUMMY", "CAT", "GBM", "TABPFN-V3", "TABPFN-WIDE", "TABICL"],
     "primary_analysis_view": "strict_nominal_cell",
     "adaptive_analysis_role": "sensitivity_only",
     "paper_analysis_view": "strict",
@@ -282,7 +280,7 @@
     },
     "TABICL": {
       "id": "TABICL",
-      "display": "TabICL",
+      "display": "TabICL v2",
       "tuned_from": null,
       "tuning": null,
       "category": "Tabular Foundation",
