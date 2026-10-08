@@ -19,11 +19,19 @@
     <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span><span class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img"><path d="M20.7 15.1A8.5 8.5 0 0 1 8.9 3.3 8.5 8.5 0 1 0 20.7 15.1Z"></path></svg></span></button>
   </header>
   <main id="top">
-    <section class="page-hero shell"><div class="section-heading"><div><p class="eyebrow">Changelog</p><h2>Benchmark updates, versioned over time.</h2></div><p>Material changes to the benchmark, public artifacts, and website are recorded here.</p></div></section>
-    <section class="section section-muted"><div class="shell changelog">
+    <section class="page-hero shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Changelog</p><h2>Benchmark updates, versioned over time.</h2>
+        </div>
+        <p>Material changes to the benchmark, public artifacts, and website are recorded here.</p>
+      </div>
+    </section>
+      <section class="section section-muted"><div class="shell changelog">
+      <article class="change-entry"><time datetime="2026-09-30">08 October 2026</time><div><h2>LimiX-2 and GeneICL</h2><p>Added LimiX-2 and GeneICL models.</p></div></article>
       <article class="change-entry"><time datetime="2026-09-30">01 October 2026</time><div><h2>New (and tuned) models</h2><p>Added Causalio, Kumo, TabPFN 3.5 and tuned variants of classical ml models.</p></div></article>
       <article class="change-entry"><time datetime="2026-09-30">30 September 2026</time><div><h2>Probability metrics</h2><p>Probability metrics retain the complete labelled class space. ROC-AUC is undefined when a test fold lacks a task class; those folds are omitted from ROC-AUC Elo. Rebuilding reports can therefore change ROC-AUC rankings and published numbers. Log loss uses every probability column without dropping absent test classes.</p></div></article>
-      <article class="change-entry"><time datetime="2026-09-22">22 September 2026</time><div><h2>Model cards</h2><p>Added detailed visualisations of each model’s strengths and weaknesses across dataset modalities and training budgets.</p></div></article>
+      <article class="change-entry"><time datetime="2026-09-22">22 September 2026</time><div><h2>Model cards</h2><p>Added detailed visualisations of each model's strengths and weaknesses across dataset modalities and training budgets.</p></div></article>
       <article class="change-entry"><time datetime="2026-09-21">21 September 2026</time><div><h2>Dataset explorer</h2><p>Added improved per-dataset model comparisons and learning curves across feature and sample budgets.</p></div></article>
       <article class="change-entry"><time datetime="2026-08-20">20 August 2026</time><div><h2>Initial release</h2><p>Published the first TabBench-Bio benchmark website, interactive results, dataset registry, and versioned result artifacts.</p></div></article></div></section>
   </main>

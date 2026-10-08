@@ -2,7 +2,7 @@
   "meta": {
     "title": "TabBench Bio",
     "tagline": "A living benchmark for tabular learning in biomedical HDLSS regimes.",
-    "snapshot_utc": "2026-10-01T12:49:15.376518+00:00",
+    "snapshot_utc": "2026-10-08T07:54:15.962230+00:00",
     "reference_cell": "cap_10000_n100",
     "paper_url": "https://arxiv.org/abs/2609.07441",
     "github_url": "https://github.com/not-a-feature/TabBench-Bio",
@@ -15,7 +15,7 @@
     "primary_analysis_view": "strict_nominal_cell",
     "adaptive_analysis_role": "sensitivity_only",
     "paper_analysis_view": "strict",
-    "configured_model_count": 26,
+    "configured_model_count": 28,
     "evaluation_points_per_model": 6020,
     "bootstrap_rounds": 2000
   },
@@ -70,6 +70,16 @@
       "regular_max_features": null,
       "training_data_overlap": false
     },
+    "GENEICL": {
+      "id": "GENEICL",
+      "display": "GeneICL",
+      "tuned_from": null,
+      "tuning": null,
+      "category": "Tabular Foundation",
+      "color": "#7c3aed",
+      "regular_max_features": null,
+      "training_data_overlap": false
+    },
     "KNN": {
       "id": "KNN",
       "display": "KNN",
@@ -83,6 +93,16 @@
     "KUMO-TABULAR-MEDIUM": {
       "id": "KUMO-TABULAR-MEDIUM",
       "display": "Kumo Tabular (M)",
+      "tuned_from": null,
+      "tuning": null,
+      "category": "Tabular Foundation",
+      "color": "#7c3aed",
+      "regular_max_features": null,
+      "training_data_overlap": false
+    },
+    "LIMIX-2": {
+      "id": "LIMIX-2",
+      "display": "LimiX2",
       "tuned_from": null,
       "tuning": null,
       "category": "Tabular Foundation",

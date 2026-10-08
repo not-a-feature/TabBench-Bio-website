@@ -43,6 +43,16 @@
     },
     {
       "cell": "cap_10000",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.60467359,
+        "matthews_corrcoef": 0.64079868,
+        "balanced_accuracy": 0.65295133,
+        "roc_auc": 0.93285593
+      }
+    },
+    {
+      "cell": "cap_10000",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.5917482,
@@ -59,6 +69,16 @@
         "matthews_corrcoef": 0.77952624,
         "balanced_accuracy": 0.78518315,
         "roc_auc": 0.97355404
+      }
+    },
+    {
+      "cell": "cap_10000",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.84894443,
+        "matthews_corrcoef": 0.83374839,
+        "balanced_accuracy": 0.86317635,
+        "roc_auc": 0.97439529
       }
     },
     {
@@ -303,6 +323,16 @@
     },
     {
       "cell": "cap_10000_n100",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.49044768,
+        "matthews_corrcoef": 0.48154021,
+        "balanced_accuracy": 0.54811355,
+        "roc_auc": 0.87904491
+      }
+    },
+    {
+      "cell": "cap_10000_n100",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.51393838,
@@ -319,6 +349,16 @@
         "matthews_corrcoef": 0.74115644,
         "balanced_accuracy": 0.74919676,
         "roc_auc": 0.95697824
+      }
+    },
+    {
+      "cell": "cap_10000_n100",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.71150453,
+        "matthews_corrcoef": 0.69207488,
+        "balanced_accuracy": 0.74652276,
+        "roc_auc": 0.93774112
       }
     },
     {
@@ -543,6 +583,16 @@
     },
     {
       "cell": "cap_10000_n20",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.25322864,
+        "matthews_corrcoef": 0.19931747,
+        "balanced_accuracy": 0.26175824,
+        "roc_auc": 0.69598005
+      }
+    },
+    {
+      "cell": "cap_10000_n20",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.16195423,
@@ -559,6 +609,16 @@
         "matthews_corrcoef": 0.32113079,
         "balanced_accuracy": 0.40802459,
         "roc_auc": 0.73698583
+      }
+    },
+    {
+      "cell": "cap_10000_n20",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.07670656,
+        "matthews_corrcoef": 0.0707921,
+        "balanced_accuracy": 0.21190476,
+        "roc_auc": 0.70534458
       }
     },
     {
@@ -813,6 +873,16 @@
     },
     {
       "cell": "cap_10000_n50",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.38888908,
+        "matthews_corrcoef": 0.33646265,
+        "balanced_accuracy": 0.44649398,
+        "roc_auc": 0.80922778
+      }
+    },
+    {
+      "cell": "cap_10000_n50",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.38196723,
@@ -829,6 +899,16 @@
         "matthews_corrcoef": 0.53543512,
         "balanced_accuracy": 0.57791732,
         "roc_auc": 0.8982451
+      }
+    },
+    {
+      "cell": "cap_10000_n50",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.38797791,
+        "matthews_corrcoef": 0.35199576,
+        "balanced_accuracy": 0.46185243,
+        "roc_auc": 0.83621043
       }
     },
     {
@@ -1073,6 +1153,16 @@
     },
     {
       "cell": "cap_2000",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.57169823,
+        "matthews_corrcoef": 0.59243319,
+        "balanced_accuracy": 0.6109707,
+        "roc_auc": 0.92445407
+      }
+    },
+    {
+      "cell": "cap_2000",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.59389114,
@@ -1089,6 +1179,16 @@
         "matthews_corrcoef": 0.798716,
         "balanced_accuracy": 0.81597855,
         "roc_auc": 0.97751249
+      }
+    },
+    {
+      "cell": "cap_2000",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.848046,
+        "matthews_corrcoef": 0.83928387,
+        "balanced_accuracy": 0.85934589,
+        "roc_auc": 0.97578646
       }
     },
     {
@@ -1333,6 +1433,16 @@
     },
     {
       "cell": "cap_2000_n100",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.45810676,
+        "matthews_corrcoef": 0.45427284,
+        "balanced_accuracy": 0.51920199,
+        "roc_auc": 0.88615428
+      }
+    },
+    {
+      "cell": "cap_2000_n100",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.53358951,
@@ -1349,6 +1459,16 @@
         "matthews_corrcoef": 0.7640695,
         "balanced_accuracy": 0.78865254,
         "roc_auc": 0.95553503
+      }
+    },
+    {
+      "cell": "cap_2000_n100",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.71971005,
+        "matthews_corrcoef": 0.69433062,
+        "balanced_accuracy": 0.75375981,
+        "roc_auc": 0.94218756
       }
     },
     {
@@ -1573,6 +1693,16 @@
     },
     {
       "cell": "cap_2000_n20",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.25529904,
+        "matthews_corrcoef": 0.20213579,
+        "balanced_accuracy": 0.2823574,
+        "roc_auc": 0.70286503
+      }
+    },
+    {
+      "cell": "cap_2000_n20",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.14682763,
@@ -1589,6 +1719,16 @@
         "matthews_corrcoef": 0.3115284,
         "balanced_accuracy": 0.40496337,
         "roc_auc": 0.74048145
+      }
+    },
+    {
+      "cell": "cap_2000_n20",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.1652033,
+        "matthews_corrcoef": 0.12340804,
+        "balanced_accuracy": 0.275573,
+        "roc_auc": 0.72072797
       }
     },
     {
@@ -1843,6 +1983,16 @@
     },
     {
       "cell": "cap_2000_n50",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.41087066,
+        "matthews_corrcoef": 0.36261702,
+        "balanced_accuracy": 0.45788854,
+        "roc_auc": 0.80856564
+      }
+    },
+    {
+      "cell": "cap_2000_n50",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.3778172,
@@ -1859,6 +2009,16 @@
         "matthews_corrcoef": 0.5234928,
         "balanced_accuracy": 0.55647567,
         "roc_auc": 0.8850303
+      }
+    },
+    {
+      "cell": "cap_2000_n50",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.47623235,
+        "matthews_corrcoef": 0.43198724,
+        "balanced_accuracy": 0.5277865,
+        "roc_auc": 0.84046062
       }
     },
     {
@@ -2103,6 +2263,16 @@
     },
     {
       "cell": "cap_25000",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.59074726,
+        "matthews_corrcoef": 0.6348835,
+        "balanced_accuracy": 0.64138671,
+        "roc_auc": 0.93210831
+      }
+    },
+    {
+      "cell": "cap_25000",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.57045921,
@@ -2119,6 +2289,16 @@
         "matthews_corrcoef": 0.79866625,
         "balanced_accuracy": 0.81518315,
         "roc_auc": 0.97540034
+      }
+    },
+    {
+      "cell": "cap_25000",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.81967258,
+        "matthews_corrcoef": 0.80035839,
+        "balanced_accuracy": 0.84198587,
+        "roc_auc": 0.96955152
       }
     },
     {
@@ -2353,6 +2533,16 @@
     },
     {
       "cell": "cap_25000_n100",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.4926878,
+        "matthews_corrcoef": 0.47905371,
+        "balanced_accuracy": 0.54811355,
+        "roc_auc": 0.88331669
+      }
+    },
+    {
+      "cell": "cap_25000_n100",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.51297638,
@@ -2369,6 +2559,16 @@
         "matthews_corrcoef": 0.74773739,
         "balanced_accuracy": 0.75946886,
         "roc_auc": 0.95483468
+      }
+    },
+    {
+      "cell": "cap_25000_n100",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.69265468,
+        "matthews_corrcoef": 0.66228552,
+        "balanced_accuracy": 0.74356881,
+        "roc_auc": 0.92994437
       }
     },
     {
@@ -2593,6 +2793,16 @@
     },
     {
       "cell": "cap_25000_n20",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.27133971,
+        "matthews_corrcoef": 0.23327119,
+        "balanced_accuracy": 0.31011251,
+        "roc_auc": 0.70346141
+      }
+    },
+    {
+      "cell": "cap_25000_n20",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.1571101,
@@ -2609,6 +2819,16 @@
         "matthews_corrcoef": 0.32912192,
         "balanced_accuracy": 0.41312664,
         "roc_auc": 0.7374026
+      }
+    },
+    {
+      "cell": "cap_25000_n20",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.08207625,
+        "matthews_corrcoef": 0.06368254,
+        "balanced_accuracy": 0.20238095,
+        "roc_auc": 0.70237043
       }
     },
     {
@@ -2863,6 +3083,16 @@
     },
     {
       "cell": "cap_25000_n50",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.39479571,
+        "matthews_corrcoef": 0.35058983,
+        "balanced_accuracy": 0.45399006,
+        "roc_auc": 0.80840493
+      }
+    },
+    {
+      "cell": "cap_25000_n50",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.4117811,
@@ -2879,6 +3109,16 @@
         "matthews_corrcoef": 0.54373222,
         "balanced_accuracy": 0.57223705,
         "roc_auc": 0.90122756
+      }
+    },
+    {
+      "cell": "cap_25000_n50",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.260055,
+        "matthews_corrcoef": 0.21516872,
+        "balanced_accuracy": 0.34612245,
+        "roc_auc": 0.82683497
       }
     },
     {
@@ -3133,6 +3373,16 @@
     },
     {
       "cell": "cap_full",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.60687054,
+        "matthews_corrcoef": 0.64069794,
+        "balanced_accuracy": 0.65448195,
+        "roc_auc": 0.93437078
+      }
+    },
+    {
+      "cell": "cap_full",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.57814367,
@@ -3149,6 +3399,16 @@
         "matthews_corrcoef": 0.78160524,
         "balanced_accuracy": 0.78722397,
         "roc_auc": 0.97332564
+      }
+    },
+    {
+      "cell": "cap_full",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.06965628,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.14285714,
+        "roc_auc": 0.5
       }
     },
     {
@@ -3393,6 +3653,16 @@
     },
     {
       "cell": "cap_full_n100",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.46686851,
+        "matthews_corrcoef": 0.44624238,
+        "balanced_accuracy": 0.52491627,
+        "roc_auc": 0.88173353
+      }
+    },
+    {
+      "cell": "cap_full_n100",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.50749135,
@@ -3409,6 +3679,16 @@
         "matthews_corrcoef": 0.74263814,
         "balanced_accuracy": 0.76110152,
         "roc_auc": 0.95447556
+      }
+    },
+    {
+      "cell": "cap_full_n100",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.06965628,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.14285714,
+        "roc_auc": 0.5
       }
     },
     {
@@ -3643,6 +3923,16 @@
     },
     {
       "cell": "cap_full_n20",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.25186385,
+        "matthews_corrcoef": 0.20999152,
+        "balanced_accuracy": 0.27422815,
+        "roc_auc": 0.70623718
+      }
+    },
+    {
+      "cell": "cap_full_n20",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.1546909,
@@ -3659,6 +3949,16 @@
         "matthews_corrcoef": 0.30692316,
         "balanced_accuracy": 0.39186813,
         "roc_auc": 0.74076176
+      }
+    },
+    {
+      "cell": "cap_full_n20",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.06701089,
+        "matthews_corrcoef": 0.02728328,
+        "balanced_accuracy": 0.17857143,
+        "roc_auc": 0.6496544
       }
     },
     {
@@ -3913,6 +4213,16 @@
     },
     {
       "cell": "cap_full_n50",
+      "model_id": "GENEICL",
+      "values": {
+        "f1_macro": 0.4056839,
+        "matthews_corrcoef": 0.34371098,
+        "balanced_accuracy": 0.46498953,
+        "roc_auc": 0.81089225
+      }
+    },
+    {
+      "cell": "cap_full_n50",
       "model_id": "KNN",
       "values": {
         "f1_macro": 0.40262829,
@@ -3929,6 +4239,16 @@
         "matthews_corrcoef": 0.55348123,
         "balanced_accuracy": 0.60019623,
         "roc_auc": 0.90141579
+      }
+    },
+    {
+      "cell": "cap_full_n50",
+      "model_id": "LIMIX-2",
+      "values": {
+        "f1_macro": 0.1299882,
+        "matthews_corrcoef": 0.06421525,
+        "balanced_accuracy": 0.1994898,
+        "roc_auc": 0.5705336
       }
     },
     {
