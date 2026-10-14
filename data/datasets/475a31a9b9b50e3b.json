@@ -2133,6 +2133,16 @@
     },
     {
       "cell": "cap_25000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.88252456,
+        "matthews_corrcoef": 0.77781589,
+        "balanced_accuracy": 0.88478261,
+        "roc_auc": 0.94732163
+      }
+    },
+    {
+      "cell": "cap_25000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.87372616,

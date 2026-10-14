@@ -123,6 +123,16 @@
     },
     {
       "cell": "cap_10000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.96978331,
+        "matthews_corrcoef": 0.93958364,
+        "balanced_accuracy": 0.96978514,
+        "roc_auc": 0.99508498
+      }
+    },
+    {
+      "cell": "cap_10000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.96704494,
@@ -1963,6 +1973,16 @@
     },
     {
       "cell": "cap_2000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.97026449,
+        "matthews_corrcoef": 0.94060115,
+        "balanced_accuracy": 0.97026635,
+        "roc_auc": 0.99519271
+      }
+    },
+    {
+      "cell": "cap_2000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.96768108,
@@ -3513,6 +3533,16 @@
     },
     {
       "cell": "cap_2000_n500",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.94193343,
+        "matthews_corrcoef": 0.88400552,
+        "balanced_accuracy": 0.94193072,
+        "roc_auc": 0.98553183
+      }
+    },
+    {
+      "cell": "cap_2000_n500",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.9351882,
@@ -3779,6 +3809,16 @@
         "matthews_corrcoef": 0.93879656,
         "balanced_accuracy": 0.96937925,
         "roc_auc": 0.99477532
+      }
+    },
+    {
+      "cell": "cap_25000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.96978331,
+        "matthews_corrcoef": 0.93958364,
+        "balanced_accuracy": 0.96978514,
+        "roc_auc": 0.99508498
       }
     },
     {
@@ -5619,6 +5659,16 @@
         "matthews_corrcoef": 0.93879656,
         "balanced_accuracy": 0.96937925,
         "roc_auc": 0.99477532
+      }
+    },
+    {
+      "cell": "cap_full",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.96978331,
+        "matthews_corrcoef": 0.93958364,
+        "balanced_accuracy": 0.96978514,
+        "roc_auc": 0.99508498
       }
     },
     {

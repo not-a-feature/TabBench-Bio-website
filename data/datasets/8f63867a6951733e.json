@@ -113,6 +113,16 @@
     },
     {
       "cell": "cap_10000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.52863067,
+        "matthews_corrcoef": 0.51348614,
+        "balanced_accuracy": 0.53383592,
+        "roc_auc": 0.83597682
+      }
+    },
+    {
+      "cell": "cap_10000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.52764129,
@@ -683,6 +693,16 @@
     },
     {
       "cell": "cap_10000_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.52235168,
+        "matthews_corrcoef": 0.49428602,
+        "balanced_accuracy": 0.52629758,
+        "roc_auc": 0.81596606
+      }
+    },
+    {
+      "cell": "cap_10000_n1000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.51013932,
@@ -949,6 +969,16 @@
         "matthews_corrcoef": 0.01436995,
         "balanced_accuracy": 0.3387686,
         "roc_auc": 0.49241766
+      }
+    },
+    {
+      "cell": "cap_10000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.28011126,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.33333333,
+        "roc_auc": 0.5
       }
     },
     {
@@ -1493,6 +1523,16 @@
     },
     {
       "cell": "cap_10000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.36907727,
+        "matthews_corrcoef": 0.12413656,
+        "balanced_accuracy": 0.38590581,
+        "roc_auc": 0.54752444
+      }
+    },
+    {
+      "cell": "cap_10000_n50",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.38098922,
@@ -1739,6 +1779,16 @@
         "matthews_corrcoef": 0.46267342,
         "balanced_accuracy": 0.50507103,
         "roc_auc": 0.78726747
+      }
+    },
+    {
+      "cell": "cap_10000_n500",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.40161051,
+        "matthews_corrcoef": 0.23634393,
+        "balanced_accuracy": 0.42238563,
+        "roc_auc": 0.7052742
       }
     },
     {
@@ -2013,6 +2063,16 @@
     },
     {
       "cell": "cap_2000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.51478782,
+        "matthews_corrcoef": 0.50176663,
+        "balanced_accuracy": 0.51709281,
+        "roc_auc": 0.83094237
+      }
+    },
+    {
+      "cell": "cap_2000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.51938299,
@@ -2269,6 +2329,16 @@
         "matthews_corrcoef": 0.09699853,
         "balanced_accuracy": 0.35168209,
         "roc_auc": 0.58060283
+      }
+    },
+    {
+      "cell": "cap_2000_n100",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.33709033,
+        "matthews_corrcoef": 0.08655906,
+        "balanced_accuracy": 0.37178763,
+        "roc_auc": 0.54997386
       }
     },
     {
@@ -2553,6 +2623,16 @@
     },
     {
       "cell": "cap_2000_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.52421714,
+        "matthews_corrcoef": 0.5164825,
+        "balanced_accuracy": 0.52843386,
+        "roc_auc": 0.83139624
+      }
+    },
+    {
+      "cell": "cap_2000_n1000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.51069569,
@@ -2819,6 +2899,16 @@
         "matthews_corrcoef": 0.0,
         "balanced_accuracy": 0.33333333,
         "roc_auc": 0.48671261
+      }
+    },
+    {
+      "cell": "cap_2000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.28011126,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.33333333,
+        "roc_auc": 0.5
       }
     },
     {
@@ -3113,6 +3203,16 @@
     },
     {
       "cell": "cap_2000_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.40716663,
+        "matthews_corrcoef": 0.24343885,
+        "balanced_accuracy": 0.42115998,
+        "roc_auc": 0.64977157
+      }
+    },
+    {
+      "cell": "cap_2000_n200",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.45731533,
@@ -3389,6 +3489,16 @@
         "matthews_corrcoef": 0.01448444,
         "balanced_accuracy": 0.33610425,
         "roc_auc": 0.53063251
+      }
+    },
+    {
+      "cell": "cap_2000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.31526477,
+        "matthews_corrcoef": 0.04820864,
+        "balanced_accuracy": 0.34110081,
+        "roc_auc": 0.52287561
       }
     },
     {
@@ -3909,6 +4019,16 @@
         "matthews_corrcoef": 0.50932429,
         "balanced_accuracy": 0.52694067,
         "roc_auc": 0.83624209
+      }
+    },
+    {
+      "cell": "cap_25000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.52863067,
+        "matthews_corrcoef": 0.51348614,
+        "balanced_accuracy": 0.53383592,
+        "roc_auc": 0.83597682
       }
     },
     {
@@ -4473,6 +4593,16 @@
     },
     {
       "cell": "cap_25000_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.52235168,
+        "matthews_corrcoef": 0.49428602,
+        "balanced_accuracy": 0.52629758,
+        "roc_auc": 0.81596606
+      }
+    },
+    {
+      "cell": "cap_25000_n1000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.51013932,
@@ -4739,6 +4869,16 @@
         "matthews_corrcoef": 0.01436995,
         "balanced_accuracy": 0.3387686,
         "roc_auc": 0.49241766
+      }
+    },
+    {
+      "cell": "cap_25000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.28011126,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.33333333,
+        "roc_auc": 0.5
       }
     },
     {
@@ -5283,6 +5423,16 @@
     },
     {
       "cell": "cap_25000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.36907727,
+        "matthews_corrcoef": 0.12413656,
+        "balanced_accuracy": 0.38590581,
+        "roc_auc": 0.54752444
+      }
+    },
+    {
+      "cell": "cap_25000_n50",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.38098922,
@@ -5529,6 +5679,16 @@
         "matthews_corrcoef": 0.46267342,
         "balanced_accuracy": 0.50507103,
         "roc_auc": 0.78726747
+      }
+    },
+    {
+      "cell": "cap_25000_n500",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.40161051,
+        "matthews_corrcoef": 0.23634393,
+        "balanced_accuracy": 0.42238563,
+        "roc_auc": 0.7052742
       }
     },
     {
@@ -5809,6 +5969,16 @@
         "matthews_corrcoef": 0.50932429,
         "balanced_accuracy": 0.52694067,
         "roc_auc": 0.83624209
+      }
+    },
+    {
+      "cell": "cap_full",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.52863067,
+        "matthews_corrcoef": 0.51348614,
+        "balanced_accuracy": 0.53383592,
+        "roc_auc": 0.83597682
       }
     },
     {
@@ -6373,6 +6543,16 @@
     },
     {
       "cell": "cap_full_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.52235168,
+        "matthews_corrcoef": 0.49428602,
+        "balanced_accuracy": 0.52629758,
+        "roc_auc": 0.81596606
+      }
+    },
+    {
+      "cell": "cap_full_n1000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.51013932,
@@ -6639,6 +6819,16 @@
         "matthews_corrcoef": 0.01436995,
         "balanced_accuracy": 0.3387686,
         "roc_auc": 0.49241766
+      }
+    },
+    {
+      "cell": "cap_full_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.28011126,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.33333333,
+        "roc_auc": 0.5
       }
     },
     {
@@ -7183,6 +7373,16 @@
     },
     {
       "cell": "cap_full_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.36907727,
+        "matthews_corrcoef": 0.12413656,
+        "balanced_accuracy": 0.38590581,
+        "roc_auc": 0.54752444
+      }
+    },
+    {
+      "cell": "cap_full_n50",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.38098922,
@@ -7429,6 +7629,16 @@
         "matthews_corrcoef": 0.46267342,
         "balanced_accuracy": 0.50507103,
         "roc_auc": 0.78726747
+      }
+    },
+    {
+      "cell": "cap_full_n500",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.40161051,
+        "matthews_corrcoef": 0.23634393,
+        "balanced_accuracy": 0.42238563,
+        "roc_auc": 0.7052742
       }
     },
     {

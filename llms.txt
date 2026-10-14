@@ -6,29 +6,28 @@ Use the pages below for context and the canonical SQLite database for exact, str
 
 ## Results
 
-- Generated from the result bundle at 2026-10-08T07:54:15.962230+00:00.
+- Generated from the result bundle at 2026-10-14T11:01:58.416970+00:00.
 - 43 registered datasets: 30 classification, 13 regression.
 - Dataset modalities: DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 11, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 8, Other: 2.
-- 28 configured model configurations; 30 currently represented in aggregate results.
+- 29 configured model configurations; 31 currently represented in aggregate results.
 - 28 feature-by-sample operating points currently have aggregate metrics.
 - 6,020 configured dataset-cell-fold evaluation points per model.
-- Run monitoring has recorded 170,029 of 175,010 planned units (97.2%): 119,872 pass, 39,719 design skip, and 10,438 fail.
 
 ## Current reference results
 
 The predeclared reference operating point is p=10,000, n=100. Bradley–Terry Elo combines the classification and regression target comparisons at this cell and anchors Random Forest at 1,000. Target-bootstrap intervals quantify ranking uncertainty.
 
-1. Kumo Tabular (M): Elo 1,216 (95% CI 1,142–1,286; 42 targets)
-2. TabPFN 3.5: Elo 1,201 (95% CI 1,153–1,249; 42 targets)
-3. RealTabPFN 2.5: Elo 1,154 (95% CI 1,098–1,210; 42 targets)
-4. LimiX2: Elo 1,087 (95% CI 1,012–1,165; 42 targets)
-5. TabPFN 3: Elo 1,067 (95% CI 1,015–1,119; 42 targets)
+1. Kumo Tabular (M): Elo 1,216 (95% CI 1,140–1,286; 42 targets)
+2. TabPFN 3.5: Elo 1,201 (95% CI 1,153–1,248; 42 targets)
+3. RealTabPFN 2.5: Elo 1,153 (95% CI 1,098–1,209; 42 targets)
+4. LimiX2: Elo 1,086 (95% CI 1,011–1,165; 42 targets)
+5. TabPFN 3: Elo 1,066 (95% CI 1,014–1,118; 42 targets)
 
 The leading intervals overlap, so the displayed order should not be interpreted as a statistically resolved universal ranking. Use the interactive controls or canonical database for other operating points.
 
 ## Evaluated models
 
-AutoGluon, CatBoost, Causilo, Constant, Extra Trees, Extra Trees (tuned), GeneICL, KNN, Kumo Tabular (M), LightGBM, LimiX2, Logistic Regression, Logistic Regression (tuned), MITRA, MLP, Random Forest, Random Forest (tuned), RealMLP, RealTabPFN 2.5, RealTabPFN v2, TabDPT, TabFM, TabICL v2, TabM, TabPFN 3, TabPFN 3.5, TabPFN Wide (8k), TabPFN Wide 5k (ne3), XGBoost, XGBoost (tuned).
+AutoGluon, CatBoost, Causilo, Constant, Extra Trees, Extra Trees (tuned), GeneICL, KNN, Kumo Tabular (M), LightGBM, LimiX2, Logistic Regression, Logistic Regression (tuned), MITRA, MLP, MLP (tuned), Random Forest, Random Forest (tuned), RealMLP, RealTabPFN 2.5, RealTabPFN v2, TabDPT, TabFM, TabICL v2, TabM, TabPFN 3, TabPFN 3.5, TabPFN Wide (8k), TabPFN Wide 5k (ne3), XGBoost, XGBoost (tuned).
 
 ## Training-data overlap
 

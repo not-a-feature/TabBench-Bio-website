@@ -113,6 +113,16 @@
     },
     {
       "cell": "cap_10000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.8888075,
+        "matthews_corrcoef": 0.85646254,
+        "balanced_accuracy": 0.8808184,
+        "roc_auc": 0.9727147
+      }
+    },
+    {
+      "cell": "cap_10000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.88922824,
@@ -403,6 +413,16 @@
     },
     {
       "cell": "cap_10000_n100",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.7038822,
+        "matthews_corrcoef": 0.69275416,
+        "balanced_accuracy": 0.71070319,
+        "roc_auc": 0.92831822
+      }
+    },
+    {
+      "cell": "cap_10000_n100",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.66856524,
@@ -683,6 +703,16 @@
     },
     {
       "cell": "cap_10000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
+      }
+    },
+    {
+      "cell": "cap_10000_n20",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.32466627,
@@ -959,6 +989,16 @@
         "matthews_corrcoef": 0.77641499,
         "balanced_accuracy": 0.79861979,
         "roc_auc": 0.96040986
+      }
+    },
+    {
+      "cell": "cap_10000_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.78657475,
+        "matthews_corrcoef": 0.78318388,
+        "balanced_accuracy": 0.79435313,
+        "roc_auc": 0.95779647
       }
     },
     {
@@ -1253,6 +1293,16 @@
     },
     {
       "cell": "cap_10000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
+      }
+    },
+    {
+      "cell": "cap_10000_n50",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.49624186,
@@ -1533,6 +1583,16 @@
     },
     {
       "cell": "cap_2000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.88693805,
+        "matthews_corrcoef": 0.86372107,
+        "balanced_accuracy": 0.87364795,
+        "roc_auc": 0.96781304
+      }
+    },
+    {
+      "cell": "cap_2000",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.84458864,
@@ -1803,6 +1863,16 @@
     },
     {
       "cell": "cap_2000_n100",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.69612279,
+        "matthews_corrcoef": 0.69018153,
+        "balanced_accuracy": 0.68317375,
+        "roc_auc": 0.91933628
+      }
+    },
+    {
+      "cell": "cap_2000_n100",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.63636207,
@@ -2069,6 +2139,16 @@
         "matthews_corrcoef": 0.15601189,
         "balanced_accuracy": 0.17199124,
         "roc_auc": 0.69787119
+      }
+    },
+    {
+      "cell": "cap_2000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
       }
     },
     {
@@ -2349,6 +2429,16 @@
         "matthews_corrcoef": 0.78390567,
         "balanced_accuracy": 0.78967571,
         "roc_auc": 0.95732887
+      }
+    },
+    {
+      "cell": "cap_2000_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.82536828,
+        "matthews_corrcoef": 0.81494451,
+        "balanced_accuracy": 0.8269975,
+        "roc_auc": 0.95931342
       }
     },
     {
@@ -2639,6 +2729,16 @@
         "matthews_corrcoef": 0.56250577,
         "balanced_accuracy": 0.50234596,
         "roc_auc": 0.8915431
+      }
+    },
+    {
+      "cell": "cap_2000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
       }
     },
     {
@@ -3483,6 +3583,16 @@
     },
     {
       "cell": "cap_25000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
+      }
+    },
+    {
+      "cell": "cap_25000_n20",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.29947316,
@@ -3759,6 +3869,16 @@
         "matthews_corrcoef": 0.81219981,
         "balanced_accuracy": 0.83342721,
         "roc_auc": 0.96238416
+      }
+    },
+    {
+      "cell": "cap_25000_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.80529886,
+        "matthews_corrcoef": 0.79679941,
+        "balanced_accuracy": 0.8085518,
+        "roc_auc": 0.95930891
       }
     },
     {
@@ -4049,6 +4169,16 @@
         "matthews_corrcoef": 0.58286883,
         "balanced_accuracy": 0.56765062,
         "roc_auc": 0.90883889
+      }
+    },
+    {
+      "cell": "cap_25000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
       }
     },
     {
@@ -4903,6 +5033,16 @@
     },
     {
       "cell": "cap_full_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
+      }
+    },
+    {
+      "cell": "cap_full_n20",
       "model_id": "REALMLP",
       "values": {
         "f1_macro": 0.36110214,
@@ -5459,6 +5599,16 @@
         "matthews_corrcoef": 0.6086548,
         "balanced_accuracy": 0.59796296,
         "roc_auc": 0.89619798
+      }
+    },
+    {
+      "cell": "cap_full_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "f1_macro": 0.06402446,
+        "matthews_corrcoef": 0.0,
+        "balanced_accuracy": 0.11111111,
+        "roc_auc": 0.5
       }
     },
     {

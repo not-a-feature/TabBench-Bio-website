@@ -363,6 +363,15 @@
     },
     {
       "cell": "cap_10000_n100",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.26258814,
+        "mae": 1.02297971,
+        "r2": 0.24421896
+      }
+    },
+    {
+      "cell": "cap_10000_n100",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.31092897,
@@ -584,6 +593,15 @@
         "rmse": 0.9538626,
         "mae": 0.72252387,
         "r2": 0.56804961
+      }
+    },
+    {
+      "cell": "cap_10000_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 0.99348403,
+        "mae": 0.76226305,
+        "r2": 0.53171359
       }
     },
     {
@@ -822,6 +840,15 @@
     },
     {
       "cell": "cap_10000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.48311995,
+        "mae": 1.2410286,
+        "r2": -0.03190282
+      }
+    },
+    {
+      "cell": "cap_10000_n20",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.68559789,
@@ -1056,6 +1083,15 @@
     },
     {
       "cell": "cap_10000_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.19029996,
+        "mae": 0.96196619,
+        "r2": 0.33318566
+      }
+    },
+    {
+      "cell": "cap_10000_n200",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.25733405,
@@ -1277,6 +1313,15 @@
         "rmse": 1.28289235,
         "mae": 1.02197583,
         "r2": 0.2067706
+      }
+    },
+    {
+      "cell": "cap_10000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.25580544,
+        "mae": 1.01682404,
+        "r2": 0.24746849
       }
     },
     {
@@ -1758,6 +1803,15 @@
     },
     {
       "cell": "cap_2000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 0.90886004,
+        "mae": 0.68000284,
+        "r2": 0.60645632
+      }
+    },
+    {
+      "cell": "cap_2000",
       "model_id": "REALMLP",
       "values": {
         "rmse": 0.91147229,
@@ -2217,6 +2271,15 @@
     },
     {
       "cell": "cap_2000_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 0.98752597,
+        "mae": 0.75179626,
+        "r2": 0.53430522
+      }
+    },
+    {
+      "cell": "cap_2000_n1000",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.03500839,
@@ -2460,6 +2523,15 @@
     },
     {
       "cell": "cap_2000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.48441287,
+        "mae": 1.24469857,
+        "r2": -0.0339466
+      }
+    },
+    {
+      "cell": "cap_2000_n20",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.79550042,
@@ -2694,6 +2766,15 @@
     },
     {
       "cell": "cap_2000_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.17193241,
+        "mae": 0.92811251,
+        "r2": 0.35017642
+      }
+    },
+    {
+      "cell": "cap_2000_n200",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.21576346,
@@ -2924,6 +3005,15 @@
         "rmse": 1.28031797,
         "mae": 1.02919895,
         "r2": 0.21400919
+      }
+    },
+    {
+      "cell": "cap_2000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.26673246,
+        "mae": 1.03052095,
+        "r2": 0.23603937
       }
     },
     {
@@ -3639,6 +3729,15 @@
     },
     {
       "cell": "cap_25000_n100",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.26258814,
+        "mae": 1.02297971,
+        "r2": 0.24421896
+      }
+    },
+    {
+      "cell": "cap_25000_n100",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.31092897,
@@ -3860,6 +3959,15 @@
         "rmse": 0.9538626,
         "mae": 0.72252387,
         "r2": 0.56804961
+      }
+    },
+    {
+      "cell": "cap_25000_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 0.99348403,
+        "mae": 0.76226305,
+        "r2": 0.53171359
       }
     },
     {
@@ -4098,6 +4206,15 @@
     },
     {
       "cell": "cap_25000_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.48311995,
+        "mae": 1.2410286,
+        "r2": -0.03190282
+      }
+    },
+    {
+      "cell": "cap_25000_n20",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.68559789,
@@ -4332,6 +4449,15 @@
     },
     {
       "cell": "cap_25000_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.19029996,
+        "mae": 0.96196619,
+        "r2": 0.33318566
+      }
+    },
+    {
+      "cell": "cap_25000_n200",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.25733405,
@@ -4553,6 +4679,15 @@
         "rmse": 1.28289235,
         "mae": 1.02197583,
         "r2": 0.2067706
+      }
+    },
+    {
+      "cell": "cap_25000_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.25580544,
+        "mae": 1.01682404,
+        "r2": 0.24746849
       }
     },
     {
@@ -5286,6 +5421,15 @@
     },
     {
       "cell": "cap_full_n100",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.26258814,
+        "mae": 1.02297971,
+        "r2": 0.24421896
+      }
+    },
+    {
+      "cell": "cap_full_n100",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.31092897,
@@ -5507,6 +5651,15 @@
         "rmse": 0.9538626,
         "mae": 0.72252387,
         "r2": 0.56804961
+      }
+    },
+    {
+      "cell": "cap_full_n1000",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 0.99348403,
+        "mae": 0.76226305,
+        "r2": 0.53171359
       }
     },
     {
@@ -5745,6 +5898,15 @@
     },
     {
       "cell": "cap_full_n20",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.48311995,
+        "mae": 1.2410286,
+        "r2": -0.03190282
+      }
+    },
+    {
+      "cell": "cap_full_n20",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.68559789,
@@ -5979,6 +6141,15 @@
     },
     {
       "cell": "cap_full_n200",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.19029996,
+        "mae": 0.96196619,
+        "r2": 0.33318566
+      }
+    },
+    {
+      "cell": "cap_full_n200",
       "model_id": "REALMLP",
       "values": {
         "rmse": 1.25733405,
@@ -6200,6 +6371,15 @@
         "rmse": 1.28289235,
         "mae": 1.02197583,
         "r2": 0.2067706
+      }
+    },
+    {
+      "cell": "cap_full_n50",
+      "model_id": "NN_TORCH-TUNED",
+      "values": {
+        "rmse": 1.25580544,
+        "mae": 1.01682404,
+        "r2": 0.24746849
       }
     },
     {
