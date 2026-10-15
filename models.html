@@ -85,7 +85,7 @@
             </div>
           </div>
         </article>
-        <article class="panel panel-main panel-collapse is-expanded" id="failure-panel">
+        <article class="panel panel-main" id="failure-panel">
           <div class="panel-head compact">
             <div>
               <p class="panel-kicker">Reliability</p>
@@ -94,17 +94,11 @@
             <div class="controls">
               <label>Dataset modality<select id="failure-domain" aria-label="Failure dataset modality"></select></label>
             </div>
-            <button class="panel-toggle" type="button" aria-expanded="true" aria-controls="failure-content"
-              aria-label="Close Failure rate map"><span class="panel-toggle-label">×</span><span
-                class="collapse-chevron" aria-hidden="true">›</span></button>
           </div>
           <div id="failure-content" class="panel-chart-content">
             <div id="failure-chart" class="plot" role="region"
               aria-label="Failure rate by training samples and feature count"></div>
-            <p class="chart-note">Failed fits / (successful + failed fits) for the selected model and modality. Design
-              skips and excluded default-selected outcomes are omitted. Blank cells have no attempted fits. Hover for
-              counts. The colour scale stays fixed at 0–100%; this chart is independent of the performance sensitivity
-              view.</p>
+            <p class="chart-note">Failed fits / (successful + failed fits) for the selected model and modality. Design skips and excluded default-selected outcomes are omitted. A dash means no attempted fits; 0% means all attempted fits succeeded. Hover for counts. Colours span 0–20%, with rates above 20% using the darkest shade; cell labels and hover retain the actual rate. This chart is independent of the performance sensitivity view.</p>
           </div>
         </article>
       </div>
@@ -126,7 +120,7 @@
   </footer>
   <div id="load-error" class="load-error" hidden></div>
   <script src="js/analytics.js?v=20260908-optout"></script>
-  <script src="js/app.js?v=20261008-model-visibility-3"></script>
+  <script src="js/app.js?v=20261015-heatmap-grid"></script>
 </body>
 
 </html>
