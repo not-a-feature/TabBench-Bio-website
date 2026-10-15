@@ -95,9 +95,8 @@
     crossorigin>
   <link rel="preload" href="assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.min.css?v=20261001-panel-heading-width">
-  <script defer src="assets/plotly-cartesian.min.js"></script>
   <script defer src="js/analytics.js?v=20260908-optout"></script>
-  <script defer src="js/app.js?v=20261008-model-visibility-3"></script>
+  <script defer src="js/app.js?v=20261015-lazy-views"></script>
 </head>
 
 <body data-page="home">
@@ -186,7 +185,7 @@
               then ranked on different target pools, so this view is an optimistic bound rather than a like-for-like
               comparison.</span></p>
         </div>
-        <button id="download-all-figures" class="button figure-download-button" type="button" disabled>Download all
+        <button id="download-all-figures" title="Download current chart selections, including collapsed plots, for all three analysis modes with default and all models (PNG and SVG)." class="button figure-download-button" type="button" disabled>Download all
           figures <span aria-hidden="true">↓</span></button>
       </div>
       <article class="panel panel-main" id="elo-panel">
