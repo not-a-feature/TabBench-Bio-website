@@ -2,26 +2,26 @@
 
 > TabBench-Bio is a living benchmark for tabular learning in high-dimensional biomedical regimes. It compares classical models, neural networks, AutoML, and tabular foundation models across controlled feature and sample budgets.
 
-Use the pages below for context and the canonical SQLite database for exact, structured results. Rankings are operating-point dependent and descriptive rather than universal. The website opens in Strict (primary) mode by default, matching the paper's primary analysis and using nominal-cell results without substitution. Dashboard JSON includes analysis_views.strict (primary). Its analysis_view_files map links separate Adaptive and Failures-omitted JSON files, loaded on demand. Leaderboard JSON top-level rankings follow the Strict default. Adaptive sensitivity results may reuse a verified smaller training-sample cell after a memory failure and are not measurements at the requested larger sample size. All explicit analysis_views remain available. The Failures-omitted view drops failed runs instead of scoring them at chance, which removes a model from those targets, so its ranking is computed on differing target pools and reads as an optimistic bound. Dataset-specific score exports use Strict results.
+Use the pages below for context and the canonical SQLite database for exact, structured results. Rankings are operating-point dependent and descriptive rather than universal. The website opens in Strict (primary) mode by default, matching the paper's primary analysis and using nominal-cell results without substitution. Dashboard JSON includes analysis_views.strict (primary). Its analysis_view_files map links separate Adaptive and Failures-omitted JSON files, loaded on demand. Leaderboard JSON top-level rankings follow the Strict default. Adaptive sensitivity results may reuse a verified smaller training-sample cell after a memory failure and are not measurements at the requested larger sample size. All explicit analysis_views remain available. Tuned failures use their declared untuned parent at the same cell, dataset and fold; other failures use the constant predictor. A failure without its required source result stays missing. The Failures-omitted view drops failed runs instead of imputing them, which removes a model from those targets, so its ranking is computed on differing target pools and reads as an optimistic bound. Dataset-specific score exports use Strict results.
 
 ## Results
 
-- Generated from the result bundle at 2026-10-14T11:01:58.416970+00:00.
-- 43 registered datasets: 30 classification, 13 regression.
-- Dataset modalities: DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 11, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 8, Other: 2.
+- Generated from the result bundle at 2026-10-21T11:25:39.324658+00:00.
+- 46 registered datasets: 33 classification, 13 regression.
+- Dataset modalities: DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 11, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 10, Other: 3.
 - 29 configured model configurations; 31 currently represented in aggregate results.
 - 28 feature-by-sample operating points currently have aggregate metrics.
-- 6,020 configured dataset-cell-fold evaluation points per model.
+- 6,440 configured dataset-cell-fold evaluation points per model.
 
 ## Current reference results
 
 The predeclared reference operating point is p=10,000, n=100. Bradley–Terry Elo combines the classification and regression target comparisons at this cell and anchors Random Forest at 1,000. Target-bootstrap intervals quantify ranking uncertainty.
 
-1. Kumo Tabular (M): Elo 1,216 (95% CI 1,140–1,286; 42 targets)
-2. TabPFN 3.5: Elo 1,201 (95% CI 1,153–1,248; 42 targets)
-3. RealTabPFN 2.5: Elo 1,153 (95% CI 1,098–1,209; 42 targets)
-4. LimiX2: Elo 1,086 (95% CI 1,011–1,165; 42 targets)
-5. TabPFN 3: Elo 1,066 (95% CI 1,014–1,118; 42 targets)
+1. Kumo Tabular (M): Elo 1,221 (95% CI 1,149–1,290; 44 targets)
+2. TabPFN 3.5: Elo 1,195 (95% CI 1,151–1,241; 44 targets)
+3. RealTabPFN 2.5: Elo 1,159 (95% CI 1,104–1,209; 44 targets)
+4. LimiX2: Elo 1,103 (95% CI 1,024–1,178; 44 targets)
+5. TabPFN 3: Elo 1,066 (95% CI 1,017–1,114; 44 targets)
 
 The leading intervals overlap, so the displayed order should not be interpreted as a statistically resolved universal ranking. Use the interactive controls or canonical database for other operating points.
 
@@ -62,7 +62,7 @@ Download the Markdown file directly; no repository clone is needed.
 - [Leaderboard JSON](https://tabbench-bio.eu/data/leaderboard.json): aggregate rankings.
 - [Dataset index JSON](https://tabbench-bio.eu/data/datasets/index.json): task-specific metrics and links to per-dataset scores.
 
-- [Canonical results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.3.0/results.sqlite): 175,111 attempts, SHA-256 `3688d61eb17e880ced6482c5f5c8aad16b55a39b37873fa1f611db0926c9b7a9`
+- [Canonical results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.4.0/results.sqlite): 187,757 attempts, SHA-256 `10d5b3e2b1e4c492b32e1d54a113b897fc8da04595e91db4c34f9d68b5f4ee43`
 
 ## Citation
 

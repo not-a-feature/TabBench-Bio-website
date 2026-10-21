@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#f4f5f1">
   <link rel="canonical" href="https://tabbench-bio.eu/">
   <link rel="alternate" type="application/vnd.sqlite3"
-    href="https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.3.0/results.sqlite"
+    href="https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.4.0/results.sqlite"
     title="TabBench-Bio results">
   <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
     title="TabBench-Bio guide for AI agents">
@@ -19,75 +19,57 @@
   <meta property="og:url" content="https://tabbench-bio.eu/">
   <meta property="og:title" content="TabBench-Bio">
   <meta property="og:description" content="A living benchmark for tabular learning in biomedical HDLSS regimes.">
-  <meta property="og:image" content="https://tabbench-bio.eu/assets/og.png?v=6f08f9d7776a2c3e">
+  <meta property="og:image" content="https://tabbench-bio.eu/assets/og.png?v=a360992687efdd29">
   <meta property="og:image:width" content="1732">
   <meta property="og:image:height" content="908">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="TabBench-Bio">
   <meta name="twitter:description" content="A living benchmark for tabular learning in biomedical HDLSS regimes.">
-  <meta name="twitter:image" content="https://tabbench-bio.eu/assets/og.png?v=6f08f9d7776a2c3e">
+  <meta name="twitter:image" content="https://tabbench-bio.eu/assets/og.png?v=a360992687efdd29">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Dataset",
-  "name": "TabBench-Bio",
-  "description": "A living benchmark for tabular learning in high-dimensional biomedical regimes.",
-  "url": "https://tabbench-bio.eu/",
-  "isAccessibleForFree": true,
-  "citation": "Kreuer, J.; Ouaari, S.; Hellmig, J.; Braitinger, J.; Pfeifer, N. (2026). TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables. arXiv:2609.07441. https://doi.org/10.48550/arXiv.2609.07441",
-  "creator": [
     {
-      "@type": "Person",
-      "name": "Jules Kreuer",
-      "sameAs": "https://orcid.org/0000-0002-7305-833X"
-    },
-    {
-      "@type": "Person",
-      "name": "Julia Hellmig"
-    },
-    {
-      "@type": "Person",
-      "name": "Julius Braitinger"
-    },
-    {
-      "@type": "Person",
-      "name": "Sofiane Ouaari",
-      "sameAs": "https://orcid.org/0009-0000-0942-3796"
-    },
-    {
-      "@type": "Person",
-      "name": "Nico Pfeifer",
-      "sameAs": "https://orcid.org/0000-0002-4647-8566"
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "TabBench-Bio",
+      "description": "A living benchmark for tabular learning in high-dimensional biomedical regimes.",
+      "url": "https://tabbench-bio.eu/",
+      "isAccessibleForFree": true,
+      "citation": "Kreuer, J.; Ouaari, S.; Hellmig, J.; Braitinger, J.; Pfeifer, N. (2026). TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables. arXiv:2609.07441. https://doi.org/10.48550/arXiv.2609.07441",
+      "creator": [
+        {"@type": "Person", "name": "Jules Kreuer", "sameAs": "https://orcid.org/0000-0002-7305-833X"},
+        {"@type": "Person", "name": "Julia Hellmig"},
+        {"@type": "Person", "name": "Julius Braitinger"},
+        {"@type": "Person", "name": "Sofiane Ouaari", "sameAs": "https://orcid.org/0009-0000-0942-3796"},
+        {"@type": "Person", "name": "Nico Pfeifer", "sameAs": "https://orcid.org/0000-0002-4647-8566"}
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Results SQLite",
+          "encodingFormat": "application/vnd.sqlite3",
+          "contentUrl": "https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.4.0/results.sqlite",
+          "sha256": "10d5b3e2b1e4c492b32e1d54a113b897fc8da04595e91db4c34f9d68b5f4ee43"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Dataset metadata",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://tabbench-bio.eu/data/datasets/index.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Reference Elo leaderboard",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://tabbench-bio.eu/data/leaderboard.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Citation metadata",
+          "encodingFormat": "text/x-citation-cff",
+          "contentUrl": "https://tabbench-bio.eu/CITATION.cff"
+        }
+      ]
     }
-  ],
-  "distribution": [
-    {
-      "@type": "DataDownload",
-      "name": "Results SQLite",
-      "encodingFormat": "application/vnd.sqlite3",
-      "contentUrl": "https://github.com/not-a-feature/TabBench-Bio/releases/download/v0.3.0/results.sqlite",
-      "sha256": "3688d61eb17e880ced6482c5f5c8aad16b55a39b37873fa1f611db0926c9b7a9"
-    },
-    {
-      "@type": "DataDownload",
-      "name": "Dataset metadata",
-      "encodingFormat": "application/json",
-      "contentUrl": "https://tabbench-bio.eu/data/datasets/index.json"
-    },
-    {
-      "@type": "DataDownload",
-      "name": "Reference Elo leaderboard",
-      "encodingFormat": "application/json",
-      "contentUrl": "https://tabbench-bio.eu/data/leaderboard.json"
-    },
-    {
-      "@type": "DataDownload",
-      "name": "Citation metadata",
-      "encodingFormat": "text/x-citation-cff",
-      "contentUrl": "https://tabbench-bio.eu/CITATION.cff"
-    }
-  ]
-}
   </script>
   <title>TabBench-Bio</title>
   <link rel="icon" href="assets/favicon.svg?v=20260821-4" type="image/svg+xml">
@@ -96,7 +78,7 @@
   <link rel="preload" href="assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.min.css?v=20261001-panel-heading-width">
   <script defer src="js/analytics.js?v=20260908-optout"></script>
-  <script defer src="js/app.js?v=20261015-static-summary"></script>
+  <script defer src="js/app.js?v=20261021-model-cards"></script>
 </head>
 
 <body data-page="home">
@@ -145,15 +127,15 @@
         <div class="leader-heading">
           <span id="leader-title">Reference leaders</span>
         </div>
-        <ol id="podium-list" class="podium-list" aria-label="Top three models at the reference setting"><li class="podium-place podium-place-1"><span class="podium-contender"><span class="podium-model"><strong>Kumo Tabular (M)</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,216</strong><span>CI 1,140–1,286</span></span></span><span class="podium-step" aria-label="Rank 1">1</span></li><li class="podium-place podium-place-2"><span class="podium-contender"><span class="podium-model"><strong>TabPFN 3.5</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,201</strong><span>CI 1,153–1,248</span></span></span><span class="podium-step" aria-label="Rank 2">2</span></li><li class="podium-place podium-place-3"><span class="podium-contender"><span class="podium-model"><strong>RealTabPFN 2.5</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,153</strong><span>CI 1,098–1,209</span></span></span><span class="podium-step" aria-label="Rank 3">3</span></li></ol>
-        <p id="podium-note" class="podium-note">Top-rated at the reference setting (Macro-F1 Elo · p=10,000, n=100 · 42 targets); 95% intervals overlap, so the ordering is descriptive.</p>
+        <ol id="podium-list" class="podium-list" aria-label="Top three models at the reference setting"><li class="podium-place podium-place-1"><span class="podium-contender"><span class="podium-model"><strong>Kumo Tabular (M)</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,221</strong><span>CI 1,149–1,290</span></span></span><span class="podium-step" aria-label="Rank 1">1</span></li><li class="podium-place podium-place-2"><span class="podium-contender"><span class="podium-model"><strong>TabPFN 3.5</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,195</strong><span>CI 1,151–1,241</span></span></span><span class="podium-step" aria-label="Rank 2">2</span></li><li class="podium-place podium-place-3"><span class="podium-contender"><span class="podium-model"><strong>RealTabPFN 2.5</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,159</strong><span>CI 1,104–1,209</span></span></span><span class="podium-step" aria-label="Rank 3">3</span></li></ol>
+        <p id="podium-note" class="podium-note">Top-rated at the reference setting (Macro-F1 Elo · p=10,000, n=100 · 44 targets); 95% intervals overlap, so the ordering is descriptive.</p>
       </aside>
     </section>
 
     <section class="metric-strip shell" aria-label="Benchmark summary">
-      <div><strong id="dataset-count">43</strong><span>biomedical datasets</span></div>
+      <div><strong id="dataset-count">46</strong><span>biomedical datasets</span></div>
       <div><strong id="model-count">29</strong><span>model configurations</span></div>
-      <div><strong id="evaluation-points-per-model">6,020</strong><span>evaluation points per model</span></div>
+      <div><strong id="evaluation-points-per-model">6,440</strong><span>evaluation points per model</span></div>
       <div><strong>5×</strong><span>cross-validation</span></div>
     </section>
 
@@ -177,16 +159,18 @@
           </div>
           <p id="analysis-view-note" class="analysis-view-note" aria-live="polite"><span id="analysis-view-note-strict"
               class="is-active" aria-hidden="false">Primary analysis: each score comes from the requested feature- and
-              sample-cap cell; no smaller cell is substituted. Failures are scored at chance.</span><span
-              id="analysis-view-note-adaptive" aria-hidden="true">Sensitivity analysis: after a memory failure, a
-              verified result from a smaller sample cap may be carried forward. It is not performance at the requested
-              larger cell.</span><span id="analysis-view-note-conditional" aria-hidden="true">Sensitivity analysis: a
-              failed run is omitted instead of scored at chance, which removes that model from the target. Models are
-              then ranked on different target pools, so this view is an optimistic bound rather than a like-for-like
-              comparison.</span></p>
+              sample-cap cell; no smaller cell is substituted. Tuned failures use the untuned parent; other failures use
+              the constant predictor.</span><span id="analysis-view-note-adaptive" aria-hidden="true">Sensitivity
+              analysis: after a memory failure, a verified result from a smaller sample cap may be carried forward. It
+              is not performance at the requested larger cell.</span><span id="analysis-view-note-conditional"
+              aria-hidden="true">Sensitivity analysis: a failed run is omitted instead of imputed, which removes that
+              model from the target. Models are then ranked on different target pools, so this view is an optimistic
+              bound rather than a like-for-like comparison.</span></p>
         </div>
-        <button id="download-all-figures" title="Download current chart selections, including collapsed plots, for all three analysis modes with default and all models (PNG and SVG)." class="button figure-download-button" type="button" disabled>Download all
-          figures <span aria-hidden="true">↓</span></button>
+        <button id="download-all-figures"
+          title="Download current chart selections, including collapsed plots, for all three analysis modes with default and all models (PNG and SVG)."
+          class="button figure-download-button" type="button" disabled>Download all figures <span
+            aria-hidden="true">↓</span></button>
       </div>
       <article class="panel panel-main" id="elo-panel">
         <div class="panel-head">
@@ -365,8 +349,9 @@
           Candidates are selected on a training-only holdout, then the winner is refitted on the full training fold.</p>
         <p><strong>System configuration.</strong> NVIDIA L40S with 48 GB VRAM, 16 CPU cores and 80 GB RAM.</p>
         <p><strong>Strict website default.</strong> Performance charts and rankings open in Strict
-          (primary) mode, using results at the requested feature and sample budgets. Failures are scored
-          with the constant predictor. Adaptive remains available as a sensitivity view and may reuse a
+          (primary) mode, using results at the requested feature and sample budgets. Tuned failures use
+          the matching untuned model at the same cell and fold; other failures use the constant predictor.
+          Adaptive remains available as a sensitivity view and may reuse a
           verified smaller sample budget after a memory failure. Dataset-specific exports and the downloadable
           LaTeX leaderboard also use Strict results.</p>
       </aside>
