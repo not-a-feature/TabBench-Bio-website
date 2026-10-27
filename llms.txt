@@ -62,7 +62,7 @@ Download the Markdown file directly; no repository clone is needed.
 - [Leaderboard JSON](https://tabbench-bio.eu/data/leaderboard.json): aggregate rankings.
 - [Dataset index JSON](https://tabbench-bio.eu/data/datasets/index.json): task-specific metrics and links to per-dataset scores.
 
-- [Canonical results SQLite](downloads/results.sqlite): 193,660 attempts, SHA-256 `d2c27dc39e8e1581ce265f2573b5e9435cf4b32746d8f630fae90d56f5b7a9c9`
+- [Latest released results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite). The website snapshot used 193,660 attempts and a database with SHA-256 `d2c27dc39e8e1581ce265f2573b5e9435cf4b32746d8f630fae90d56f5b7a9c9`; the latest release may differ. Check the GitHub release asset digest before downloading.
 
 ## Citation
 

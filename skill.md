@@ -39,8 +39,10 @@ For regression or individual datasets, follow the index entry's `scores_file`
 relative to `https://tabbench-bio.eu/data/datasets/`. Read `scores[].values` and
 `metrics[].better` (`high` or `low`). These are Strict dataset scores, not per-fold
 observations or paired significance tests. Do not guess hashed filenames.
-For deeper analysis, use the SQLite entry in `raw_exports` after checking its
-`available`, URL, size and checksum.
+For deeper analysis, use the latest-release SQLite URL in `raw_exports`. Its
+size, record count and checksum describe the website snapshot and may differ
+from the latest release. Check the asset's size and SHA-256 digest through
+https://api.github.com/repos/not-a-feature/TabBench-Bio/releases/latest.
 
 ### Example lookup
 
