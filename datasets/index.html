@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore biological and biomedical datasets for tabular learning: gene expression, DNA methylation, metagenomics, molecular properties and genomic prediction.">
+  <meta name="theme-color" content="#f4f5f1">
+  <link rel="canonical" href="https://tabbench-bio.eu/datasets/">
+  <link rel="alternate" type="application/json" href="https://tabbench-bio.eu/data/datasets/index.json"
+    title="TabBench-Bio dataset metadata">
+  <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
+    title="TabBench-Bio guide for AI agents">
+  <title>Biomedical Datasets Used · TabBench-Bio</title>
+  <link rel="icon" href="/assets/favicon.svg?v=20260821-4" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff2" as="font" type="font/woff2"
+    crossorigin>
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.min.css?v=20260927-tuned-layout">
+  <link rel="stylesheet" href="/dataset-explorer.css?v=20261103-license-badge">
+</head>
+
+<body data-page="datasets">
+  <header class="site-header">
+    <a class="wordmark" href="/index.html" aria-label="TabBench-Bio home"><span class="wordmark-mark"
+        aria-hidden="true"></span><span>TabBench-<strong>Bio</strong></span></a>
+    <nav aria-label="Primary navigation">
+      <a href="/index.html#explore">Explore</a><a href="/datasets/" aria-current="page">Datasets</a><a
+        href="/models/">Models</a><a href="/artifacts.html">Artifacts</a><a href="/changelog.html">Changelog</a><a
+        href="https://github.com/not-a-feature/TabBench-Bio">GitHub</a>
+    </nav>
+    <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark theme" aria-pressed="false"
+      title="Switch to dark theme"><span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span><span
+        class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img">
+          <path d="M20.7 15.1A8.5 8.5 0 0 1 8.9 3.3 8.5 8.5 0 1 0 20.7 15.1Z"></path>
+        </svg></span></button>
+  </header>
+  <main id="top" class="dataset-explorer shell">
+    <header class="dataset-page-heading">
+      <p class="eyebrow">Dataset explorer</p>
+      <h1>Datasets</h1>
+      <p>Browse classification and regression datasets spanning gene expression, DNA methylation, metagenomics,
+        molecular properties, genomic prediction, and sequence-derived embeddings. Each dataset page identifies the
+        prediction target and data source, and compares model scores and learning curves across feature counts and
+        training-sample budgets.</p>
+    </header>
+    <section aria-label="Find datasets">
+      <div class="dataset-filters">
+        <label class="dataset-search-label">Search<input id="dataset-search" type="search"
+            placeholder="Name, identifier, target…" autocomplete="off"></label>
+        <label>Modality<select id="dataset-modality"></select></label>
+        <label>Task<select id="dataset-task"></select></label>
+        <label>Source<select id="dataset-source"></select></label>
+        <label>Sort by<select id="dataset-sort"></select></label>
+      </div>
+      <div class="dataset-registry-status"><span id="dataset-result-count" aria-live="polite">46 of 46 datasets</span><button id="dataset-reset" class="dataset-reset" type="button">Clear filters</button></div>
+      <div class="table-wrap table-wrap-full dataset-registry-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Dataset</th>
+              <th>Modality</th>
+              <th>Target</th>
+              <th>Task</th>
+              <th>Source</th>
+              <th><span class="sr-only">Dataset details</span></th>
+            </tr>
+          </thead>
+          <tbody id="dataset-table"><tr><td><a class="dataset-name dataset-link" href="/datasets/tdc-ld50-zhu/">Acute Toxicity LD50 (Zhu)</a><span class="dataset-id">TDC-LD50-Zhu</span></td><td>Molecular properties</td><td>Y</td><td>Regression</td><td><a class="source-link" href="https://tdcommons.ai/single_pred_tasks/tox/#acute-toxicity-ld50" target="_blank" rel="noreferrer">tdc ↗</a></td><td><a class="dataset-open" href="/datasets/tdc-ld50-zhu/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/tdc-ames/">Ames Mutagenicity</a><span class="dataset-id">TDC-AMES</span></td><td>Molecular properties</td><td>Y</td><td>Classification</td><td><a class="source-link" href="https://tdcommons.ai/single_pred_tasks/tox/#ames-mutagenicity" target="_blank" rel="noreferrer">tdc ↗</a></td><td><a class="dataset-open" href="/datasets/tdc-ames/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1137/">AP_Colon_Kidney</a><span class="dataset-id">OpenML-1137</span></td><td>Gene expression</td><td>Tissue</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1137&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1137/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1140/">AP_Ovary_Lung</a><span class="dataset-id">OpenML-1140</span></td><td>Gene expression</td><td>Tissue</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1140&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1140/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/tdc-aqsoldb/">Aqueous Solubility (AqSolDB)</a><span class="dataset-id">TDC-AqSolDB</span></td><td>Molecular properties</td><td>Y</td><td>Regression</td><td><a class="source-link" href="https://tdcommons.ai/single_pred_tasks/adme/#solubility-aqsoldb" target="_blank" rel="noreferrer">tdc ↗</a></td><td><a class="dataset-open" href="/datasets/tdc-aqsoldb/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1458/">ARCENE Serum Cancer</a><span class="dataset-id">OpenML-1458</span></td><td>Other</td><td>Class</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1458&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1458/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/geo-gse40279-methylation-age/">Blood DNA Methylation Age (GSE40279)</a><span class="dataset-id">GEO-GSE40279-Methylation-Age</span></td><td>DNA methylation</td><td>age (y)</td><td>Regression</td><td><a class="source-link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279" target="_blank" rel="noreferrer">geo_matrix ↗</a></td><td><a class="dataset-open" href="/datasets/geo-gse40279-methylation-age/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/tdc-bbb-martins/">Blood-Brain Barrier Penetration (Martins)</a><span class="dataset-id">TDC-BBB-Martins</span></td><td>Molecular properties</td><td>Y</td><td>Classification</td><td><a class="source-link" href="https://tdcommons.ai/single_pred_tasks/adme/#bbb-blood-brain-barrier-martins-et-al" target="_blank" rel="noreferrer">tdc ↗</a></td><td><a class="dataset-open" href="/datasets/tdc-bbb-martins/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/local-brca-evo2-vep/">BRCA VEP (Evo2)</a><span class="dataset-id">local-BRCA_Evo2-VEP</span></td><td>GLM/PLM Embeddings</td><td>y</td><td>Classification</td><td><a class="source-link" href="https://github.com/not-a-feature/TabBench-Bio/releases/tag/v0.1.0" target="_blank" rel="noreferrer">local ↗</a></td><td><a class="dataset-open" href="/datasets/local-brca-evo2-vep/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/geo-gse10893/">Breast Cancer Subtypes (GSE10893)</a><span class="dataset-id">GEO-GSE10893</span></td><td>Gene expression</td><td>subtype</td><td>Classification</td><td><a class="source-link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10893" target="_blank" rel="noreferrer">geo ↗</a></td><td><a class="dataset-open" href="/datasets/geo-gse10893/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1084/">BurkittLymphoma</a><span class="dataset-id">OpenML-1084</span></td><td>Gene expression</td><td>Decision</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1084&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1084/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/tdc-cyp3a4-veith/">CYP3A4 Inhibition (Veith)</a><span class="dataset-id">TDC-CYP3A4-Veith</span></td><td>Molecular properties</td><td>Y</td><td>Classification</td><td><a class="source-link" href="https://tdcommons.ai/single_pred_tasks/adme/#cyp-p450-3a4-inhibition-veith-et-al" target="_blank" rel="noreferrer">tdc ↗</a></td><td><a class="dataset-open" href="/datasets/tdc-cyp3a4-veith/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/local-deeploc2-fungi-esm2/">DeepLoc2 Fungi (ESM-2)</a><span class="dataset-id">local-DeepLoc2-Fungi-ESM2</span></td><td>GLM/PLM Embeddings</td><td>membrane</td><td>Classification</td><td><a class="source-link" href="https://services.healthtech.dtu.dk/services/DeepLoc-2.0/" target="_blank" rel="noreferrer">local ↗</a></td><td><a class="dataset-open" href="/datasets/local-deeploc2-fungi-esm2/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00006282/">EMG produced TPA metagenomics assembly of PRJNA728374 data set (Gut microbiome responses to dietary intervention with hypocholesterolemic vegetable oils.).</a><span class="dataset-id">MGYS00006282</span></td><td>Metagenomics</td><td>host sex</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00006282" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00006282/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00005285/">EMG produced TPA metagenomics assembly of the A metagenome-wide association study of gut microbiota in type 2 diabetes. (gut metagenome) data set.</a><span class="dataset-id">MGYS00005285</span></td><td>Metagenomics</td><td>host sex</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00005285" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00005285/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00002425/">EMG produced TPA metagenomics assembly of the Metagenomic sequencing of preterm infant gut microbiota raw sequence reads () data set.</a><span class="dataset-id">MGYS00002425</span></td><td>Metagenomics</td><td>host sex</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00002425" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00002425/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00005380/">EMG produced TPA metagenomics assembly of the PRJNA275349 data set (Human Microbiome Environment Metagenome).</a><span class="dataset-id">MGYS00005380</span></td><td>Metagenomics</td><td>isolation source</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00005380" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00005380/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00005381/">EMG produced TPA metagenomics assembly of the PRJNA300541 data set (Antibiotic resistance exchange between microbiota in resource-poor settings in Latin America).</a><span class="dataset-id">MGYS00005381</span></td><td>Metagenomics</td><td>environment (biome)</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00005381" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00005381/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00005379/">EMG produced TPA metagenomics assembly of the PRJNA46333 data set (Gene-Environment Interactions at the Skin Surface).</a><span class="dataset-id">MGYS00005379</span></td><td>Metagenomics</td><td>environment (material)</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00005379" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00005379/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/chembl206/">Estrogen Receptor Bioactivity</a><span class="dataset-id">CHEMBL206</span></td><td>Molecular properties</td><td>pchembl_value</td><td>Regression</td><td><a class="source-link" href="https://www.ebi.ac.uk/chembl/explore/target/CHEMBL206" target="_blank" rel="noreferrer">chembl ↗</a></td><td><a class="dataset-open" href="/datasets/chembl206/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1106/">GCM</a><span class="dataset-id">OpenML-1106</span></td><td>Gene expression</td><td>class</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1106&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1106/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/fusionai-ntv2-genefusion/">Gene Fusion Breakpoints (NT-v2)</a><span class="dataset-id">FusionAI-NTv2-GeneFusion</span></td><td>GLM/PLM Embeddings</td><td>fusion</td><td>Classification</td><td><a class="source-link" href="https://doi.org/10.5281/zenodo.18713246" target="_blank" rel="noreferrer">fusionai ↗</a></td><td><a class="dataset-open" href="/datasets/fusionai-ntv2-genefusion/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/chembl2034/">Glucocorticoid Receptor Bioactivity</a><span class="dataset-id">CHEMBL2034</span></td><td>Molecular properties</td><td>pchembl_value</td><td>Regression</td><td><a class="source-link" href="https://www.ebi.ac.uk/chembl/explore/target/CHEMBL2034" target="_blank" rel="noreferrer">chembl ↗</a></td><td><a class="dataset-open" href="/datasets/chembl2034/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/gut-cirrhosis/">Gut microbiome markers (healthy vs cirrhosis)</a><span class="dataset-id">gut-cirrhosis</span></td><td>Metagenomics</td><td>disease</td><td>Classification</td><td><a class="source-link" href="https://github.com/segatalab/metaml" target="_blank" rel="noreferrer">metagenomics ↗</a></td><td><a class="dataset-open" href="/datasets/gut-cirrhosis/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00001255/">Human feces metagenome 16s rDNA sequencing</a><span class="dataset-id">MGYS00001255</span></td><td>Metagenomics</td><td>host sex</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00001255" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00001255/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00001056/">Human Microbiome Environment Metagenome</a><span class="dataset-id">MGYS00001056</span></td><td>Metagenomics</td><td>isolation source</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00001056" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00001056/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mgys00005384/">Human skin bacterial metagenome and Virome Metagenome</a><span class="dataset-id">MGYS00005384</span></td><td>Metagenomics</td><td>host sex</td><td>Classification</td><td><a class="source-link" href="https://www.ebi.ac.uk/metagenomics/studies/MGYS00005384" target="_blank" rel="noreferrer">mgnify ↗</a></td><td><a class="dataset-open" href="/datasets/mgys00005384/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/tdc-lipophilicity-astrazeneca/">Lipophilicity (AstraZeneca)</a><span class="dataset-id">TDC-Lipophilicity-AstraZeneca</span></td><td>Molecular properties</td><td>Y</td><td>Regression</td><td><a class="source-link" href="https://tdcommons.ai/single_pred_tasks/adme/#lipophilicity-astrazeneca" target="_blank" rel="noreferrer">tdc ↗</a></td><td><a class="dataset-open" href="/datasets/tdc-lipophilicity-astrazeneca/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/gp-maize-ft/">Maize Flowering Time Genomic Prediction</a><span class="dataset-id">gp-maize-FT</span></td><td>Genomic prediction</td><td>FT</td><td>Regression</td><td><a class="source-link" href="https://doi.org/10.5061/dryad.xksn02vb9" target="_blank" rel="noreferrer">gp ↗</a></td><td><a class="dataset-open" href="/datasets/gp-maize-ft/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1083/">mouseType</a><span class="dataset-id">OpenML-1083</span></td><td>Gene expression</td><td>Decision</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1083&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1083/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-430/">mtp2</a><span class="dataset-id">OpenML-430</span></td><td>Other</td><td>oz1143</td><td>Regression</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=430&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-430/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/mw-st001000-cd-uc/">PRISM Stool Metabolomics CD vs UC</a><span class="dataset-id">MW-ST001000-CD-UC</span></td><td>Other</td><td>diagnosis</td><td>Classification</td><td><a class="source-link" href="https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?StudyID=ST001000" target="_blank" rel="noreferrer">metabolomics ↗</a></td><td><a class="dataset-open" href="/datasets/mw-st001000-cd-uc/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/geo-gse42861-methylation-ra/">Rheumatoid Arthritis DNA Methylation (GSE42861)</a><span class="dataset-id">GEO-GSE42861-Methylation-RA</span></td><td>DNA methylation</td><td>disease state</td><td>Classification</td><td><a class="source-link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42861" target="_blank" rel="noreferrer">geo_matrix ↗</a></td><td><a class="dataset-open" href="/datasets/geo-gse42861-methylation-ra/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-46983/">Riboflavin Production</a><span class="dataset-id">OpenML-46983</span></td><td>Gene expression</td><td>x</td><td>Regression</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=46983&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-46983/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/gp-rice-ft/">Rice Flowering Time Genomic Prediction</a><span class="dataset-id">gp-rice-FT</span></td><td>Genomic prediction</td><td>FT</td><td>Regression</td><td><a class="source-link" href="https://doi.org/10.5061/dryad.xksn02vb9" target="_blank" rel="noreferrer">gp ↗</a></td><td><a class="dataset-open" href="/datasets/gp-rice-ft/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/geo-gse147221-methylation-schizophrenia/">Schizophrenia DNA Methylation (GSE147221)</a><span class="dataset-id">GEO-GSE147221-Methylation-Schizophrenia</span></td><td>DNA methylation</td><td>status</td><td>Classification</td><td><a class="source-link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147221" target="_blank" rel="noreferrer">geo_matrix ↗</a></td><td><a class="dataset-open" href="/datasets/geo-gse147221-methylation-schizophrenia/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/geo-gse50660-methylation-smoking/">Smoking Status DNA Methylation (GSE50660)</a><span class="dataset-id">GEO-GSE50660-Methylation-Smoking</span></td><td>DNA methylation</td><td>smoking (0, 1 and 2, which represent never, former and current smokers)</td><td>Classification</td><td><a class="source-link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50660" target="_blank" rel="noreferrer">geo_matrix ↗</a></td><td><a class="dataset-open" href="/datasets/geo-gse50660-methylation-smoking/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/gp-soy-yld/">Soybean Yield Genomic Prediction</a><span class="dataset-id">gp-soy-YLD</span></td><td>Genomic prediction</td><td>YLD</td><td>Regression</td><td><a class="source-link" href="https://doi.org/10.5061/dryad.xksn02vb9" target="_blank" rel="noreferrer">gp ↗</a></td><td><a class="dataset-open" href="/datasets/gp-soy-yld/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/gp-switchgrass-ht/">Switchgrass Height Genomic Prediction</a><span class="dataset-id">gp-switchgrass-HT</span></td><td>Genomic prediction</td><td>HT</td><td>Regression</td><td><a class="source-link" href="https://doi.org/10.5061/dryad.xksn02vb9" target="_blank" rel="noreferrer">gp ↗</a></td><td><a class="dataset-open" href="/datasets/gp-switchgrass-ht/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/tcga-tcga-brca-gene-expression-quantification/">TCGA Breast (BRCA, RNA-seq)</a><span class="dataset-id">TCGA-TCGA-BRCA_Gene-Expression-Quantification</span></td><td>Gene expression</td><td>sample_type</td><td>Classification</td><td><a class="source-link" href="https://portal.gdc.cancer.gov/projects/TCGA-BRCA" target="_blank" rel="noreferrer">tcga ↗</a></td><td><a class="dataset-open" href="/datasets/tcga-tcga-brca-gene-expression-quantification/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/tcga-tcga-hnsc-gene-expression-quantification/">TCGA Head &amp; Neck (HNSC, RNA-seq)</a><span class="dataset-id">TCGA-TCGA-HNSC_Gene-Expression-Quantification</span></td><td>Gene expression</td><td>sample_type</td><td>Classification</td><td><a class="source-link" href="https://portal.gdc.cancer.gov/projects/TCGA-HNSC" target="_blank" rel="noreferrer">tcga ↗</a></td><td><a class="dataset-open" href="/datasets/tcga-tcga-hnsc-gene-expression-quantification/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/local-peer-betalactamase-esm2/">TEM-1 Activity (ESM-2)</a><span class="dataset-id">local-PEER-BetaLactamase-ESM2</span></td><td>GLM/PLM Embeddings</td><td>activity</td><td>Regression</td><td><a class="source-link" href="https://github.com/DeepGraphLearning/PEER_Benchmark" target="_blank" rel="noreferrer">local ↗</a></td><td><a class="dataset-open" href="/datasets/local-peer-betalactamase-esm2/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/moleculenet-tox21-nr-ahr/">Tox21 Aryl Hydrocarbon Receptor Activity</a><span class="dataset-id">MoleculeNet-Tox21-NR-AhR</span></td><td>Molecular properties</td><td>NR-AhR</td><td>Classification</td><td><a class="source-link" href="https://deepchem.readthedocs.io/en/latest/api_reference/moleculenet.html#tox21-datasets" target="_blank" rel="noreferrer">moleculenet ↗</a></td><td><a class="dataset-open" href="/datasets/moleculenet-tox21-nr-ahr/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/moleculenet-tox21-sr-mmp/">Tox21 Mitochondrial Membrane Potential</a><span class="dataset-id">MoleculeNet-Tox21-SR-MMP</span></td><td>Molecular properties</td><td>SR-MMP</td><td>Classification</td><td><a class="source-link" href="https://deepchem.readthedocs.io/en/latest/api_reference/moleculenet.html#tox21-datasets" target="_blank" rel="noreferrer">moleculenet ↗</a></td><td><a class="dataset-open" href="/datasets/moleculenet-tox21-sr-mmp/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1138/">Uterus vs. Other Tissue</a><span class="dataset-id">OpenML-1138</span></td><td>Gene expression</td><td>Tissue</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1138&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1138/">Explore →</a></td></tr>
+<tr><td><a class="dataset-name dataset-link" href="/datasets/openml-1088/">variousCancers_final</a><span class="dataset-id">OpenML-1088</span></td><td>Gene expression</td><td>Decision</td><td>Classification</td><td><a class="source-link" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1088&amp;status=active" target="_blank" rel="noreferrer">openml ↗</a></td><td><a class="dataset-open" href="/datasets/openml-1088/">Explore →</a></td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <div class="footer-identity"><a class="university-logo" href="https://uni-tuebingen.de/" target="_blank"
+          rel="noreferrer" aria-label="University of Tübingen"><img src="/assets/university-of-tuebingen.svg"
+            alt="University of Tübingen" loading="lazy" decoding="async"></a>
+        <div class="footer-copy"><strong>TabBench-Bio</strong><a
+            href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methods-in-medical-informatics/"
+            target="_blank" rel="noreferrer">Methods in Medical Informatics, University of Tübingen <span
+              aria-hidden="true">↗</span></a><span>Maintained by Jules Kreuer</span></div>
+      </div>
+      <div class="footer-links"><a href="/imprint.html">Imprint &amp; Privacy</a></div>
+    </div>
+  </footer>
+  <div id="load-error" class="load-error" hidden></div>
+  <script src="/js/analytics.js?v=20260908-optout"></script>
+  <script src="/js/datasets.js?v=20261103-license-badge"></script>
+  <script src="/js/app.js?v=20261103-static-pages"></script>
+</body>
+
+</html>

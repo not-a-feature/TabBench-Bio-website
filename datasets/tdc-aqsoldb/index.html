@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AqSolDB collects experimental measurements of how readily compounds dissolve in water. The benchmark predicts logS from molecular fingerprints, with logS defined as the base-10 logarithm of solubility in moles per litre.">
+  <meta name="theme-color" content="#f4f5f1">
+  <link rel="alternate" type="application/json" href="https://tabbench-bio.eu/data/datasets/index.json"
+    title="TabBench-Bio dataset metadata">
+  <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
+    title="TabBench-Bio guide for AI agents">
+  <title>Aqueous Solubility (AqSolDB) model comparison · TabBench-Bio</title>
+  <link rel="icon" href="/assets/favicon.svg?v=20260821-4" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff2" as="font" type="font/woff2"
+    crossorigin>
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.min.css?v=20261028-code-cards">
+  <link rel="stylesheet" href="/dataset-explorer.css?v=20261103-license-badge">
+<link rel="canonical" href="https://tabbench-bio.eu/datasets/tdc-aqsoldb/">
+</head>
+
+<body data-page="dataset" data-entity-id="TDC-AqSolDB">
+  <header class="site-header">
+    <a class="wordmark" href="/index.html" aria-label="TabBench-Bio home"><span class="wordmark-mark"
+        aria-hidden="true"></span><span>TabBench-<strong>Bio</strong></span></a>
+    <nav aria-label="Primary navigation">
+      <a href="/index.html#explore">Explore</a><a href="/datasets/" aria-current="page">Datasets</a><a
+        href="/models/">Models</a><a href="/artifacts.html">Artifacts</a><a href="/changelog.html">Changelog</a><a
+        href="https://github.com/not-a-feature/TabBench-Bio">GitHub</a>
+    </nav>
+    <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark theme" aria-pressed="false"
+      title="Switch to dark theme"><span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span><span
+        class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img">
+          <path d="M20.7 15.1A8.5 8.5 0 0 1 8.9 3.3 8.5 8.5 0 1 0 20.7 15.1Z"></path>
+        </svg></span></button>
+  </header>
+  <main id="top" class="dataset-explorer shell">
+    <a id="dataset-back" class="dataset-back" href="/datasets/">← All datasets</a>
+    <p id="detail-not-found" class="dataset-empty" hidden>Dataset not found. <a href="/datasets/">Browse the
+        registry</a>.</p>
+    <div id="dataset-detail-content">
+      <header class="dataset-page-heading">
+        <p class="eyebrow" id="detail-modality">Molecular properties</p>
+        <h1 id="detail-title">Aqueous Solubility (AqSolDB)</h1>
+        <p id="dataset-description">AqSolDB collects experimental measurements of how readily compounds dissolve in water. The benchmark predicts logS from molecular fingerprints, with logS defined as the base-10 logarithm of solubility in moles per litre.</p>
+      </header>
+      <div class="dataset-context"><span id="detail-task" class="tag">Regression</span><span id="detail-license" class="tag">Licence: CC BY 4.0 via TDC; underlying source terms require verification before re-hosting</span><span id="detail-id" class="tag">TDC-AqSolDB</span><span>Target: <strong
+            id="detail-target">Y</strong></span><a id="detail-source" class="source-link" target="_blank"
+          rel="noreferrer" href="https://tdcommons.ai/single_pred_tasks/adme/#solubility-aqsoldb">tdc ↗</a></div>
+      <section class="results-toolbar dataset-toolbar" aria-label="Operating point">
+        <p class="analysis-view-note">Mean cross-validation scores for this dataset. Each score comes from the
+          requested feature- and sample-cap cell, and failed fits use the constant predictor.</p>
+        <div class="controls">
+          <button id="show-all-models" class="button model-visibility-control" type="button" aria-pressed="false">Show
+            all models</button>
+          <label>Metric<select id="detail-metric" aria-label="Dataset metric"></select></label>
+          <label>Feature cap<select id="detail-cap" aria-label="Dataset feature cap"></select></label>
+          <label>Training samples<select id="detail-samples" aria-label="Dataset training samples"></select></label>
+        </div>
+      </section>
+      <p id="detail-loading" role="status" hidden>Loading model results…</p>
+      <div class="dataset-plots">
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-ranking-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">At this operating point</p>
+              <h2 id="dataset-ranking-title">Model comparison</h2>
+              <p id="detail-point">p=10,000, n=100 · Lower RMSE is better</p>
+            </div>
+          </div>
+          <p id="detail-point-empty" class="dataset-empty" hidden>No scores at this operating point. Select another
+            feature or sample budget.</p>
+          <div id="dataset-ranking-chart" role="img" aria-label="Model scores at the selected operating point"></div>
+          <p class="dataset-chart-note">Random Forest is marked with a diamond. Models are ordered by the selected
+            metric.</p>
+        </section>
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-budget-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">Across sample budgets</p>
+              <h2 id="dataset-budget-title">Learning curves</h2>
+            </div>
+            <div class="controls">
+              <label>Models<select id="detail-models" aria-label="Learning curve models"></select></label>
+            </div>
+          </div>
+          <div id="dataset-budget-chart" role="img" aria-label="Model scores across training-sample budgets"></div>
+          <p id="detail-budget-note" class="dataset-chart-note"></p>
+        </section>
+      </div>
+      <details class="dataset-exact-scores" open>
+        <summary>All metric values at this operating point</summary>
+        <div class="table-wrap table-wrap-full">
+          <table>
+            <thead id="dataset-score-head"><tr><th>Model</th><th>RMSE</th><th>MAE</th><th>R²</th></tr></thead>
+            <tbody id="dataset-score-body"><tr><td><a href="/models/tabpfn-v3-5/">TabPFN 3.5</a></td><td>2.086</td><td>1.648</td><td>0.1449</td></tr><tr><td><a href="/models/geneicl/">GeneICL</a></td><td>2.09</td><td>1.646</td><td>0.1516</td></tr><tr><td><a href="/models/rf/">Random Forest</a></td><td>2.098</td><td>1.626</td><td>0.1422</td></tr><tr><td><a href="/models/xt/">Extra Trees</a></td><td>2.099</td><td>1.628</td><td>0.1419</td></tr><tr><td><a href="/models/limix-2/">LimiX2</a></td><td>2.103</td><td>1.646</td><td>0.08703</td></tr><tr><td><a href="/models/tabm/">TabM</a></td><td>2.106</td><td>1.673</td><td>0.1247</td></tr><tr><td><a href="/models/autogluon/">AutoGluon</a></td><td>2.107</td><td>1.652</td><td>0.1294</td></tr><tr><td><a href="/models/rf-tuned/">Random Forest (tuned)</a></td><td>2.113</td><td>1.66</td><td>0.14</td></tr><tr><td><a href="/models/realtabpfn-v2-5/">RealTabPFN 2.5</a></td><td>2.119</td><td>1.656</td><td>0.1172</td></tr><tr><td><a href="/models/kumo-tabular-medium/">Kumo Tabular (M)</a></td><td>2.126</td><td>1.666</td><td>0.08367</td></tr><tr><td><a href="/models/realtabpfn-v2/">RealTabPFN v2</a></td><td>2.134</td><td>1.694</td><td>0.1132</td></tr><tr><td><a href="/models/nn-torch/">MLP</a></td><td>2.148</td><td>1.7</td><td>0.07983</td></tr><tr><td><a href="/models/nn-torch-tuned/">MLP (tuned)</a></td><td>2.159</td><td>1.709</td><td>0.06368</td></tr><tr><td><a href="/models/lr/">Logistic Regression</a></td><td>2.168</td><td>1.689</td><td>0.08293</td></tr><tr><td><a href="/models/mitra/">MITRA</a></td><td>2.172</td><td>1.703</td><td>0.05265</td></tr><tr><td><a href="/models/xt-tuned/">Extra Trees (tuned)</a></td><td>2.188</td><td>1.71</td><td>0.06137</td></tr><tr><td><a href="/models/xgb-tuned/">XGBoost (tuned)</a></td><td>2.198</td><td>1.721</td><td>0.05131</td></tr><tr><td><a href="/models/xgb/">XGBoost</a></td><td>2.203</td><td>1.725</td><td>0.03555</td></tr><tr><td><a href="/models/lr-tuned/">Logistic Regression (tuned)</a></td><td>2.204</td><td>1.728</td><td>0.05816</td></tr><tr><td><a href="/models/realmlp/">RealMLP</a></td><td>2.263</td><td>1.753</td><td>0.002899</td></tr><tr><td><a href="/models/tabfm/">TabFM</a></td><td>2.264</td><td>1.788</td><td>-0.07479</td></tr><tr><td><a href="/models/tabdpt/">TabDPT</a></td><td>2.272</td><td>1.76</td><td>0.01669</td></tr><tr><td><a href="/models/causilo/">Causilo</a></td><td>2.286</td><td>1.814</td><td>-0.0856</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <div class="footer-identity"><a class="university-logo" href="https://uni-tuebingen.de/" target="_blank"
+          rel="noreferrer" aria-label="University of Tübingen"><img src="/assets/university-of-tuebingen.svg"
+            alt="University of Tübingen" loading="lazy" decoding="async"></a>
+        <div class="footer-copy"><strong>TabBench-Bio</strong><a
+            href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methods-in-medical-informatics/"
+            target="_blank" rel="noreferrer">Methods in Medical Informatics, University of Tübingen <span
+              aria-hidden="true">↗</span></a><span>Maintained by Jules Kreuer</span></div>
+      </div>
+      <div class="footer-links"><a href="/imprint.html">Imprint &amp; Privacy</a></div>
+    </div>
+  </footer>
+  <div id="load-error" class="load-error" hidden></div>
+  <script src="/js/analytics.js?v=20260908-optout"></script>
+  <script src="/js/datasets.js?v=20261103-license-badge"></script>
+  <script src="/js/app.js?v=20261103-static-pages"></script>
+</body>
+
+</html>

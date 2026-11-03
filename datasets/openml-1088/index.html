@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The variousCancers_final dataset contains normalized microarray gene expression measurements from the RSCTC 2010 challenge collection. The benchmark predicts the supplied cancer sample class, but the OpenML documentation does not name the individual classes.">
+  <meta name="theme-color" content="#f4f5f1">
+  <link rel="alternate" type="application/json" href="https://tabbench-bio.eu/data/datasets/index.json"
+    title="TabBench-Bio dataset metadata">
+  <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
+    title="TabBench-Bio guide for AI agents">
+  <title>variousCancers_final model comparison · TabBench-Bio</title>
+  <link rel="icon" href="/assets/favicon.svg?v=20260821-4" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff2" as="font" type="font/woff2"
+    crossorigin>
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.min.css?v=20261028-code-cards">
+  <link rel="stylesheet" href="/dataset-explorer.css?v=20261103-license-badge">
+<link rel="canonical" href="https://tabbench-bio.eu/datasets/openml-1088/">
+</head>
+
+<body data-page="dataset" data-entity-id="OpenML-1088">
+  <header class="site-header">
+    <a class="wordmark" href="/index.html" aria-label="TabBench-Bio home"><span class="wordmark-mark"
+        aria-hidden="true"></span><span>TabBench-<strong>Bio</strong></span></a>
+    <nav aria-label="Primary navigation">
+      <a href="/index.html#explore">Explore</a><a href="/datasets/" aria-current="page">Datasets</a><a
+        href="/models/">Models</a><a href="/artifacts.html">Artifacts</a><a href="/changelog.html">Changelog</a><a
+        href="https://github.com/not-a-feature/TabBench-Bio">GitHub</a>
+    </nav>
+    <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark theme" aria-pressed="false"
+      title="Switch to dark theme"><span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span><span
+        class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img">
+          <path d="M20.7 15.1A8.5 8.5 0 0 1 8.9 3.3 8.5 8.5 0 1 0 20.7 15.1Z"></path>
+        </svg></span></button>
+  </header>
+  <main id="top" class="dataset-explorer shell">
+    <a id="dataset-back" class="dataset-back" href="/datasets/">← All datasets</a>
+    <p id="detail-not-found" class="dataset-empty" hidden>Dataset not found. <a href="/datasets/">Browse the
+        registry</a>.</p>
+    <div id="dataset-detail-content">
+      <header class="dataset-page-heading">
+        <p class="eyebrow" id="detail-modality">Gene expression</p>
+        <h1 id="detail-title">variousCancers_final</h1>
+        <p id="dataset-description">The variousCancers_final dataset contains normalized microarray gene expression measurements from the RSCTC 2010 challenge collection. The benchmark predicts the supplied cancer sample class, but the OpenML documentation does not name the individual classes.</p>
+      </header>
+      <div class="dataset-context"><span id="detail-task" class="tag">Classification</span><span id="detail-license" class="tag">Licence: Public</span><span id="detail-id" class="tag">OpenML-1088</span><span>Target: <strong
+            id="detail-target">Decision</strong></span><a id="detail-source" class="source-link" target="_blank"
+          rel="noreferrer" href="https://www.openml.org/search?type=data&amp;sort=runs&amp;id=1088&amp;status=active">openml ↗</a></div>
+      <section class="results-toolbar dataset-toolbar" aria-label="Operating point">
+        <p class="analysis-view-note">Mean cross-validation scores for this dataset. Each score comes from the
+          requested feature- and sample-cap cell, and failed fits use the constant predictor.</p>
+        <div class="controls">
+          <button id="show-all-models" class="button model-visibility-control" type="button" aria-pressed="false">Show
+            all models</button>
+          <label>Metric<select id="detail-metric" aria-label="Dataset metric"></select></label>
+          <label>Feature cap<select id="detail-cap" aria-label="Dataset feature cap"></select></label>
+          <label>Training samples<select id="detail-samples" aria-label="Dataset training samples"></select></label>
+        </div>
+      </section>
+      <p id="detail-loading" role="status" hidden>Loading model results…</p>
+      <div class="dataset-plots">
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-ranking-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">At this operating point</p>
+              <h2 id="dataset-ranking-title">Model comparison</h2>
+              <p id="detail-point">p=10,000, n=100 · Higher Macro-F1 is better</p>
+            </div>
+          </div>
+          <p id="detail-point-empty" class="dataset-empty" hidden>No scores at this operating point. Select another
+            feature or sample budget.</p>
+          <div id="dataset-ranking-chart" role="img" aria-label="Model scores at the selected operating point"></div>
+          <p class="dataset-chart-note">Random Forest is marked with a diamond. Models are ordered by the selected
+            metric.</p>
+        </section>
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-budget-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">Across sample budgets</p>
+              <h2 id="dataset-budget-title">Learning curves</h2>
+            </div>
+            <div class="controls">
+              <label>Models<select id="detail-models" aria-label="Learning curve models"></select></label>
+            </div>
+          </div>
+          <div id="dataset-budget-chart" role="img" aria-label="Model scores across training-sample budgets"></div>
+          <p id="detail-budget-note" class="dataset-chart-note"></p>
+        </section>
+      </div>
+      <details class="dataset-exact-scores" open>
+        <summary>All metric values at this operating point</summary>
+        <div class="table-wrap table-wrap-full">
+          <table>
+            <thead id="dataset-score-head"><tr><th>Model</th><th>Macro-F1</th><th>MCC</th><th>Balanced accuracy</th><th>ROC-AUC</th></tr></thead>
+            <tbody id="dataset-score-body"><tr><td><a href="/models/kumo-tabular-medium/">Kumo Tabular (M)</a></td><td>0.7367</td><td>0.7308</td><td>0.7349</td><td>0.9549</td></tr><tr><td><a href="/models/tabpfn-v3-5/">TabPFN 3.5</a></td><td>0.7319</td><td>0.7484</td><td>0.7206</td><td>0.9581</td></tr><tr><td><a href="/models/causilo/">Causilo</a></td><td>0.7233</td><td>0.7244</td><td>0.7238</td><td>0.9543</td></tr><tr><td><a href="/models/realtabpfn-v2-5/">RealTabPFN 2.5</a></td><td>0.722</td><td>0.7297</td><td>0.7141</td><td>0.9551</td></tr><tr><td><a href="/models/lr/">Logistic Regression</a></td><td>0.715</td><td>0.7254</td><td>0.7056</td><td>0.941</td></tr><tr><td><a href="/models/nn-torch-tuned/">MLP (tuned)</a></td><td>0.7039</td><td>0.6928</td><td>0.7107</td><td>0.9283</td></tr><tr><td><a href="/models/lr-tuned/">Logistic Regression (tuned)</a></td><td>0.6952</td><td>0.6837</td><td>0.7009</td><td>0.9276</td></tr><tr><td><a href="/models/limix-2/">LimiX2</a></td><td>0.6882</td><td>0.6748</td><td>0.7486</td><td>0.9474</td></tr><tr><td><a href="/models/tabpfn-wide-5k-ne3/">TabPFN Wide 5k (ne3)</a></td><td>0.6757</td><td>0.6905</td><td>0.6693</td><td>0.9449</td></tr><tr><td><a href="/models/xt-tuned/">Extra Trees (tuned)</a></td><td>0.6757</td><td>0.6989</td><td>0.6429</td><td>0.953</td></tr><tr><td><a href="/models/realmlp/">RealMLP</a></td><td>0.6686</td><td>0.6778</td><td>0.6588</td><td>0.9315</td></tr><tr><td><a href="/models/nn-torch/">MLP</a></td><td>0.6459</td><td>0.6703</td><td>0.6451</td><td>0.9265</td></tr><tr><td><a href="/models/tabm/">TabM</a></td><td>0.6404</td><td>0.6376</td><td>0.6247</td><td>0.9353</td></tr><tr><td><a href="/models/xgb-tuned/">XGBoost (tuned)</a></td><td>0.5834</td><td>0.5907</td><td>0.5544</td><td>0.9054</td></tr><tr><td><a href="/models/autogluon/">AutoGluon</a></td><td>0.5622</td><td>0.605</td><td>0.5309</td><td>0.9388</td></tr><tr><td><a href="/models/tabdpt/">TabDPT</a></td><td>0.5511</td><td>0.5814</td><td>0.5087</td><td>0.9364</td></tr><tr><td><a href="/models/mitra/">MITRA</a></td><td>0.5497</td><td>0.5624</td><td>0.531</td><td>0.9067</td></tr><tr><td><a href="/models/geneicl/">GeneICL</a></td><td>0.5384</td><td>0.6169</td><td>0.5665</td><td>0.9187</td></tr><tr><td><a href="/models/xgb/">XGBoost</a></td><td>0.5293</td><td>0.5249</td><td>0.5076</td><td>0.8749</td></tr><tr><td><a href="/models/rf/">Random Forest</a></td><td>0.5243</td><td>0.5876</td><td>0.4981</td><td>0.9368</td></tr><tr><td><a href="/models/xt/">Extra Trees</a></td><td>0.5046</td><td>0.5749</td><td>0.4726</td><td>0.933</td></tr><tr><td><a href="/models/rf-tuned/">Random Forest (tuned)</a></td><td>0.4802</td><td>0.5648</td><td>0.4602</td><td>0.938</td></tr><tr><td><a href="/models/realtabpfn-v2/">RealTabPFN v2</a></td><td>0.3962</td><td>0.519</td><td>0.4013</td><td>0.9249</td></tr><tr><td><a href="/models/tabfm/">TabFM</a></td><td>0.2727</td><td>0.4008</td><td>0.2948</td><td>0.9008</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <div class="footer-identity"><a class="university-logo" href="https://uni-tuebingen.de/" target="_blank"
+          rel="noreferrer" aria-label="University of Tübingen"><img src="/assets/university-of-tuebingen.svg"
+            alt="University of Tübingen" loading="lazy" decoding="async"></a>
+        <div class="footer-copy"><strong>TabBench-Bio</strong><a
+            href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methods-in-medical-informatics/"
+            target="_blank" rel="noreferrer">Methods in Medical Informatics, University of Tübingen <span
+              aria-hidden="true">↗</span></a><span>Maintained by Jules Kreuer</span></div>
+      </div>
+      <div class="footer-links"><a href="/imprint.html">Imprint &amp; Privacy</a></div>
+    </div>
+  </footer>
+  <div id="load-error" class="load-error" hidden></div>
+  <script src="/js/analytics.js?v=20260908-optout"></script>
+  <script src="/js/datasets.js?v=20261103-license-badge"></script>
+  <script src="/js/app.js?v=20261103-static-pages"></script>
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+["autogluon", "cat", "causilo", "dummy", "gbm", "geneicl", "knn", "kumo-tabular-medium", "limix-2", "lr", "lr-tuned", "mitra", "nn-torch", "nn-torch-tuned", "realmlp", "realtabpfn-v2", "realtabpfn-v2-5", "rf", "rf-tuned", "tabdpt", "tabfm", "tabicl", "tabm", "tabpfn-v3", "tabpfn-v3-5", "tabpfn-wide", "tabpfn-wide-5k-ne3", "xgb", "xgb-tuned", "xt", "xt-tuned"]

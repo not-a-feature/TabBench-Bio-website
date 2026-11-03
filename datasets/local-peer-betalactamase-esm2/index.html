@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Single-amino-acid mutants of TEM-1 beta-lactamase are represented by ESM-2 embeddings averaged across the protein sequence. The regression target is each mutant&#x27;s scaled experimental activity value from the PEER benchmark.">
+  <meta name="theme-color" content="#f4f5f1">
+  <link rel="alternate" type="application/json" href="https://tabbench-bio.eu/data/datasets/index.json"
+    title="TabBench-Bio dataset metadata">
+  <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
+    title="TabBench-Bio guide for AI agents">
+  <title>TEM-1 Activity (ESM-2) model comparison · TabBench-Bio</title>
+  <link rel="icon" href="/assets/favicon.svg?v=20260821-4" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff2" as="font" type="font/woff2"
+    crossorigin>
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.min.css?v=20261028-code-cards">
+  <link rel="stylesheet" href="/dataset-explorer.css?v=20261103-license-badge">
+<link rel="canonical" href="https://tabbench-bio.eu/datasets/local-peer-betalactamase-esm2/">
+</head>
+
+<body data-page="dataset" data-entity-id="local-PEER-BetaLactamase-ESM2">
+  <header class="site-header">
+    <a class="wordmark" href="/index.html" aria-label="TabBench-Bio home"><span class="wordmark-mark"
+        aria-hidden="true"></span><span>TabBench-<strong>Bio</strong></span></a>
+    <nav aria-label="Primary navigation">
+      <a href="/index.html#explore">Explore</a><a href="/datasets/" aria-current="page">Datasets</a><a
+        href="/models/">Models</a><a href="/artifacts.html">Artifacts</a><a href="/changelog.html">Changelog</a><a
+        href="https://github.com/not-a-feature/TabBench-Bio">GitHub</a>
+    </nav>
+    <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark theme" aria-pressed="false"
+      title="Switch to dark theme"><span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span><span
+        class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img">
+          <path d="M20.7 15.1A8.5 8.5 0 0 1 8.9 3.3 8.5 8.5 0 1 0 20.7 15.1Z"></path>
+        </svg></span></button>
+  </header>
+  <main id="top" class="dataset-explorer shell">
+    <a id="dataset-back" class="dataset-back" href="/datasets/">← All datasets</a>
+    <p id="detail-not-found" class="dataset-empty" hidden>Dataset not found. <a href="/datasets/">Browse the
+        registry</a>.</p>
+    <div id="dataset-detail-content">
+      <header class="dataset-page-heading">
+        <p class="eyebrow" id="detail-modality">GLM/PLM Embeddings</p>
+        <h1 id="detail-title">TEM-1 Activity (ESM-2)</h1>
+        <p id="dataset-description">Single-amino-acid mutants of TEM-1 beta-lactamase are represented by ESM-2 embeddings averaged across the protein sequence. The regression target is each mutant&#x27;s scaled experimental activity value from the PEER benchmark.</p>
+      </header>
+      <div class="dataset-context"><span id="detail-task" class="tag">Regression</span><span id="detail-license" class="tag">Licence: PEER/TorchDrug source terms; ESM-2 model MIT; redistribution authorized by dataset curator</span><span id="detail-id" class="tag">local-PEER-BetaLactamase-ESM2</span><span>Target: <strong
+            id="detail-target">activity</strong></span><a id="detail-source" class="source-link" target="_blank"
+          rel="noreferrer" href="https://github.com/DeepGraphLearning/PEER_Benchmark">local ↗</a></div>
+      <section class="results-toolbar dataset-toolbar" aria-label="Operating point">
+        <p class="analysis-view-note">Mean cross-validation scores for this dataset. Each score comes from the
+          requested feature- and sample-cap cell, and failed fits use the constant predictor.</p>
+        <div class="controls">
+          <button id="show-all-models" class="button model-visibility-control" type="button" aria-pressed="false">Show
+            all models</button>
+          <label>Metric<select id="detail-metric" aria-label="Dataset metric"></select></label>
+          <label>Feature cap<select id="detail-cap" aria-label="Dataset feature cap"></select></label>
+          <label>Training samples<select id="detail-samples" aria-label="Dataset training samples"></select></label>
+        </div>
+      </section>
+      <p id="detail-loading" role="status" hidden>Loading model results…</p>
+      <div class="dataset-plots">
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-ranking-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">At this operating point</p>
+              <h2 id="dataset-ranking-title">Model comparison</h2>
+              <p id="detail-point">p=10,000, n=100 · Lower RMSE is better</p>
+            </div>
+          </div>
+          <p id="detail-point-empty" class="dataset-empty" hidden>No scores at this operating point. Select another
+            feature or sample budget.</p>
+          <div id="dataset-ranking-chart" role="img" aria-label="Model scores at the selected operating point"></div>
+          <p class="dataset-chart-note">Random Forest is marked with a diamond. Models are ordered by the selected
+            metric.</p>
+        </section>
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-budget-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">Across sample budgets</p>
+              <h2 id="dataset-budget-title">Learning curves</h2>
+            </div>
+            <div class="controls">
+              <label>Models<select id="detail-models" aria-label="Learning curve models"></select></label>
+            </div>
+          </div>
+          <div id="dataset-budget-chart" role="img" aria-label="Model scores across training-sample budgets"></div>
+          <p id="detail-budget-note" class="dataset-chart-note"></p>
+        </section>
+      </div>
+      <details class="dataset-exact-scores" open>
+        <summary>All metric values at this operating point</summary>
+        <div class="table-wrap table-wrap-full">
+          <table>
+            <thead id="dataset-score-head"><tr><th>Model</th><th>RMSE</th><th>MAE</th><th>R²</th></tr></thead>
+            <tbody id="dataset-score-body"><tr><td><a href="/models/kumo-tabular-medium/">Kumo Tabular (M)</a></td><td>0.2804</td><td>0.2008</td><td>0.196</td></tr><tr><td><a href="/models/causilo/">Causilo</a></td><td>0.2815</td><td>0.2173</td><td>0.1901</td></tr><tr><td><a href="/models/tabpfn-v3-5/">TabPFN 3.5</a></td><td>0.2824</td><td>0.2201</td><td>0.1868</td></tr><tr><td><a href="/models/realtabpfn-v2/">RealTabPFN v2</a></td><td>0.2828</td><td>0.2174</td><td>0.1844</td></tr><tr><td><a href="/models/autogluon/">AutoGluon</a></td><td>0.284</td><td>0.2041</td><td>0.178</td></tr><tr><td><a href="/models/tabfm/">TabFM</a></td><td>0.2861</td><td>0.2028</td><td>0.1619</td></tr><tr><td><a href="/models/realtabpfn-v2-5/">RealTabPFN 2.5</a></td><td>0.2866</td><td>0.2143</td><td>0.1584</td></tr><tr><td><a href="/models/nn-torch-tuned/">MLP (tuned)</a></td><td>0.2908</td><td>0.2118</td><td>0.1371</td></tr><tr><td><a href="/models/nn-torch/">MLP</a></td><td>0.2924</td><td>0.2138</td><td>0.1252</td></tr><tr><td><a href="/models/tabdpt/">TabDPT</a></td><td>0.2925</td><td>0.2226</td><td>0.1302</td></tr><tr><td><a href="/models/xt-tuned/">Extra Trees (tuned)</a></td><td>0.2937</td><td>0.2388</td><td>0.1247</td></tr><tr><td><a href="/models/mitra/">MITRA</a></td><td>0.2947</td><td>0.215</td><td>0.1114</td></tr><tr><td><a href="/models/tabm/">TabM</a></td><td>0.296</td><td>0.2235</td><td>0.1091</td></tr><tr><td><a href="/models/limix-2/">LimiX2</a></td><td>0.2962</td><td>0.2013</td><td>0.1099</td></tr><tr><td><a href="/models/geneicl/">GeneICL</a></td><td>0.2991</td><td>0.2414</td><td>0.08352</td></tr><tr><td><a href="/models/xt/">Extra Trees</a></td><td>0.3004</td><td>0.2464</td><td>0.08113</td></tr><tr><td><a href="/models/rf-tuned/">Random Forest (tuned)</a></td><td>0.3018</td><td>0.2471</td><td>0.07175</td></tr><tr><td><a href="/models/lr-tuned/">Logistic Regression (tuned)</a></td><td>0.3034</td><td>0.2362</td><td>0.05738</td></tr><tr><td><a href="/models/rf/">Random Forest</a></td><td>0.3045</td><td>0.2471</td><td>0.05386</td></tr><tr><td><a href="/models/realmlp/">RealMLP</a></td><td>0.3058</td><td>0.2327</td><td>0.04459</td></tr><tr><td><a href="/models/xgb-tuned/">XGBoost (tuned)</a></td><td>0.3067</td><td>0.2407</td><td>0.04708</td></tr><tr><td><a href="/models/xgb/">XGBoost</a></td><td>0.3113</td><td>0.2514</td><td>0.01494</td></tr><tr><td><a href="/models/lr/">Logistic Regression</a></td><td>0.3327</td><td>0.2582</td><td>-0.1407</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <div class="footer-identity"><a class="university-logo" href="https://uni-tuebingen.de/" target="_blank"
+          rel="noreferrer" aria-label="University of Tübingen"><img src="/assets/university-of-tuebingen.svg"
+            alt="University of Tübingen" loading="lazy" decoding="async"></a>
+        <div class="footer-copy"><strong>TabBench-Bio</strong><a
+            href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methods-in-medical-informatics/"
+            target="_blank" rel="noreferrer">Methods in Medical Informatics, University of Tübingen <span
+              aria-hidden="true">↗</span></a><span>Maintained by Jules Kreuer</span></div>
+      </div>
+      <div class="footer-links"><a href="/imprint.html">Imprint &amp; Privacy</a></div>
+    </div>
+  </footer>
+  <div id="load-error" class="load-error" hidden></div>
+  <script src="/js/analytics.js?v=20260908-optout"></script>
+  <script src="/js/datasets.js?v=20261103-license-badge"></script>
+  <script src="/js/app.js?v=20261103-static-pages"></script>
+</body>
+
+</html>

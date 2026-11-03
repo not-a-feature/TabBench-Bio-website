@@ -52,7 +52,8 @@ Download the Markdown file directly; no repository clone is needed.
 ## Primary pages
 
 - [Benchmark and interactive results](https://tabbench-bio.eu/)
-- [Dataset registry](https://tabbench-bio.eu/datasets.html)
+- [Dataset registry](https://tabbench-bio.eu/datasets/)
+- [Model registry](https://tabbench-bio.eu/models/)
 - [Artifact browser](https://tabbench-bio.eu/artifacts.html)
 - [Manuscript](https://arxiv.org/abs/2609.07441)
 

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Each row pairs DNA sequences around two candidate gene-fusion breakpoints, represented by concatenated Nucleotide Transformer v2 embeddings. The task distinguishes fusion-positive pairs from constructed pseudo-fusions, whose partner genes were not known to participate in fusions.">
+  <meta name="theme-color" content="#f4f5f1">
+  <link rel="alternate" type="application/json" href="https://tabbench-bio.eu/data/datasets/index.json"
+    title="TabBench-Bio dataset metadata">
+  <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
+    title="TabBench-Bio guide for AI agents">
+  <title>Gene Fusion Breakpoints (NT-v2) model comparison · TabBench-Bio</title>
+  <link rel="icon" href="/assets/favicon.svg?v=20260821-4" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff2" as="font" type="font/woff2"
+    crossorigin>
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.min.css?v=20261028-code-cards">
+  <link rel="stylesheet" href="/dataset-explorer.css?v=20261103-license-badge">
+<link rel="canonical" href="https://tabbench-bio.eu/datasets/fusionai-ntv2-genefusion/">
+</head>
+
+<body data-page="dataset" data-entity-id="FusionAI-NTv2-GeneFusion">
+  <header class="site-header">
+    <a class="wordmark" href="/index.html" aria-label="TabBench-Bio home"><span class="wordmark-mark"
+        aria-hidden="true"></span><span>TabBench-<strong>Bio</strong></span></a>
+    <nav aria-label="Primary navigation">
+      <a href="/index.html#explore">Explore</a><a href="/datasets/" aria-current="page">Datasets</a><a
+        href="/models/">Models</a><a href="/artifacts.html">Artifacts</a><a href="/changelog.html">Changelog</a><a
+        href="https://github.com/not-a-feature/TabBench-Bio">GitHub</a>
+    </nav>
+    <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark theme" aria-pressed="false"
+      title="Switch to dark theme"><span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span><span
+        class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img">
+          <path d="M20.7 15.1A8.5 8.5 0 0 1 8.9 3.3 8.5 8.5 0 1 0 20.7 15.1Z"></path>
+        </svg></span></button>
+  </header>
+  <main id="top" class="dataset-explorer shell">
+    <a id="dataset-back" class="dataset-back" href="/datasets/">← All datasets</a>
+    <p id="detail-not-found" class="dataset-empty" hidden>Dataset not found. <a href="/datasets/">Browse the
+        registry</a>.</p>
+    <div id="dataset-detail-content">
+      <header class="dataset-page-heading">
+        <p class="eyebrow" id="detail-modality">GLM/PLM Embeddings</p>
+        <h1 id="detail-title">Gene Fusion Breakpoints (NT-v2)</h1>
+        <p id="dataset-description">Each row pairs DNA sequences around two candidate gene-fusion breakpoints, represented by concatenated Nucleotide Transformer v2 embeddings. The task distinguishes fusion-positive pairs from constructed pseudo-fusions, whose partner genes were not known to participate in fusions.</p>
+      </header>
+      <div class="dataset-context"><span id="detail-task" class="tag">Binary classification</span><span id="detail-license" class="tag">Licence: CC BY 4.0</span><span id="detail-id" class="tag">FusionAI-NTv2-GeneFusion</span><span>Target: <strong
+            id="detail-target">fusion</strong></span><a id="detail-source" class="source-link" target="_blank"
+          rel="noreferrer" href="https://doi.org/10.5281/zenodo.18713246">fusionai ↗</a></div>
+      <section class="results-toolbar dataset-toolbar" aria-label="Operating point">
+        <p class="analysis-view-note">Mean cross-validation scores for this dataset. Each score comes from the
+          requested feature- and sample-cap cell, and failed fits use the constant predictor.</p>
+        <div class="controls">
+          <button id="show-all-models" class="button model-visibility-control" type="button" aria-pressed="false">Show
+            all models</button>
+          <label>Metric<select id="detail-metric" aria-label="Dataset metric"></select></label>
+          <label>Feature cap<select id="detail-cap" aria-label="Dataset feature cap"></select></label>
+          <label>Training samples<select id="detail-samples" aria-label="Dataset training samples"></select></label>
+        </div>
+      </section>
+      <p id="detail-loading" role="status" hidden>Loading model results…</p>
+      <div class="dataset-plots">
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-ranking-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">At this operating point</p>
+              <h2 id="dataset-ranking-title">Model comparison</h2>
+              <p id="detail-point">p=10,000, n=100 · Higher Macro-F1 is better</p>
+            </div>
+          </div>
+          <p id="detail-point-empty" class="dataset-empty" hidden>No scores at this operating point. Select another
+            feature or sample budget.</p>
+          <div id="dataset-ranking-chart" role="img" aria-label="Model scores at the selected operating point"></div>
+          <p class="dataset-chart-note">Random Forest is marked with a diamond. Models are ordered by the selected
+            metric.</p>
+        </section>
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-budget-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">Across sample budgets</p>
+              <h2 id="dataset-budget-title">Learning curves</h2>
+            </div>
+            <div class="controls">
+              <label>Models<select id="detail-models" aria-label="Learning curve models"></select></label>
+            </div>
+          </div>
+          <div id="dataset-budget-chart" role="img" aria-label="Model scores across training-sample budgets"></div>
+          <p id="detail-budget-note" class="dataset-chart-note"></p>
+        </section>
+      </div>
+      <details class="dataset-exact-scores" open>
+        <summary>All metric values at this operating point</summary>
+        <div class="table-wrap table-wrap-full">
+          <table>
+            <thead id="dataset-score-head"><tr><th>Model</th><th>Macro-F1</th><th>MCC</th><th>Balanced accuracy</th><th>ROC-AUC</th></tr></thead>
+            <tbody id="dataset-score-body"><tr><td><a href="/models/kumo-tabular-medium/">Kumo Tabular (M)</a></td><td>0.9273</td><td>0.8549</td><td>0.9273</td><td>0.9792</td></tr><tr><td><a href="/models/nn-torch-tuned/">MLP (tuned)</a></td><td>0.9257</td><td>0.8519</td><td>0.9257</td><td>0.9793</td></tr><tr><td><a href="/models/nn-torch/">MLP</a></td><td>0.9254</td><td>0.851</td><td>0.9254</td><td>0.9784</td></tr><tr><td><a href="/models/lr-tuned/">Logistic Regression (tuned)</a></td><td>0.925</td><td>0.8512</td><td>0.925</td><td>0.9791</td></tr><tr><td><a href="/models/realmlp/">RealMLP</a></td><td>0.9249</td><td>0.8511</td><td>0.9249</td><td>0.9738</td></tr><tr><td><a href="/models/tabpfn-wide-5k-ne3/">TabPFN Wide 5k (ne3)</a></td><td>0.9245</td><td>0.8498</td><td>0.9245</td><td>0.9794</td></tr><tr><td><a href="/models/causilo/">Causilo</a></td><td>0.9244</td><td>0.8493</td><td>0.9244</td><td>0.9791</td></tr><tr><td><a href="/models/lr/">Logistic Regression</a></td><td>0.9239</td><td>0.8493</td><td>0.9239</td><td>0.9794</td></tr><tr><td><a href="/models/geneicl/">GeneICL</a></td><td>0.9237</td><td>0.8482</td><td>0.9237</td><td>0.9784</td></tr><tr><td><a href="/models/tabpfn-v3-5/">TabPFN 3.5</a></td><td>0.9235</td><td>0.8474</td><td>0.9235</td><td>0.9786</td></tr><tr><td><a href="/models/mitra/">MITRA</a></td><td>0.9232</td><td>0.8472</td><td>0.9233</td><td>0.9784</td></tr><tr><td><a href="/models/xt/">Extra Trees</a></td><td>0.9214</td><td>0.8436</td><td>0.9214</td><td>0.9783</td></tr><tr><td><a href="/models/rf-tuned/">Random Forest (tuned)</a></td><td>0.9212</td><td>0.8428</td><td>0.9212</td><td>0.9767</td></tr><tr><td><a href="/models/tabdpt/">TabDPT</a></td><td>0.921</td><td>0.8423</td><td>0.921</td><td>0.9726</td></tr><tr><td><a href="/models/xt-tuned/">Extra Trees (tuned)</a></td><td>0.92</td><td>0.8414</td><td>0.92</td><td>0.9778</td></tr><tr><td><a href="/models/realtabpfn-v2-5/">RealTabPFN 2.5</a></td><td>0.9199</td><td>0.8406</td><td>0.92</td><td>0.9753</td></tr><tr><td><a href="/models/rf/">Random Forest</a></td><td>0.9189</td><td>0.8383</td><td>0.9189</td><td>0.9763</td></tr><tr><td><a href="/models/autogluon/">AutoGluon</a></td><td>0.9188</td><td>0.8389</td><td>0.9188</td><td>0.9721</td></tr><tr><td><a href="/models/tabfm/">TabFM</a></td><td>0.9187</td><td>0.839</td><td>0.9187</td><td>0.9777</td></tr><tr><td><a href="/models/realtabpfn-v2/">RealTabPFN v2</a></td><td>0.9185</td><td>0.8383</td><td>0.9185</td><td>0.9757</td></tr><tr><td><a href="/models/tabm/">TabM</a></td><td>0.9158</td><td>0.8348</td><td>0.916</td><td>0.9775</td></tr><tr><td><a href="/models/xgb-tuned/">XGBoost (tuned)</a></td><td>0.8378</td><td>0.6775</td><td>0.8381</td><td>0.8891</td></tr><tr><td><a href="/models/xgb/">XGBoost</a></td><td>0.8233</td><td>0.6492</td><td>0.8237</td><td>0.8841</td></tr><tr><td><a href="/models/limix-2/">LimiX2</a></td><td>0.3333</td><td>0</td><td>0.5</td><td>0.5</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <div class="footer-identity"><a class="university-logo" href="https://uni-tuebingen.de/" target="_blank"
+          rel="noreferrer" aria-label="University of Tübingen"><img src="/assets/university-of-tuebingen.svg"
+            alt="University of Tübingen" loading="lazy" decoding="async"></a>
+        <div class="footer-copy"><strong>TabBench-Bio</strong><a
+            href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methods-in-medical-informatics/"
+            target="_blank" rel="noreferrer">Methods in Medical Informatics, University of Tübingen <span
+              aria-hidden="true">↗</span></a><span>Maintained by Jules Kreuer</span></div>
+      </div>
+      <div class="footer-links"><a href="/imprint.html">Imprint &amp; Privacy</a></div>
+    </div>
+  </footer>
+  <div id="load-error" class="load-error" hidden></div>
+  <script src="/js/analytics.js?v=20260908-optout"></script>
+  <script src="/js/datasets.js?v=20261103-license-badge"></script>
+  <script src="/js/app.js?v=20261103-static-pages"></script>
+</body>
+
+</html>
