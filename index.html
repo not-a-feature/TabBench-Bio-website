@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="Benchmark tabular learning on high-dimensional biological and biomedical data. Compare classical models, neural networks and tabular foundation models.">
+    content="Which models perform best on biological data? Compare machine learning methods for gene expression and other biomedical tables with TabBench-Bio.">
   <meta name="theme-color" content="#f4f5f1">
   <link rel="canonical" href="https://tabbench-bio.eu/">
   <link rel="alternate" type="application/vnd.sqlite3"
@@ -19,13 +19,13 @@
   <meta property="og:site_name" content="TabBench-Bio">
   <meta property="og:url" content="https://tabbench-bio.eu/">
   <meta property="og:title" content="TabBench-Bio">
-  <meta property="og:description" content="Benchmark tabular learning on high-dimensional biological and biomedical data. Compare classical models, neural networks and tabular foundation models.">
+  <meta property="og:description" content="Which models perform best on biological data? Compare machine learning methods for gene expression and other biomedical tables with TabBench-Bio.">
   <meta property="og:image" content="https://tabbench-bio.eu/assets/og.png?v=426ed14dd8069be4">
   <meta property="og:image:width" content="1732">
   <meta property="og:image:height" content="908">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="TabBench-Bio">
-  <meta name="twitter:description" content="Benchmark tabular learning on high-dimensional biological and biomedical data. Compare classical models, neural networks and tabular foundation models.">
+  <meta name="twitter:description" content="Which models perform best on biological data? Compare machine learning methods for gene expression and other biomedical tables with TabBench-Bio.">
   <meta name="twitter:image" content="https://tabbench-bio.eu/assets/og.png?v=426ed14dd8069be4">
   <script type="application/ld+json">
     {
@@ -37,7 +37,7 @@
           "url": "https://tabbench-bio.eu/",
           "name": "TabBench-Bio",
           "alternateName": "TabBench Bio",
-          "description": "Benchmark tabular learning on high-dimensional biological and biomedical data. Compare classical models, neural networks and tabular foundation models.",
+          "description": "Which models perform best on biological data? Compare machine learning methods for gene expression and other biomedical tables with TabBench-Bio.",
           "inLanguage": "en",
           "sameAs": [
             "https://github.com/not-a-feature/TabBench-Bio"
@@ -48,83 +48,17 @@
           "@id": "https://tabbench-bio.eu/#webpage",
           "url": "https://tabbench-bio.eu/",
           "name": "TabBench-Bio",
-          "description": "Benchmark tabular learning on high-dimensional biological and biomedical data. Compare classical models, neural networks and tabular foundation models.",
+          "description": "Which models perform best on biological data? Compare machine learning methods for gene expression and other biomedical tables with TabBench-Bio.",
           "isPartOf": {
             "@id": "https://tabbench-bio.eu/#website"
           },
-          "mainEntity": {
-            "@id": "https://tabbench-bio.eu/#results"
-          },
-          "inLanguage": "en"
-        },
-        {
-          "@type": "Dataset",
-          "name": "TabBench-Bio benchmark results",
-          "description": "Tabular learning benchmark results on high-dimensional biological and biomedical data across controlled feature and sample budgets.",
-          "url": "https://tabbench-bio.eu/#explore",
-          "isAccessibleForFree": true,
-          "citation": "Kreuer, J.; Ouaari, S.; Hellmig, J.; Braitinger, J.; Pfeifer, N. (2026). TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables. arXiv:2609.07441. https://doi.org/10.48550/arXiv.2609.07441",
-          "creator": [
-            {
-              "@type": "Person",
-              "name": "Jules Kreuer",
-              "sameAs": "https://orcid.org/0000-0002-7305-833X"
-            },
-            {
-              "@type": "Person",
-              "name": "Julia Hellmig"
-            },
-            {
-              "@type": "Person",
-              "name": "Julius Braitinger"
-            },
-            {
-              "@type": "Person",
-              "name": "Sofiane Ouaari",
-              "sameAs": "https://orcid.org/0009-0000-0942-3796"
-            },
-            {
-              "@type": "Person",
-              "name": "Nico Pfeifer",
-              "sameAs": "https://orcid.org/0000-0002-4647-8566"
-            }
-          ],
-          "distribution": [
-            {
-              "@type": "DataDownload",
-              "name": "Results SQLite",
-              "encodingFormat": "application/vnd.sqlite3",
-              "contentUrl": "https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite"
-            },
-            {
-              "@type": "DataDownload",
-              "name": "Dataset metadata",
-              "encodingFormat": "application/json",
-              "contentUrl": "https://tabbench-bio.eu/data/datasets/index.json"
-            },
-            {
-              "@type": "DataDownload",
-              "name": "Reference Elo leaderboard",
-              "encodingFormat": "application/json",
-              "contentUrl": "https://tabbench-bio.eu/data/leaderboard.json"
-            },
-            {
-              "@type": "DataDownload",
-              "name": "Citation metadata",
-              "encodingFormat": "text/x-citation-cff",
-              "contentUrl": "https://tabbench-bio.eu/CITATION.cff"
-            }
-          ],
-          "@id": "https://tabbench-bio.eu/#results",
-          "mainEntityOfPage": {
-            "@id": "https://tabbench-bio.eu/#webpage"
-          },
+          "inLanguage": "en",
           "keywords": [
-            "tabular learning",
-            "biological data",
-            "biomedical machine learning",
-            "high-dimensional low-sample-size",
-            "tabular foundation models"
+            "biological data model comparison",
+            "machine learning for gene expression",
+            "biomedical tabular learning",
+            "tabular foundation models",
+            "high-dimensional low-sample-size learning"
           ]
         }
       ]
@@ -423,6 +357,19 @@
         across gene expression, DNA methylation, metagenomics, molecular properties, genomic prediction,
         and sequence-derived embeddings. Browse the <a href="datasets.html">biological dataset registry</a>
         for individual tasks and data sources.</p>
+      <h3>Which machine learning models perform best on biological data?</h3>
+      <p>The best-performing model depends on the biological modality, number of training samples, feature
+        budget and evaluation metric. TabBench-Bio compares classical methods, neural networks, AutoML and
+        tabular foundation models under a shared evaluation protocol. Use the
+        <a href="#explore">interactive leaderboard</a> to compare models at the operating point closest to
+        your data, and check uncertainty intervals and failure rates alongside the rankings.</p>
+      <h3>Which methods work best for gene expression data?</h3>
+      <p>Gene expression prediction tasks often have thousands of features and relatively few labelled
+        samples. Select the gene expression modality in the leaderboard and match the feature and
+        training-sample budgets to your task. Compare the available methods in the
+        <a href="models.html">model profiles</a> and review individual gene expression tasks in the
+        <a href="datasets.html">dataset registry</a>. Results on these datasets guide model selection;
+        validate promising methods on your own data before choosing a model.</p>
       <h3>How are models compared?</h3>
       <p>Each result belongs to an operating point: a feature cap (2,000, 10,000, 25,000 or all features) and a
         training-sample budget (20 to 1,000 rows, or the full training split). Every model is fitted on the same
