@@ -12,9 +12,11 @@ https://tabbench-bio.eu/models/autogluon/
 https://tabbench-bio.eu/models/cat/
 https://tabbench-bio.eu/models/causilo/
 https://tabbench-bio.eu/models/dummy/
+https://tabbench-bio.eu/models/ftfm/
 https://tabbench-bio.eu/models/gbm/
 https://tabbench-bio.eu/models/geneicl/
 https://tabbench-bio.eu/models/knn/
+https://tabbench-bio.eu/models/kumo-tabular-large/
 https://tabbench-bio.eu/models/kumo-tabular-medium/
 https://tabbench-bio.eu/models/limix-2/
 https://tabbench-bio.eu/models/lr/
@@ -27,6 +29,8 @@ https://tabbench-bio.eu/models/realtabpfn-v2/
 https://tabbench-bio.eu/models/realtabpfn-v2-5/
 https://tabbench-bio.eu/models/rf/
 https://tabbench-bio.eu/models/rf-tuned/
+https://tabbench-bio.eu/models/seldon/
+https://tabbench-bio.eu/models/seldon-mini/
 https://tabbench-bio.eu/models/tabdpt/
 https://tabbench-bio.eu/models/tabfm/
 https://tabbench-bio.eu/models/tabicl/

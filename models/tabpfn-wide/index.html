@@ -35,7 +35,7 @@
     <a class="dataset-back" href="/models/">← All models</a>
     <header class="dataset-page-heading">
       <p class="eyebrow">Model profile</p>
-      <h1 id="model-page-title">TabPFN Wide (8k)</h1>
+      <h1 id="model-page-title">TabPFN Wide (8k) ‡</h1>
       <p id="model-description">TabPFN-Wide continues pre-training TabPFN 2 on synthetic tables with many features and few samples, a setting common in omics. This classification model uses the wide-v2-8k checkpoint to work with wider inputs than the original model.</p>
     </header>
     <div class="dataset-context"><span id="model-card-family" class="tag">Tabular Foundation</span><span
@@ -56,10 +56,11 @@
         <div class="panel-head">
           <div>
             <p class="panel-kicker">Model profile</p>
-            <h2 id="model-card-title"><span id="model-card-name">TabPFN Wide (8k)</span></h2>
+            <h2 id="model-card-title"><span id="model-card-name">TabPFN Wide (8k) ‡</span></h2>
           </div>
         </div>
         <p id="model-card-overlap-warning" class="model-card-limit-warning" hidden></p>
+        <p id="model-card-classification-warning" class="model-card-limit-warning">‡ Classification only; regression tasks are not supported.</p>
         <p id="model-card-disclaimer" class="model-card-disclaimer"><strong>Default parameters.</strong> Peer models
           use their prespecified benchmark-default configuration without per-dataset tuning. This card describes that
           configuration, not the best achievable tuned model.</p>
@@ -105,7 +106,7 @@
         </div>
       </article>
     </div>
-<details class="dataset-exact-scores"><summary id="static-results-title">Reference benchmark results</summary><p>Strict Macro-F1 Elo at p=10,000, n=100. Random Forest is anchored at 1,000; intervals are target-bootstrap 95% intervals. These reference results stay fixed while you explore other budgets in the charts. Overlapping intervals do not establish a clear winner.</p><div class="table-wrap"><table><thead><tr><th>Dataset modality</th><th>Elo</th><th>95% interval</th><th>Targets</th></tr></thead><tbody><tr><td>All modalities</td><td>1,017</td><td>936–1,087</td><td>32</td></tr><tr><td>DNA methylation</td><td>1,227</td><td>1,099–1,514</td><td>3</td></tr><tr><td>GLM/PLM Embeddings</td><td>1,168</td><td>855–1,489</td><td>3</td></tr><tr><td>Gene expression</td><td>1,117</td><td>976–1,238</td><td>10</td></tr><tr><td>Metagenomics</td><td>986</td><td>853–1,113</td><td>10</td></tr><tr><td>Molecular properties</td><td>826</td><td>601–979</td><td>5</td></tr><tr><td>Other</td><td>1,004</td><td>980–1,070</td><td>1</td></tr></tbody></table></div></details>
+<details class="dataset-exact-scores"><summary id="static-results-title">Reference benchmark results</summary><p>Strict Macro-F1 Elo at p=10,000, n=100. Random Forest is anchored at 1,000; intervals are target-bootstrap 95% intervals. These reference results stay fixed while you explore other budgets in the charts. Overlapping intervals do not establish a clear winner.</p><div class="table-wrap"><table><thead><tr><th>Dataset modality</th><th>Elo</th><th>95% interval</th><th>Targets</th></tr></thead><tbody><tr><td>All modalities</td><td>1,023</td><td>942–1,094</td><td>32</td></tr><tr><td>DNA methylation</td><td>1,234</td><td>1,086–1,543</td><td>3</td></tr><tr><td>GLM/PLM Embeddings</td><td>1,175</td><td>854–1,503</td><td>3</td></tr><tr><td>Gene expression</td><td>1,128</td><td>983–1,253</td><td>10</td></tr><tr><td>Metagenomics</td><td>989</td><td>857–1,113</td><td>10</td></tr><tr><td>Molecular properties</td><td>829</td><td>607–985</td><td>5</td></tr><tr><td>Other</td><td>1,069</td><td>1,069–1,069</td><td>1</td></tr></tbody></table></div></details>
   </main>
   <footer>
     <div class="shell footer-inner">
