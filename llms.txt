@@ -6,7 +6,7 @@ Use the pages below for context and the canonical SQLite database for exact, str
 
 ## Results
 
-- Generated from the result bundle at 2026-11-10T20:57:03.676588+00:00.
+- Generated from the result bundle at 2026-11-11T11:52:58.562850+00:00.
 - 46 registered datasets: 33 classification, 13 regression.
 - Dataset modalities: DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 11, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 11, Other: 2.
 - 33 configured model configurations; 35 currently represented in aggregate results.
