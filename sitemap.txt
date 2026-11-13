@@ -18,6 +18,7 @@ https://tabbench-bio.eu/models/geneicl/
 https://tabbench-bio.eu/models/knn/
 https://tabbench-bio.eu/models/kumo-tabular-large/
 https://tabbench-bio.eu/models/kumo-tabular-medium/
+https://tabbench-bio.eu/models/lightpfn/
 https://tabbench-bio.eu/models/limix-2/
 https://tabbench-bio.eu/models/lr/
 https://tabbench-bio.eu/models/lr-tuned/

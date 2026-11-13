@@ -6,10 +6,10 @@ Use the pages below for context and the canonical SQLite database for exact, str
 
 ## Results
 
-- Generated from the result bundle at 2026-11-11T11:52:58.562850+00:00.
+- Generated from the result bundle at 2026-11-13T11:01:12.716428+00:00.
 - 46 registered datasets: 33 classification, 13 regression.
 - Dataset modalities: DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 11, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 11, Other: 2.
-- 33 configured model configurations; 35 currently represented in aggregate results.
+- 34 configured model configurations; 36 currently represented in aggregate results.
 - 28 feature-by-sample operating points currently have aggregate metrics.
 - 6,440 configured dataset-cell-fold evaluation points per model.
 
@@ -17,17 +17,17 @@ Use the pages below for context and the canonical SQLite database for exact, str
 
 The predeclared reference operating point is p=10,000, n=100. Bradley–Terry Elo combines the classification and regression target comparisons at this cell and anchors Random Forest at 1,000. Target-bootstrap intervals quantify ranking uncertainty.
 
-1. Kumo Tabular (L): Elo 1,239 (95% CI 1,182–1,302; 44 targets)
-2. Kumo Tabular (M): Elo 1,226 (95% CI 1,159–1,290; 44 targets)
-3. FTFM-1: Elo 1,210 (95% CI 1,153–1,268; 32 targets)
-4. Seldon: Elo 1,210 (95% CI 1,145–1,280; 44 targets)
-5. Seldon-Mini: Elo 1,199 (95% CI 1,136–1,268; 44 targets)
+1. Kumo Tabular (L): Elo 1,240 (95% CI 1,182–1,301; 44 targets)
+2. Kumo Tabular (M): Elo 1,225 (95% CI 1,158–1,289; 44 targets)
+3. FTFM-1: Elo 1,210 (95% CI 1,154–1,267; 32 targets)
+4. Seldon: Elo 1,210 (95% CI 1,146–1,279; 44 targets)
+5. Seldon-Mini: Elo 1,199 (95% CI 1,137–1,268; 44 targets)
 
 The leading intervals overlap, so the displayed order should not be interpreted as a statistically resolved universal ranking. Use the interactive controls or canonical database for other operating points.
 
 ## Evaluated models
 
-AutoGluon, CatBoost, Causilo, Constant, Extra Trees, Extra Trees (tuned), FTFM-1, GeneICL, KNN, Kumo Tabular (L), Kumo Tabular (M), LightGBM, LimiX2, Logistic Regression, Logistic Regression (tuned), MITRA, MLP, MLP (tuned), Random Forest, Random Forest (tuned), RealMLP, RealTabPFN 2.5, RealTabPFN v2, Seldon, Seldon-Mini, TabDPT, TabFM, TabICL v2, TabM, TabPFN 3, TabPFN 3.5, TabPFN Wide (8k), TabPFN Wide 5k (ne3), XGBoost, XGBoost (tuned).
+AutoGluon, CatBoost, Causilo, Constant, Extra Trees, Extra Trees (tuned), FTFM-1, GeneICL, KNN, Kumo Tabular (L), Kumo Tabular (M), LightGBM, LightPFN 1.5.1, LimiX2, Logistic Regression, Logistic Regression (tuned), MITRA, MLP, MLP (tuned), Random Forest, Random Forest (tuned), RealMLP, RealTabPFN 2.5, RealTabPFN v2, Seldon, Seldon-Mini, TabDPT, TabFM, TabICL v2, TabM, TabPFN 3, TabPFN 3.5, TabPFN Wide (8k), TabPFN Wide 5k (ne3), XGBoost, XGBoost (tuned).
 
 ## Training-data overlap
 
@@ -63,7 +63,7 @@ Download the Markdown file directly; no repository clone is needed.
 - [Leaderboard JSON](https://tabbench-bio.eu/data/leaderboard.json): aggregate rankings.
 - [Dataset index JSON](https://tabbench-bio.eu/data/datasets/index.json): task-specific metrics and links to per-dataset scores.
 
-- [Latest released results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite). The website snapshot used 219,420 attempts and a database with SHA-256 `5439793a2a171b8e02899c364f783ff4e462ca55dfbfb67c46527661ae894087`; the latest release may differ. Check the GitHub release asset digest before downloading.
+- [Latest released results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite). The website snapshot used 225,860 attempts and a database with SHA-256 `f7a1e00ca8bcc075fb33d44410b9d8c4aef5bb45ab32d0b21e9d680de0f5764f`; the latest release may differ. Check the GitHub release asset digest before downloading.
 
 ## Citation
 
