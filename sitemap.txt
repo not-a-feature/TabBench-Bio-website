@@ -18,6 +18,7 @@ https://tabbench-bio.eu/models/geneicl/
 https://tabbench-bio.eu/models/knn/
 https://tabbench-bio.eu/models/kumo-tabular-large/
 https://tabbench-bio.eu/models/kumo-tabular-medium/
+https://tabbench-bio.eu/models/lattice/
 https://tabbench-bio.eu/models/lightpfn/
 https://tabbench-bio.eu/models/limix-2/
 https://tabbench-bio.eu/models/lr/
@@ -36,6 +37,8 @@ https://tabbench-bio.eu/models/tabdpt/
 https://tabbench-bio.eu/models/tabfm/
 https://tabbench-bio.eu/models/tabicl/
 https://tabbench-bio.eu/models/tabm/
+https://tabbench-bio.eu/models/tabomics/
+https://tabbench-bio.eu/models/tabomics-8e/
 https://tabbench-bio.eu/models/tabpfn-v3/
 https://tabbench-bio.eu/models/tabpfn-v3-5/
 https://tabbench-bio.eu/models/tabpfn-wide/
