@@ -79,5 +79,6 @@ Kreuer, J.; Ouaari, S.; Hellmig, J.; Braitinger, J.; Pfeifer, N. (2026). TabBenc
 
 ## Optional
 
+- [Blog](https://tabbench-bio.eu/blog/): benchmark summaries, methodology notes, and model timelines
 - [Changelog](https://tabbench-bio.eu/changelog.html): notable benchmark and website updates
 - [GitHub repository](https://github.com/not-a-feature/TabBench-Bio): canonical source code and issue tracker
