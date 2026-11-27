@@ -14,6 +14,7 @@ https://tabbench-bio.eu/models/
 https://tabbench-bio.eu/models/autogluon/
 https://tabbench-bio.eu/models/cat/
 https://tabbench-bio.eu/models/causilo/
+https://tabbench-bio.eu/models/causilo-1-5/
 https://tabbench-bio.eu/models/dummy/
 https://tabbench-bio.eu/models/ftfm/
 https://tabbench-bio.eu/models/gbm/
