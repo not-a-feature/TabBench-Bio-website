@@ -73,7 +73,7 @@
   <link rel="preload" href="assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.min.css?v=20261125-elo-table">
   <script defer src="js/analytics.js?v=20260908-optout"></script>
-  <script defer src="js/app.js?v=20261125-elo-table"></script>
+  <script defer src="js/app.js?v=2298bc6fd9dd"></script>
 </head>
 
 <body data-page="home">
@@ -159,6 +159,7 @@
               (sensitivity)</button>
             <button id="show-all-models" class="button model-visibility-control" type="button" aria-pressed="false">Show
               all models</button>
+            <button id="external-elo-toggle" class="button" type="button" aria-pressed="false" aria-controls="elo-chart" disabled>Hide external models</button>
           </div>
           <p id="analysis-view-note" class="analysis-view-note" aria-live="polite"><span id="analysis-view-note-strict"
               class="is-active" aria-hidden="false">Primary analysis: each score comes from the requested feature- and
@@ -237,6 +238,13 @@
           <div class="chart-foot">
             <div id="family-legend" class="legend"></div>
             <p id="elo-note">Random Forest is anchored at 1,000. Error bars are target-bootstrap 95% intervals.</p>
+            <!-- External Elo controls -->
+            <p id="external-elo-warning" class="model-card-limit-warning" hidden
+               style="border-color: var(--red); color: var(--red); background: var(--surface);">
+              <strong>External evaluations</strong> may be less reliable than reference results and may use different hardware.
+            </p>
+            <script type="application/json" id="external-elo-data">{"cell":"cap_10000_n100","models":{"OrionMoE-Small-v1":{"provenance":"NVIDIA H100 \u00b7 author-reported","classification_only":true}},"scope":["Macro-F1 Elo \u00b7 32 shared classification datasets","5 folds each \u00b7 up to 10,000 features \u00b7 up to 100 training rows","Recorded failures use the constant predictor."],"rows":[{"model_id":"KUMO-TABULAR-LARGE","Elo":1282,"Elo_lo":1219,"Elo_hi":1348,"n_targets":32},{"model_id":"LATTICE","Elo":1281,"Elo_lo":1224,"Elo_hi":1340,"n_targets":32},{"model_id":"SELDON","Elo":1271,"Elo_lo":1204,"Elo_hi":1336,"n_targets":32},{"model_id":"OrionMoE-Small-v1","Elo":1266,"Elo_lo":1204,"Elo_hi":1331,"n_targets":32},{"model_id":"FTFM","Elo":1251,"Elo_lo":1193,"Elo_hi":1317,"n_targets":32},{"model_id":"CAUSILO-1.5","Elo":1215,"Elo_lo":1139,"Elo_hi":1296,"n_targets":32},{"model_id":"TABPFN-V3.5","Elo":1211,"Elo_lo":1164,"Elo_hi":1262,"n_targets":32},{"model_id":"REALTABPFN-V2.5","Elo":1191,"Elo_lo":1137,"Elo_hi":1246,"n_targets":32},{"model_id":"LIMIX-2","Elo":1154,"Elo_lo":1071,"Elo_hi":1240,"n_targets":32},{"model_id":"LR","Elo":1146,"Elo_lo":1099,"Elo_hi":1197,"n_targets":32},{"model_id":"REALMLP","Elo":1107,"Elo_lo":1051,"Elo_hi":1163,"n_targets":32},{"model_id":"LR-TUNED","Elo":1106,"Elo_lo":1049,"Elo_hi":1168,"n_targets":32},{"model_id":"NN_TORCH-TUNED","Elo":1105,"Elo_lo":1056,"Elo_hi":1161,"n_targets":32},{"model_id":"TABDPT","Elo":1097,"Elo_lo":1043,"Elo_hi":1149,"n_targets":32},{"model_id":"NN_TORCH","Elo":1095,"Elo_lo":1044,"Elo_hi":1151,"n_targets":32},{"model_id":"TABPFN-WIDE-5K-NE3","Elo":1071,"Elo_lo":1002,"Elo_hi":1144,"n_targets":32},{"model_id":"REALTABPFN-V2","Elo":1069,"Elo_lo":1010,"Elo_hi":1129,"n_targets":32},{"model_id":"XT-TUNED","Elo":1042,"Elo_lo":1001,"Elo_hi":1081,"n_targets":32},{"model_id":"TABFM","Elo":1041,"Elo_lo":973,"Elo_hi":1106,"n_targets":32},{"model_id":"TABM","Elo":1038,"Elo_lo":984,"Elo_hi":1101,"n_targets":32},{"model_id":"MITRA","Elo":1002,"Elo_lo":948,"Elo_hi":1058,"n_targets":32},{"model_id":"RF","Elo":1000,"Elo_lo":1000,"Elo_hi":1000,"n_targets":32},{"model_id":"RF-TUNED","Elo":995,"Elo_lo":952,"Elo_hi":1041,"n_targets":32},{"model_id":"XT","Elo":968,"Elo_lo":933,"Elo_hi":996,"n_targets":32},{"model_id":"XGB-TUNED","Elo":929,"Elo_lo":870,"Elo_hi":987,"n_targets":32},{"model_id":"XGB","Elo":925,"Elo_lo":877,"Elo_hi":975,"n_targets":32}]}</script>
+            <!-- End external Elo controls -->
             <p id="elo-overlap-warning" class="model-card-limit-warning" hidden></p>
             <p id="elo-classification-warning" class="model-card-limit-warning" hidden></p>
           </div>
