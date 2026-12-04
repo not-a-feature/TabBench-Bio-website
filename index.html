@@ -21,14 +21,14 @@
   <meta property="og:title" content="TabBench-Bio">
   <meta property="og:description"
     content="Which models perform best on biological data? Compare machine learning methods for gene expression and other biomedical tables with TabBench-Bio.">
-  <meta property="og:image" content="https://tabbench-bio.eu/assets/og.png?v=20e46653fee4dea2">
+  <meta property="og:image" content="https://tabbench-bio.eu/assets/og.png?v=2e32e41e789b78b1">
   <meta property="og:image:width" content="1732">
   <meta property="og:image:height" content="908">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="TabBench-Bio">
   <meta name="twitter:description"
     content="Which models perform best on biological data? Compare machine learning methods for gene expression and other biomedical tables with TabBench-Bio.">
-  <meta name="twitter:image" content="https://tabbench-bio.eu/assets/og.png?v=20e46653fee4dea2">
+  <meta name="twitter:image" content="https://tabbench-bio.eu/assets/og.png?v=2e32e41e789b78b1">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -139,14 +139,14 @@
         <div class="leader-heading">
           <span id="leader-title">Reference leaders</span>
         </div>
-        <ol id="podium-list" class="podium-list" aria-label="Top three models at the reference setting"><li class="podium-place podium-place-1"><span class="podium-contender"><span class="podium-model"><strong>Kumo Tabular (L)</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,239</strong><span>CI 1,181–1,299</span></span></span><span class="podium-step" aria-label="Rank 1">1</span></li><li class="podium-place podium-place-2"><span class="podium-contender"><span class="podium-model"><strong>Lattice</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,230</strong><span>CI 1,176–1,288</span></span></span><span class="podium-step" aria-label="Rank 2">2</span></li><li class="podium-place podium-place-3"><span class="podium-contender"><span class="podium-model"><strong>FTFM-1</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,211</strong><span>CI 1,155–1,269</span></span></span><span class="podium-step" aria-label="Rank 3">3</span></li></ol>
+        <ol id="podium-list" class="podium-list" aria-label="Top three models at the reference setting"><li class="podium-place podium-place-1"><span class="podium-contender"><span class="podium-model"><strong>Causilo 1.5</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,247</strong><span>CI 1,186–1,319</span></span></span><span class="podium-step" aria-label="Rank 1">1</span></li><li class="podium-place podium-place-2"><span class="podium-contender"><span class="podium-model"><strong>Kumo Tabular (L)</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,240</strong><span>CI 1,183–1,298</span></span></span><span class="podium-step" aria-label="Rank 2">2</span></li><li class="podium-place podium-place-3"><span class="podium-contender"><span class="podium-model"><strong>Lattice</strong><span>Tabular Foundation</span></span><span class="podium-score"><strong>1,224</strong><span>CI 1,170–1,281</span></span></span><span class="podium-step" aria-label="Rank 3">3</span></li></ol>
         <p id="podium-note" class="podium-note">Top-rated at the reference setting (Macro-F1 Elo · p=10,000, n=100 · 44 targets); 95% intervals overlap, so the ordering is descriptive.</p>
       </aside>
     </section>
 
     <section class="metric-strip shell" aria-label="Benchmark summary">
       <div><strong id="dataset-count">46</strong><span>biomedical datasets</span></div>
-      <div><strong id="model-count">38</strong><span>model configurations</span></div>
+      <div><strong id="model-count">39</strong><span>model configurations</span></div>
       <div><strong id="evaluation-points-per-model">6,440</strong><span>evaluation points per model</span></div>
       <div><strong>5×</strong><span>cross-validation</span></div>
     </section>
@@ -168,7 +168,6 @@
               (sensitivity)</button>
             <button id="show-all-models" class="button model-visibility-control" type="button" aria-pressed="false">Show
               all models</button>
-            <button id="external-elo-toggle" class="button" type="button" aria-pressed="false" aria-controls="elo-chart" disabled>Hide external models</button>
           </div>
           <p id="analysis-view-note" class="analysis-view-note" aria-live="polite"><span id="analysis-view-note-strict"
               class="is-active" aria-hidden="false">Primary analysis: each score comes from the requested feature- and
@@ -210,35 +209,36 @@
               <thead>
                 <tr><th scope="col">Model</th><th scope="col">Elo</th><th scope="col">95% interval</th><th scope="col">Targets</th></tr>
               </thead>
-              <tbody id="elo-reference-rows"><tr><td><a href="/models/kumo-tabular-large/">Kumo Tabular (L)</a></td><td>1,239</td><td>1,181–1,299</td><td>44</td></tr>
-<tr><td><a href="/models/lattice/">Lattice</a></td><td>1,230</td><td>1,176–1,288</td><td>44</td></tr>
-<tr><td><a href="/models/ftfm/">FTFM-1 ‡</a></td><td>1,211</td><td>1,155–1,269</td><td>32</td></tr>
-<tr><td><a href="/models/seldon/">Seldon</a></td><td>1,211</td><td>1,148–1,277</td><td>44</td></tr>
-<tr><td><a href="/models/tabpfn-v3-5/">TabPFN 3.5</a></td><td>1,191</td><td>1,150–1,235</td><td>44</td></tr>
-<tr><td><a href="/models/causilo-1-5/">Causilo 1.5</a></td><td>1,175</td><td>1,111–1,245</td><td>44</td></tr>
-<tr><td><a href="/models/tabomics-8e/">TabOmics (8e) ‡</a></td><td>1,162</td><td>1,083–1,243</td><td>31</td></tr>
-<tr><td><a href="/models/realtabpfn-v2-5/">RealTabPFN 2.5</a></td><td>1,158</td><td>1,109–1,205</td><td>44</td></tr>
-<tr><td><a href="/models/limix-2/">LimiX2</a></td><td>1,114</td><td>1,036–1,187</td><td>44</td></tr>
-<tr><td><a href="/models/lightpfn/">LightPFN 1.5.1</a></td><td>1,107</td><td>1,051–1,163</td><td>43</td></tr>
-<tr><td><a href="/models/lr/">Logistic Regression</a></td><td>1,064</td><td>1,002–1,124</td><td>44</td></tr>
-<tr><td><a href="/models/geneicl/">GeneICL</a></td><td>1,060</td><td>1,000–1,120</td><td>43</td></tr>
-<tr><td><a href="/models/lr-tuned/">Logistic Regression (tuned)</a></td><td>1,059</td><td>1,006–1,116</td><td>44</td></tr>
-<tr><td><a href="/models/realtabpfn-v2/">RealTabPFN v2</a></td><td>1,048</td><td>996–1,098</td><td>44</td></tr>
-<tr><td><a href="/models/tabdpt/">TabDPT †</a></td><td>1,044</td><td>994–1,095</td><td>44</td></tr>
-<tr><td><a href="/models/nn-torch-tuned/">MLP (tuned)</a></td><td>1,043</td><td>992–1,096</td><td>44</td></tr>
-<tr><td><a href="/models/autogluon/">AutoGluon</a></td><td>1,041</td><td>992–1,089</td><td>44</td></tr>
-<tr><td><a href="/models/nn-torch/">MLP</a></td><td>1,041</td><td>986–1,095</td><td>44</td></tr>
-<tr><td><a href="/models/tabpfn-wide-5k-ne3/">TabPFN-Wide (3e) ‡</a></td><td>1,036</td><td>961–1,103</td><td>32</td></tr>
-<tr><td><a href="/models/tabfm/">TabFM</a></td><td>1,021</td><td>960–1,087</td><td>44</td></tr>
-<tr><td><a href="/models/xt-tuned/">Extra Trees (tuned)</a></td><td>1,015</td><td>974–1,052</td><td>44</td></tr>
-<tr><td><a href="/models/realmlp/">RealMLP</a></td><td>1,013</td><td>945–1,075</td><td>44</td></tr>
-<tr><td><a href="/models/tabm/">TabM</a></td><td>1,013</td><td>971–1,063</td><td>44</td></tr>
+              <tbody id="elo-reference-rows"><tr><td><a href="/models/causilo-1-5/">Causilo 1.5</a></td><td>1,247</td><td>1,186–1,319</td><td>44</td></tr>
+<tr><td><a href="/models/kumo-tabular-large/">Kumo Tabular (L)</a></td><td>1,240</td><td>1,183–1,298</td><td>44</td></tr>
+<tr><td><a href="/models/lattice/">Lattice</a></td><td>1,224</td><td>1,170–1,281</td><td>44</td></tr>
+<tr><td><a href="/models/ftfm/">FTFM-1 ‡</a></td><td>1,206</td><td>1,150–1,269</td><td>32</td></tr>
+<tr><td><a href="/models/seldon/">Seldon</a></td><td>1,206</td><td>1,140–1,276</td><td>44</td></tr>
+<tr><td><a href="/models/firepfn/">FirePFN ‡</a></td><td>1,199</td><td>1,137–1,259</td><td>32</td></tr>
+<tr><td><a href="/models/tabpfn-v3-5/">TabPFN 3.5</a></td><td>1,188</td><td>1,147–1,231</td><td>44</td></tr>
+<tr><td><a href="/models/tabomics-8e/">TabOmics (8e) ‡</a></td><td>1,165</td><td>1,087–1,240</td><td>31</td></tr>
+<tr><td><a href="/models/realtabpfn-v2-5/">RealTabPFN 2.5</a></td><td>1,144</td><td>1,092–1,194</td><td>44</td></tr>
+<tr><td><a href="/models/limix-2/">LimiX2</a></td><td>1,108</td><td>1,029–1,183</td><td>44</td></tr>
+<tr><td><a href="/models/lightpfn/">LightPFN 1.5.1</a></td><td>1,104</td><td>1,047–1,163</td><td>43</td></tr>
+<tr><td><a href="/models/geneicl/">GeneICL</a></td><td>1,073</td><td>1,009–1,135</td><td>43</td></tr>
+<tr><td><a href="/models/lr/">Logistic Regression</a></td><td>1,067</td><td>1,007–1,125</td><td>44</td></tr>
+<tr><td><a href="/models/lr-tuned/">Logistic Regression (tuned)</a></td><td>1,067</td><td>1,015–1,120</td><td>44</td></tr>
+<tr><td><a href="/models/nn-torch/">MLP</a></td><td>1,047</td><td>991–1,102</td><td>44</td></tr>
+<tr><td><a href="/models/nn-torch-tuned/">MLP (tuned)</a></td><td>1,047</td><td>996–1,100</td><td>44</td></tr>
+<tr><td><a href="/models/tabdpt/">TabDPT †</a></td><td>1,046</td><td>997–1,097</td><td>44</td></tr>
+<tr><td><a href="/models/autogluon/">AutoGluon</a></td><td>1,038</td><td>989–1,087</td><td>44</td></tr>
+<tr><td><a href="/models/realtabpfn-v2/">RealTabPFN v2</a></td><td>1,037</td><td>985–1,085</td><td>44</td></tr>
+<tr><td><a href="/models/tabpfn-wide-5k-ne3/">TabPFN-Wide (3e) ‡</a></td><td>1,037</td><td>965–1,104</td><td>32</td></tr>
+<tr><td><a href="/models/xt-tuned/">Extra Trees (tuned)</a></td><td>1,019</td><td>979–1,056</td><td>44</td></tr>
+<tr><td><a href="/models/tabm/">TabM</a></td><td>1,017</td><td>975–1,065</td><td>44</td></tr>
+<tr><td><a href="/models/realmlp/">RealMLP</a></td><td>1,014</td><td>945–1,078</td><td>44</td></tr>
+<tr><td><a href="/models/tabfm/">TabFM</a></td><td>1,014</td><td>950–1,078</td><td>44</td></tr>
 <tr><td><a href="/models/rf/">Random Forest</a></td><td>1,000</td><td>1,000–1,000</td><td>44</td></tr>
-<tr><td><a href="/models/rf-tuned/">Random Forest (tuned)</a></td><td>992</td><td>963–1,023</td><td>44</td></tr>
-<tr><td><a href="/models/xt/">Extra Trees</a></td><td>977</td><td>953–998</td><td>44</td></tr>
-<tr><td><a href="/models/mitra/">MITRA</a></td><td>968</td><td>919–1,017</td><td>44</td></tr>
-<tr><td><a href="/models/xgb-tuned/">XGBoost (tuned)</a></td><td>913</td><td>866–957</td><td>44</td></tr>
-<tr><td><a href="/models/xgb/">XGBoost</a></td><td>883</td><td>835–931</td><td>44</td></tr></tbody>
+<tr><td><a href="/models/rf-tuned/">Random Forest (tuned)</a></td><td>995</td><td>967–1,025</td><td>44</td></tr>
+<tr><td><a href="/models/xt/">Extra Trees</a></td><td>976</td><td>951–998</td><td>44</td></tr>
+<tr><td><a href="/models/mitra/">MITRA</a></td><td>956</td><td>908–1,004</td><td>44</td></tr>
+<tr><td><a href="/models/xgb-tuned/">XGBoost (tuned)</a></td><td>919</td><td>874–962</td><td>44</td></tr>
+<tr><td><a href="/models/xgb/">XGBoost</a></td><td>885</td><td>837–929</td><td>44</td></tr></tbody>
             </table>
           </div>
           <div id="elo-chart" class="plot" role="region" aria-label="Interactive Elo leaderboard" tabindex="-1"></div>
@@ -247,13 +247,6 @@
           <div class="chart-foot">
             <div id="family-legend" class="legend"></div>
             <p id="elo-note">Random Forest is anchored at 1,000. Error bars are target-bootstrap 95% intervals.</p>
-            <!-- External Elo controls -->
-            <p id="external-elo-warning" class="model-card-limit-warning" hidden
-               style="border-color: var(--red); color: var(--red); background: var(--surface);">
-              <strong>External evaluations</strong> may be less reliable than reference results and may use different hardware.
-            </p>
-            <script type="application/json" id="external-elo-data">{"cell":"cap_10000_n100","models":{"OrionMoE-Small-v1":{"provenance":"NVIDIA H100 \u00b7 author-reported","classification_only":true}},"scope":["Macro-F1 Elo \u00b7 32 shared classification datasets","5 folds each \u00b7 up to 10,000 features \u00b7 up to 100 training rows","Recorded failures use the constant predictor."],"rows":[{"model_id":"KUMO-TABULAR-LARGE","Elo":1282,"Elo_lo":1219,"Elo_hi":1348,"n_targets":32},{"model_id":"LATTICE","Elo":1281,"Elo_lo":1224,"Elo_hi":1340,"n_targets":32},{"model_id":"SELDON","Elo":1271,"Elo_lo":1204,"Elo_hi":1336,"n_targets":32},{"model_id":"OrionMoE-Small-v1","Elo":1266,"Elo_lo":1204,"Elo_hi":1331,"n_targets":32},{"model_id":"FTFM","Elo":1251,"Elo_lo":1193,"Elo_hi":1317,"n_targets":32},{"model_id":"CAUSILO-1.5","Elo":1215,"Elo_lo":1139,"Elo_hi":1296,"n_targets":32},{"model_id":"TABPFN-V3.5","Elo":1211,"Elo_lo":1164,"Elo_hi":1262,"n_targets":32},{"model_id":"REALTABPFN-V2.5","Elo":1191,"Elo_lo":1137,"Elo_hi":1246,"n_targets":32},{"model_id":"LIMIX-2","Elo":1154,"Elo_lo":1071,"Elo_hi":1240,"n_targets":32},{"model_id":"LR","Elo":1146,"Elo_lo":1099,"Elo_hi":1197,"n_targets":32},{"model_id":"REALMLP","Elo":1107,"Elo_lo":1051,"Elo_hi":1163,"n_targets":32},{"model_id":"LR-TUNED","Elo":1106,"Elo_lo":1049,"Elo_hi":1168,"n_targets":32},{"model_id":"NN_TORCH-TUNED","Elo":1105,"Elo_lo":1056,"Elo_hi":1161,"n_targets":32},{"model_id":"TABDPT","Elo":1097,"Elo_lo":1043,"Elo_hi":1149,"n_targets":32},{"model_id":"NN_TORCH","Elo":1095,"Elo_lo":1044,"Elo_hi":1151,"n_targets":32},{"model_id":"TABPFN-WIDE-5K-NE3","Elo":1071,"Elo_lo":1002,"Elo_hi":1144,"n_targets":32},{"model_id":"REALTABPFN-V2","Elo":1069,"Elo_lo":1010,"Elo_hi":1129,"n_targets":32},{"model_id":"XT-TUNED","Elo":1042,"Elo_lo":1001,"Elo_hi":1081,"n_targets":32},{"model_id":"TABFM","Elo":1041,"Elo_lo":973,"Elo_hi":1106,"n_targets":32},{"model_id":"TABM","Elo":1038,"Elo_lo":984,"Elo_hi":1101,"n_targets":32},{"model_id":"MITRA","Elo":1002,"Elo_lo":948,"Elo_hi":1058,"n_targets":32},{"model_id":"RF","Elo":1000,"Elo_lo":1000,"Elo_hi":1000,"n_targets":32},{"model_id":"RF-TUNED","Elo":995,"Elo_lo":952,"Elo_hi":1041,"n_targets":32},{"model_id":"XT","Elo":968,"Elo_lo":933,"Elo_hi":996,"n_targets":32},{"model_id":"XGB-TUNED","Elo":929,"Elo_lo":870,"Elo_hi":987,"n_targets":32},{"model_id":"XGB","Elo":925,"Elo_lo":877,"Elo_hi":975,"n_targets":32}]}</script>
-            <!-- End external Elo controls -->
             <p id="elo-overlap-warning" class="model-card-limit-warning" hidden></p>
             <p id="elo-classification-warning" class="model-card-limit-warning" hidden></p>
           </div>

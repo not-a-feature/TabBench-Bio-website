@@ -16,6 +16,7 @@ https://tabbench-bio.eu/models/cat/
 https://tabbench-bio.eu/models/causilo/
 https://tabbench-bio.eu/models/causilo-1-5/
 https://tabbench-bio.eu/models/dummy/
+https://tabbench-bio.eu/models/firepfn/
 https://tabbench-bio.eu/models/ftfm/
 https://tabbench-bio.eu/models/gbm/
 https://tabbench-bio.eu/models/geneicl/
@@ -63,7 +64,7 @@ https://tabbench-bio.eu/datasets/geo-gse50660-methylation-smoking/
 https://tabbench-bio.eu/datasets/mgys00001056/
 https://tabbench-bio.eu/datasets/mgys00001255/
 https://tabbench-bio.eu/datasets/mgys00002425/
-https://tabbench-bio.eu/datasets/mgys00005285/
+https://tabbench-bio.eu/datasets/mgys00005285-t2d/
 https://tabbench-bio.eu/datasets/mgys00005379/
 https://tabbench-bio.eu/datasets/mgys00005380/
 https://tabbench-bio.eu/datasets/mgys00005381/
@@ -82,8 +83,8 @@ https://tabbench-bio.eu/datasets/openml-1140/
 https://tabbench-bio.eu/datasets/openml-1458/
 https://tabbench-bio.eu/datasets/openml-430/
 https://tabbench-bio.eu/datasets/openml-46983/
-https://tabbench-bio.eu/datasets/tcga-tcga-brca-gene-expression-quantification/
-https://tabbench-bio.eu/datasets/tcga-tcga-hnsc-gene-expression-quantification/
+https://tabbench-bio.eu/datasets/tcga-brca-histology/
+https://tabbench-bio.eu/datasets/tcga-hnsc-grade/
 https://tabbench-bio.eu/datasets/tdc-ames/
 https://tabbench-bio.eu/datasets/tdc-aqsoldb/
 https://tabbench-bio.eu/datasets/tdc-bbb-martins/
