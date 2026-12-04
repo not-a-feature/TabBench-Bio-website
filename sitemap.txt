@@ -8,6 +8,7 @@ https://tabbench-bio.eu/skill.md
 https://tabbench-bio.eu/CITATION.cff
 https://tabbench-bio.eu/CITATION.bib
 https://tabbench-bio.eu/blog/
+https://tabbench-bio.eu/blog/benchmark-compute/
 https://tabbench-bio.eu/blog/model-timeline/
 https://tabbench-bio.eu/blog/why-tabbench-bio/
 https://tabbench-bio.eu/models/
