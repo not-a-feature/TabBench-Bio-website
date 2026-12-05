@@ -47,6 +47,7 @@ https://tabbench-bio.eu/models/tabomics/
 https://tabbench-bio.eu/models/tabomics-8e/
 https://tabbench-bio.eu/models/tabpfn-v3/
 https://tabbench-bio.eu/models/tabpfn-v3-5/
+https://tabbench-bio.eu/models/tabpfn-v4-api/
 https://tabbench-bio.eu/models/tabpfn-wide/
 https://tabbench-bio.eu/models/tabpfn-wide-5k-ne3/
 https://tabbench-bio.eu/models/xgb/
