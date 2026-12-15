@@ -6,34 +6,28 @@ Use the pages below for context and the canonical SQLite database for exact, str
 
 ## Results
 
-- Generated from the result bundle at 2026-12-05T09:20:56.687110+00:00.
+- Generated from the result bundle at 2026-12-15T08:59:11.737157+00:00.
 - 46 registered datasets: 33 classification, 13 regression.
 - Dataset modalities: DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 11, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 11, Other: 2.
-- 40 configured model configurations; 42 currently represented in aggregate results.
-- 28 feature-by-sample operating points currently have aggregate metrics.
+- 30 configured model configurations; 32 currently represented in aggregate results.
+- 28 of 28 feature-by-sample operating points currently have Strict Elo ratings.
 - 6,440 configured dataset-cell-fold evaluation points per model.
 
 ## Current reference results
 
 The predeclared reference operating point is p=10,000, n=100. Bradley–Terry Elo combines the classification and regression target comparisons at this cell and anchors Random Forest at 1,000. Target-bootstrap intervals quantify ranking uncertainty.
 
-1. TabPFN 4 (API): Elo 1,250 (95% CI 1,195–1,313; 44 targets)
-2. Causilo 1.5: Elo 1,249 (95% CI 1,187–1,322; 44 targets)
-3. Kumo Tabular (L): Elo 1,240 (95% CI 1,183–1,298; 44 targets)
-4. Lattice: Elo 1,224 (95% CI 1,170–1,279; 44 targets)
-5. Kumo Tabular (M): Elo 1,220 (95% CI 1,156–1,284; 44 targets)
+1. Causilo 1.5: Elo 1,276 (95% CI 1,206–1,352; 44 targets)
+2. TabSil 1.5: Elo 1,273 (95% CI 1,208–1,338; 44 targets)
+3. TabPFN 4 (API): Elo 1,259 (95% CI 1,198–1,326; 44 targets)
+4. Kumo Tabular (L): Elo 1,258 (95% CI 1,197–1,323; 44 targets)
+5. FTFM-1: Elo 1,241 (95% CI 1,177–1,306; 32 targets)
 
 The leading intervals overlap, so the displayed order should not be interpreted as a statistically resolved universal ranking. Use the interactive controls or canonical database for other operating points.
 
 ## Evaluated models
 
-AutoGluon, CatBoost, Causilo, Causilo 1.5, Constant, Extra Trees, Extra Trees (tuned), FTFM-1, FirePFN, GeneICL, KNN, Kumo Tabular (L), Kumo Tabular (M), Lattice, LightGBM, LightPFN 1.5.1, LimiX2, Logistic Regression, Logistic Regression (tuned), MITRA, MLP, MLP (tuned), Random Forest, Random Forest (tuned), RealMLP, RealTabPFN 2.5, RealTabPFN v2, Seldon, Seldon-Mini, TabDPT, TabFM, TabICL v2, TabM, TabOmics, TabOmics (8e), TabPFN 3, TabPFN 3.5, TabPFN 4 (API), TabPFN Wide (8k), TabPFN-Wide (3e), XGBoost, XGBoost (tuned).
-
-## Training-data overlap
-
-- † TabDPT: Part of the benchmark training data was used in the training process of this model.
-
-These models remain in the benchmark results but are excluded from the Reference leaders podium and social card.
+AutoGluon, Causilo 1.5, Constant, Extra Trees, Extra Trees (tuned), FTFM-1, FirePFN, GeneICL, KNN, Kumo Tabular (L), Kumo Tabular (M), Lattice, LightPFN 1.5.1, LightPFN 2, Logistic Regression, Logistic Regression (tuned), MLP, MLP (tuned), Random Forest, Random Forest (tuned), RealMLP, Seldon, Seldon-Mini, TabM, TabOmics (8e), TabPFN 3.5, TabPFN 4 (API), TabPFN-Wide (3e), TabSil 1.5, XGBoost, XGBoost (tuned), iLTM.
 
 ## Tuned models and chart interpretation
 
@@ -63,7 +57,7 @@ Download the Markdown file directly; no repository clone is needed.
 - [Leaderboard JSON](https://tabbench-bio.eu/data/leaderboard.json): aggregate rankings.
 - [Dataset index JSON](https://tabbench-bio.eu/data/datasets/index.json): task-specific metrics and links to per-dataset scores.
 
-- [Latest released results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite). The website snapshot used 264,500 attempts and a database with SHA-256 `978c0c238feb895ec6c6a56c339d40d0f50df332efc824aa2ac0989d1615634d`; the latest release may differ. Check the GitHub release asset digest before downloading.
+- [Latest released results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite). The website snapshot used 200,100 attempts and a database with SHA-256 `ebabfdcfd9139bcf0cbbaf8c773b9de44b4375ce95f22fcdc273713bdbb6f9de`; the latest release may differ. Check the GitHub release asset digest before downloading.
 
 ## Citation
 

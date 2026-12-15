@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kumo Tabular, by NVIDIA, learns from synthetic tables before it is applied to a new dataset. It builds representations of columns and rows, then uses labelled examples as context for classification or regression; this benchmark uses the medium-sized model. The released default recipe selects at most 500 features; this benchmark removes that selection step and evaluates the full feature budget.">
+  <meta name="description" content="Kumo Tabular Medium is the released medium tabular foundation model from NVIDIA for classification and regression. It uses labelled training rows as context without updating its weights. This benchmark uses its eight-member ensemble, processes members sequentially, and lets the benchmark control feature and sample budgets. The released default recipe selects at most 500 features; this benchmark removes that selection step and evaluates the full feature budget.">
   <meta name="theme-color" content="#f4f5f1">
   <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
     title="TabBench-Bio guide for AI agents">
@@ -53,11 +53,11 @@
     <header class="dataset-page-heading">
       <p class="eyebrow">Model profile</p>
       <h1 id="model-page-title">Kumo Tabular (M)</h1>
-      <p id="model-description">Kumo Tabular, by NVIDIA, learns from synthetic tables before it is applied to a new dataset. It builds representations of columns and rows, then uses labelled examples as context for classification or regression; this benchmark uses the medium-sized model. The released default recipe selects at most 500 features; this benchmark removes that selection step and evaluates the full feature budget.</p>
+      <p id="model-description">Kumo Tabular Medium is the released medium tabular foundation model from NVIDIA for classification and regression. It uses labelled training rows as context without updating its weights. This benchmark uses its eight-member ensemble, processes members sequentially, and lets the benchmark control feature and sample budgets. The released default recipe selects at most 500 features; this benchmark removes that selection step and evaluates the full feature budget.</p>
     </header>
     <div class="dataset-context"><span id="model-card-family" class="tag">Tabular Foundation</span><span
         id="model-card-limit">Regular feature limit: 500</span><a id="model-card-source" class="source-link"
-        target="_blank" rel="noreferrer" href="https://github.com/NVIDIA/structured-data-models">Source ↗</a></div>
+        target="_blank" rel="noreferrer" href="https://huggingface.co/nvidia/Kumo-Tabular">Source ↗</a></div>
     <section class="results-toolbar dataset-toolbar model-toolbar" aria-label="Model comparison settings">
       <div class="controls">
           <label>Model<select id="model-card-model" aria-label="Model card model"></select></label>
@@ -123,7 +123,7 @@
         </div>
       </article>
     </div>
-<details class="dataset-exact-scores"><summary id="static-results-title">Reference benchmark results</summary><p>Strict Macro-F1 Elo at p=10,000, n=100. Random Forest is anchored at 1,000; intervals are target-bootstrap 95% intervals. These reference results stay fixed while you explore other budgets in the charts. Overlapping intervals do not establish a clear winner.</p><div class="table-wrap"><table><thead><tr><th>Dataset modality</th><th>Elo</th><th>95% interval</th><th>Targets</th></tr></thead><tbody><tr><td>All modalities</td><td>1,220</td><td>1,156–1,284</td><td>44</td></tr><tr><td>DNA methylation</td><td>1,287</td><td>1,212–1,414</td><td>4</td></tr><tr><td>GLM/PLM Embeddings</td><td>1,447</td><td>1,325–1,672</td><td>4</td></tr><tr><td>Gene expression</td><td>1,373</td><td>1,255–1,530</td><td>10</td></tr><tr><td>Genomic prediction</td><td>1,071</td><td>874–1,404</td><td>4</td></tr><tr><td>Metagenomics</td><td>1,164</td><td>1,115–1,238</td><td>10</td></tr><tr><td>Molecular properties</td><td>1,133</td><td>970–1,273</td><td>11</td></tr><tr><td>Other</td><td>1,564</td><td>1,564–1,564</td><td>1</td></tr></tbody></table></div></details>
+<details class="dataset-exact-scores"><summary id="static-results-title">Reference benchmark results</summary><p>Strict Macro-F1 Elo at p=10,000, n=100. Random Forest is anchored at 1,000; intervals are target-bootstrap 95% intervals. These reference results stay fixed while you explore other budgets in the charts. Overlapping intervals do not establish a clear winner.</p><div class="table-wrap"><table><thead><tr><th>Dataset modality</th><th>Elo</th><th>95% interval</th><th>Targets</th></tr></thead><tbody><tr><td>All modalities</td><td>1,227</td><td>1,160–1,295</td><td>44</td></tr><tr><td>DNA methylation</td><td>1,277</td><td>1,167–1,491</td><td>4</td></tr><tr><td>GLM/PLM Embeddings</td><td>1,423</td><td>1,368–1,617</td><td>4</td></tr><tr><td>Gene expression</td><td>1,447</td><td>1,314–1,615</td><td>10</td></tr><tr><td>Genomic prediction</td><td>987</td><td>699–1,375</td><td>4</td></tr><tr><td>Metagenomics</td><td>1,177</td><td>1,124–1,260</td><td>10</td></tr><tr><td>Molecular properties</td><td>1,118</td><td>970–1,270</td><td>11</td></tr><tr><td>Other</td><td>1,488</td><td>1,488–1,488</td><td>1</td></tr></tbody></table></div></details>
   </main>
   <footer>
     <div class="shell footer-inner">

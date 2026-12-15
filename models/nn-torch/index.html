@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="This multilayer perceptron uses AutoGluon&#x27;s PyTorch implementation for tabular classification and regression. It passes the input features through fully connected hidden layers with nonlinear activations to learn the prediction function.">
+  <meta name="description" content="This standalone PyTorch multilayer perceptron trains fully connected hidden layers with layer normalization, SiLU activations, dropout, AdamW, and cosine learning-rate decay after train-only median imputation and standardization.">
   <meta name="theme-color" content="#f4f5f1">
   <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
     title="TabBench-Bio guide for AI agents">
@@ -53,11 +53,11 @@
     <header class="dataset-page-heading">
       <p class="eyebrow">Model profile</p>
       <h1 id="model-page-title">MLP</h1>
-      <p id="model-description">This multilayer perceptron uses AutoGluon&#x27;s PyTorch implementation for tabular classification and regression. It passes the input features through fully connected hidden layers with nonlinear activations to learn the prediction function.</p>
+      <p id="model-description">This standalone PyTorch multilayer perceptron trains fully connected hidden layers with layer normalization, SiLU activations, dropout, AdamW, and cosine learning-rate decay after train-only median imputation and standardization.</p>
     </header>
     <div class="dataset-context"><span id="model-card-family" class="tag">Deep Learning</span><span
         id="model-card-limit">No regular feature limit specified</span><a id="model-card-source" class="source-link"
-        target="_blank" rel="noreferrer" href="https://github.com/autogluon/autogluon">Source ↗</a></div>
+        target="_blank" rel="noreferrer" href="https://github.com/pytorch/pytorch">Source ↗</a></div>
     <section class="results-toolbar dataset-toolbar model-toolbar" aria-label="Model comparison settings">
       <div class="controls">
           <label>Model<select id="model-card-model" aria-label="Model card model"></select></label>
@@ -123,7 +123,7 @@
         </div>
       </article>
     </div>
-<details class="dataset-exact-scores"><summary id="static-results-title">Reference benchmark results</summary><p>Strict Macro-F1 Elo at p=10,000, n=100. Random Forest is anchored at 1,000; intervals are target-bootstrap 95% intervals. These reference results stay fixed while you explore other budgets in the charts. Overlapping intervals do not establish a clear winner.</p><div class="table-wrap"><table><thead><tr><th>Dataset modality</th><th>Elo</th><th>95% interval</th><th>Targets</th></tr></thead><tbody><tr><td>All modalities</td><td>1,048</td><td>992–1,102</td><td>44</td></tr><tr><td>DNA methylation</td><td>945</td><td>788–1,104</td><td>4</td></tr><tr><td>GLM/PLM Embeddings</td><td>1,212</td><td>1,107–1,459</td><td>4</td></tr><tr><td>Gene expression</td><td>1,181</td><td>1,076–1,310</td><td>10</td></tr><tr><td>Genomic prediction</td><td>835</td><td>490–1,170</td><td>4</td></tr><tr><td>Metagenomics</td><td>1,089</td><td>1,024–1,152</td><td>10</td></tr><tr><td>Molecular properties</td><td>936</td><td>865–1,015</td><td>11</td></tr><tr><td>Other</td><td>1,141</td><td>1,141–1,141</td><td>1</td></tr></tbody></table></div></details>
+<details class="dataset-exact-scores"><summary id="static-results-title">Reference benchmark results</summary><p>Strict Macro-F1 Elo at p=10,000, n=100. Random Forest is anchored at 1,000; intervals are target-bootstrap 95% intervals. These reference results stay fixed while you explore other budgets in the charts. Overlapping intervals do not establish a clear winner.</p><div class="table-wrap"><table><thead><tr><th>Dataset modality</th><th>Elo</th><th>95% interval</th><th>Targets</th></tr></thead><tbody><tr><td>All modalities</td><td>1,091</td><td>1,006–1,172</td><td>44</td></tr><tr><td>DNA methylation</td><td>1,035</td><td>852–1,174</td><td>4</td></tr><tr><td>GLM/PLM Embeddings</td><td>1,180</td><td>968–1,498</td><td>4</td></tr><tr><td>Gene expression</td><td>1,316</td><td>1,143–1,489</td><td>10</td></tr><tr><td>Genomic prediction</td><td>573</td><td>-8–963</td><td>4</td></tr><tr><td>Metagenomics</td><td>1,079</td><td>1,007–1,158</td><td>10</td></tr><tr><td>Molecular properties</td><td>1,047</td><td>835–1,259</td><td>11</td></tr><tr><td>Other</td><td>1,517</td><td>1,517–1,517</td><td>1</td></tr></tbody></table></div></details>
   </main>
   <footer>
     <div class="shell footer-inner">
