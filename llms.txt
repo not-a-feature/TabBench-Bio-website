@@ -6,9 +6,9 @@ Use the pages below for context and the canonical SQLite database for exact, str
 
 ## Results
 
-- Generated from the result bundle at 2026-12-19T21:38:50.422733+00:00.
+- Generated from the result bundle at 2026-12-19T22:22:53.005551+00:00.
 - 54 registered datasets: 39 classification, 15 regression.
-- Dataset modalities: Clinical: 8, DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 15, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 11, Other: 6.
+- Dataset modalities: Clinical: 9, DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 15, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 11, Other: 6.
 - 30 configured model configurations; 32 currently represented in aggregate results.
 - 28 of 28 feature-by-sample operating points currently have Strict Elo ratings.
 - 7,560 configured dataset-cell-fold evaluation points per model.
