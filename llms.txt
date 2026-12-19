@@ -6,22 +6,22 @@ Use the pages below for context and the canonical SQLite database for exact, str
 
 ## Results
 
-- Generated from the result bundle at 2026-12-15T08:59:11.737157+00:00.
-- 46 registered datasets: 33 classification, 13 regression.
-- Dataset modalities: DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 11, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 11, Other: 2.
+- Generated from the result bundle at 2026-12-19T21:38:50.422733+00:00.
+- 54 registered datasets: 39 classification, 15 regression.
+- Dataset modalities: Clinical: 8, DNA methylation: 4, GLM/PLM Embeddings: 4, Gene expression: 15, Genomic prediction: 4, Metagenomics: 10, Molecular properties: 11, Other: 6.
 - 30 configured model configurations; 32 currently represented in aggregate results.
 - 28 of 28 feature-by-sample operating points currently have Strict Elo ratings.
-- 6,440 configured dataset-cell-fold evaluation points per model.
+- 7,560 configured dataset-cell-fold evaluation points per model.
 
 ## Current reference results
 
 The predeclared reference operating point is p=10,000, n=100. Bradley–Terry Elo combines the classification and regression target comparisons at this cell and anchors Random Forest at 1,000. Target-bootstrap intervals quantify ranking uncertainty.
 
-1. Causilo 1.5: Elo 1,276 (95% CI 1,206–1,352; 44 targets)
-2. TabSil 1.5: Elo 1,273 (95% CI 1,208–1,338; 44 targets)
-3. TabPFN 4 (API): Elo 1,259 (95% CI 1,198–1,326; 44 targets)
-4. Kumo Tabular (L): Elo 1,258 (95% CI 1,197–1,323; 44 targets)
-5. FTFM-1: Elo 1,241 (95% CI 1,177–1,306; 32 targets)
+1. Causilo 1.5: Elo 1,240 (95% CI 1,175–1,312; 52 targets)
+2. TabSil 1.5: Elo 1,231 (95% CI 1,171–1,292; 52 targets)
+3. Kumo Tabular (L): Elo 1,227 (95% CI 1,167–1,283; 52 targets)
+4. TabPFN 4 (API): Elo 1,224 (95% CI 1,166–1,285; 52 targets)
+5. Lattice: Elo 1,218 (95% CI 1,164–1,269; 52 targets)
 
 The leading intervals overlap, so the displayed order should not be interpreted as a statistically resolved universal ranking. Use the interactive controls or canonical database for other operating points.
 
@@ -49,7 +49,7 @@ Download the Markdown file directly; no repository clone is needed.
 - [Dataset registry](https://tabbench-bio.eu/datasets/)
 - [Model registry](https://tabbench-bio.eu/models/)
 - [Artifact browser](https://tabbench-bio.eu/artifacts.html)
-- [Manuscript](https://arxiv.org/abs/2609.07441)
+- [ICLR 2027 paper](https://openreview.net/forum?id=DsF9dWgvpF)
 
 ## Machine-readable data
 
@@ -57,19 +57,15 @@ Download the Markdown file directly; no repository clone is needed.
 - [Leaderboard JSON](https://tabbench-bio.eu/data/leaderboard.json): aggregate rankings.
 - [Dataset index JSON](https://tabbench-bio.eu/data/datasets/index.json): task-specific metrics and links to per-dataset scores.
 
-- [Latest released results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite). The website snapshot used 200,100 attempts and a database with SHA-256 `ebabfdcfd9139bcf0cbbaf8c773b9de44b4375ce95f22fcdc273713bdbb6f9de`; the latest release may differ. Check the GitHub release asset digest before downloading.
+- [Latest released results SQLite](https://github.com/not-a-feature/TabBench-Bio/releases/latest/download/results.sqlite). The website snapshot used 234,900 attempts and a database with SHA-256 `995f5370c601d76521c130c3e855b4e0e6ec3a59573a27803ec384ca22a9d094`; the latest release may differ. Check the GitHub release asset digest before downloading.
 
 ## Citation
 
-If you read or use the benchmark, website, or published result artifacts, cite:
-
-Kreuer, J.; Ouaari, S.; Hellmig, J.; Braitinger, J.; Pfeifer, N. (2026). TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables. arXiv:2609.07441. https://doi.org/10.48550/arXiv.2609.07441
+Kreuer, J., Ouaari, S., Hellmig, J., Braitinger, J., and Pfeifer, N. (2027). [TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables](https://openreview.net/forum?id=DsF9dWgvpF). The Fifteenth International Conference on Learning Representations (ICLR 2027).
 
 - [Citation File Format metadata](https://tabbench-bio.eu/CITATION.cff)
-- Citation target: [TabBench-Bio paper](https://doi.org/10.48550/arXiv.2609.07441)
-- Authors: Jules Kreuer, Sofiane Ouaari, Julia Hellmig, Julius Braitinger, and Nico Pfeifer
-- DOI: [10.48550/arXiv.2609.07441](https://doi.org/10.48550/arXiv.2609.07441)
-- arXiv: [2609.07441](https://arxiv.org/abs/2609.07441)
+- [BibTeX](https://tabbench-bio.eu/CITATION.bib)
+- [arXiv preprint](https://arxiv.org/abs/2609.07441) · [Preprint DOI](https://doi.org/10.48550/arXiv.2609.07441)
 
 ## Optional
 
