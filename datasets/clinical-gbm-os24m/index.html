@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Predict overall survival in months, capped at 24 months, from primary tumour RNA in adults with a historical diagnosis of glioblastoma. Hold out each of two TCGA tissue-source groups, CPTAC and two CGGA sequencing cohorts in turn.">
+  <meta name="theme-color" content="#f4f5f1">
+  <link rel="alternate" type="application/json" href="https://tabbench-bio.eu/data/datasets/index.json"
+    title="TabBench-Bio dataset metadata">
+  <link rel="alternate" type="text/plain" href="https://tabbench-bio.eu/llms.txt"
+    title="TabBench-Bio guide for AI agents">
+  <title>Glioblastoma survival capped at 24 months model comparison · TabBench-Bio</title>
+  <link rel="icon" href="/assets/favicon.svg?v=20260821-4" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff2" as="font" type="font/woff2"
+    crossorigin>
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.min.css?v=20261129-mobile-menu-3">
+  <link rel="stylesheet" href="/dataset-explorer.css?v=20261217-sources">
+<link rel="canonical" href="https://tabbench-bio.eu/datasets/clinical-gbm-os24m/">
+</head>
+
+<body data-page="dataset" data-entity-id="Clinical-GBM-OS24m">
+  <header class="site-header">
+    <a class="wordmark" href="/index.html" aria-label="TabBench-Bio home"><span class="wordmark-mark"
+        aria-hidden="true"></span><span>TabBench-<strong>Bio</strong></span></a>
+    <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Navigation menu"
+      aria-expanded="false" aria-controls="header-menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="mobile-menu-open-icon" d="M4 6h16M4 12h16M4 18h16"></path>
+        <path class="mobile-menu-close-icon" d="m6 6 12 12M18 6 6 18"></path>
+      </svg>
+    </button>
+    <div id="header-menu" class="header-menu">
+      <nav aria-label="Primary navigation">
+        <a href="/datasets/" aria-current="page">Datasets</a><a href="/models/">Models</a><a
+          href="/artifacts.html">Artifacts</a><a href="/changelog.html">Changelog</a><a href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <a id="nav-github" class="header-icon-button" href="https://github.com/not-a-feature/TabBench-Bio"
+          target="_blank" rel="noreferrer" aria-label="TabBench-Bio on GitHub" title="GitHub repository"><svg
+            viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+          </svg></a>
+        <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark theme" aria-pressed="false"
+          title="Switch to dark theme"><span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span><span
+            class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img">
+              <path d="M20.7 15.1A8.5 8.5 0 0 1 8.9 3.3 8.5 8.5 0 1 0 20.7 15.1Z"></path>
+            </svg></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="top" class="dataset-explorer shell">
+    <a id="dataset-back" class="dataset-back" href="/datasets/">← All datasets</a>
+    <p id="detail-not-found" class="dataset-empty" hidden>Dataset not found. <a href="/datasets/">Browse the
+        registry</a>.</p>
+    <div id="dataset-detail-content">
+      <header class="dataset-page-heading">
+        <p class="eyebrow" id="detail-modality"><a class="modality-link" href="/datasets/?modality=Gene%20expression">Gene expression</a> <a class="modality-link" href="/datasets/?modality=Clinical">Clinical</a></p>
+        <h1 id="detail-title">Glioblastoma survival capped at 24 months</h1>
+        <p id="dataset-description">Predict overall survival in months, capped at 24 months, from primary tumour RNA in adults with a historical diagnosis of glioblastoma. Hold out each of two TCGA tissue-source groups, CPTAC and two CGGA sequencing cohorts in turn.</p>
+      </header>
+      <div class="dataset-context"><span id="detail-task" class="tag">Regression</span><span id="detail-license" class="tag">Licence: GDC, CGGA, cBioPortal and GENCODE source terms</span><span id="detail-id" class="tag">Clinical-GBM-OS24m</span><span>Target: <strong
+            id="detail-target">survival_24m</strong></span>
+        <span id="detail-source" class="source-links" role="group" aria-label="Dataset sources"><a class="source-link" href="https://portal.gdc.cancer.gov/projects/TCGA-GBM" target="_blank" rel="noreferrer">TCGA-GBM ↗</a> <a class="source-link" href="https://portal.gdc.cancer.gov/projects/CPTAC-3" target="_blank" rel="noreferrer">CPTAC-3 ↗</a> <a class="source-link" href="https://www.cgga.org.cn/download.jsp" target="_blank" rel="noreferrer">CGGA ↗</a> <a class="source-link" href="https://www.cbioportal.org/study/summary?id=gbm_cptac_2021" target="_blank" rel="noreferrer">cBioPortal ↗</a></span>
+      </div>
+      <section class="results-toolbar dataset-toolbar" aria-label="Operating point">
+        <p class="analysis-view-note">Mean cross-validation scores for this dataset. Each score comes from the
+          requested feature- and sample-cap cell, and failed fits use the constant predictor.</p>
+        <div class="controls">
+          <button id="show-all-models" class="button model-visibility-control" type="button" aria-pressed="false">Show
+            all models</button>
+          <label>Metric<select id="detail-metric" aria-label="Dataset metric"></select></label>
+          <label>Feature cap<select id="detail-cap" aria-label="Dataset feature cap"></select></label>
+          <label>Training samples<select id="detail-samples" aria-label="Dataset training samples"></select></label>
+        </div>
+      </section>
+      <p id="detail-loading" role="status" hidden>Loading model results…</p>
+      <div class="dataset-plots">
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-ranking-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">At this operating point</p>
+              <h2 id="dataset-ranking-title">Model comparison</h2>
+              <p id="detail-point">p=10,000, n=100 · Lower RMSE is better</p>
+            </div>
+          </div>
+          <p id="detail-point-empty" class="dataset-empty" hidden>No scores at this operating point. Select another
+            feature or sample budget.</p>
+          <div id="dataset-ranking-chart" role="img" aria-label="Model scores at the selected operating point"></div>
+          <p class="dataset-chart-note">Random Forest is marked with a diamond. Models are ordered by the selected
+            metric.</p>
+        </section>
+        <section class="panel dataset-plot-panel" aria-labelledby="dataset-budget-title">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">Across sample budgets</p>
+              <h2 id="dataset-budget-title">Learning curves</h2>
+            </div>
+            <div class="controls">
+              <label>Models<select id="detail-models" aria-label="Learning curve models"></select></label>
+            </div>
+          </div>
+          <div id="dataset-budget-chart" role="img" aria-label="Model scores across training-sample budgets"></div>
+          <p id="detail-budget-note" class="dataset-chart-note"></p>
+        </section>
+      </div>
+      <details class="dataset-exact-scores" open>
+        <summary>All metric values at this operating point</summary>
+        <div class="table-wrap table-wrap-full">
+          <table>
+            <thead id="dataset-score-head"><tr><th>Model</th><th>RMSE</th><th>MAE</th><th>R²</th></tr></thead>
+            <tbody id="dataset-score-body"><tr><td><a href="/models/rf/">Random Forest</a></td><td>7.968</td><td>6.984</td><td>-0.0148</td></tr><tr><td><a href="/models/rf-tuned/">Random Forest (tuned)</a></td><td>7.981</td><td>7.007</td><td>-0.01824</td></tr><tr><td><a href="/models/xt-tuned/">Extra Trees (tuned)</a></td><td>7.981</td><td>6.999</td><td>-0.01839</td></tr><tr><td><a href="/models/geneicl/">GeneICL</a></td><td>7.996</td><td>6.994</td><td>-0.02294</td></tr><tr><td><a href="/models/lightpfn/">LightPFN 1.5.1</a></td><td>8.005</td><td>7.037</td><td>-0.0246</td></tr><tr><td><a href="/models/tabpfn-v4-api/">TabPFN 4 (API)</a></td><td>8.014</td><td>7.018</td><td>-0.02807</td></tr><tr><td><a href="/models/xt/">Extra Trees</a></td><td>8.015</td><td>7.008</td><td>-0.02727</td></tr><tr><td><a href="/models/autogluon/">AutoGluon</a></td><td>8.042</td><td>7.047</td><td>-0.03545</td></tr><tr><td><a href="/models/tabpfn-v3-5/">TabPFN 3.5</a></td><td>8.048</td><td>7.059</td><td>-0.03576</td></tr><tr><td><a href="/models/tabm/">TabM</a></td><td>8.059</td><td>6.995</td><td>-0.03778</td></tr><tr><td><a href="/models/lattice/">Lattice</a></td><td>8.075</td><td>7.017</td><td>-0.04438</td></tr><tr><td><a href="/models/kumo-tabular-large/">Kumo Tabular (L)</a></td><td>8.093</td><td>7.006</td><td>-0.04915</td></tr><tr><td><a href="/models/lightpfn-2/">LightPFN 2</a></td><td>8.102</td><td>7.105</td><td>-0.05082</td></tr><tr><td><a href="/models/lr-tuned/">Logistic Regression (tuned)</a></td><td>8.218</td><td>7.081</td><td>-0.08435</td></tr><tr><td><a href="/models/xgb-tuned/">XGBoost (tuned)</a></td><td>8.26</td><td>7.167</td><td>-0.09136</td></tr><tr><td><a href="/models/tabsil-1-5/">TabSil 1.5</a></td><td>8.296</td><td>7.097</td><td>-0.1051</td></tr><tr><td><a href="/models/seldon/">Seldon</a></td><td>8.381</td><td>7.198</td><td>-0.1263</td></tr><tr><td><a href="/models/realmlp/">RealMLP</a></td><td>8.539</td><td>7.288</td><td>-0.1696</td></tr><tr><td><a href="/models/iltm/">iLTM</a></td><td>8.585</td><td>7.222</td><td>-0.1832</td></tr><tr><td><a href="/models/causilo-1-5/">Causilo 1.5</a></td><td>8.653</td><td>7.304</td><td>-0.2026</td></tr><tr><td><a href="/models/xgb/">XGBoost</a></td><td>8.817</td><td>7.591</td><td>-0.246</td></tr><tr><td><a href="/models/nn-torch-tuned/">MLP (tuned)</a></td><td>8.972</td><td>7.474</td><td>-0.3027</td></tr><tr><td><a href="/models/nn-torch/">MLP</a></td><td>9.344</td><td>7.724</td><td>-0.4221</td></tr><tr><td><a href="/models/lr/">Logistic Regression</a></td><td>10.21</td><td>8.156</td><td>-0.8021</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <div class="footer-identity"><a class="university-logo" href="https://uni-tuebingen.de/" target="_blank"
+          rel="noreferrer" aria-label="University of Tübingen"><img src="/assets/university-of-tuebingen.svg"
+            alt="University of Tübingen" loading="lazy" decoding="async"></a>
+        <div class="footer-copy"><strong>TabBench-Bio</strong><a
+            href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methods-in-medical-informatics/"
+            target="_blank" rel="noreferrer">Methods in Medical Informatics, University of Tübingen <span
+              aria-hidden="true">↗</span></a><span>Maintained by Jules Kreuer</span></div>
+      </div>
+      <div class="footer-links"><a href="/imprint.html">Imprint &amp; Privacy</a></div>
+    </div>
+  </footer>
+  <div id="load-error" class="load-error" hidden></div>
+  <script src="/js/analytics.js?v=20260908-optout"></script>
+  <script src="/js/datasets.js?v=20261217-repositories"></script>
+  <script src="/js/app.js?v=20261129-mobile-menu-2"></script>
+</body>
+
+</html>

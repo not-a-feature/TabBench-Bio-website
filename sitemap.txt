@@ -52,6 +52,7 @@ https://tabbench-bio.eu/datasets/chembl206/
 https://tabbench-bio.eu/datasets/clinical-breast-pcr/
 https://tabbench-bio.eu/datasets/clinical-crc/
 https://tabbench-bio.eu/datasets/clinical-gains-srs1/
+https://tabbench-bio.eu/datasets/clinical-gbm-os24m/
 https://tabbench-bio.eu/datasets/clinical-icc-os18m/
 https://tabbench-bio.eu/datasets/clinical-nafld-fibrosis/
 https://tabbench-bio.eu/datasets/clinical-pdac-os1y/
